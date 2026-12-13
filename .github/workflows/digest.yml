@@ -1,0 +1,48 @@
+name: build-digest
+
+# 每 4 小时抓一次，UTC 7 分（避开整点排队），即北京时间 08:07 / 12:07 / 16:07 / 20:07 / 00:07 / 04:07
+on:
+  schedule:
+    - cron: '7 0,4,8,12,16,20 * * *'
+  workflow_dispatch:      # 手动触发，也可外部 API 调用
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'site/**'          # 站点产物的提交不触发重建，避免无意义的循环
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-digest
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15       # 必须设，防止卡死烧满 6 小时
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 抓取并生成页面
+        run: python build.py
+
+      - name: 提交产物（同时为 60 天定时任务续命）
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/
+          if git diff --cached --quiet; then
+            echo "内容无变化，跳过提交"
+          else
+            git commit -m "chore: 更新新闻 $(date -u +%Y-%m-%d_%H%M)"
+            git push
+          fi
+
+      - name: 运行摘要
+        if: always()
+        run: echo "站点大小 $(du -sh site | cut -f1)；上次结果见 site/latest.json"
