@@ -22,7 +22,7 @@ import difflib
 import urllib.request
 import urllib.error
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from concurrent.futures import ThreadPoolExecutor
 
@@ -166,19 +166,45 @@ def body_summary(url, title=""):
     return buf.strip()
 
 
+def _local(tag):
+    """取标签的本地名，去掉 {namespace} 前缀。"""
+    return tag.rsplit("}", 1)[-1] if "}" in tag else tag
+
+
+def _text(el, *names):
+    """按本地名取第一个非空子元素文本。"""
+    for ch in el:
+        if _local(ch.tag) in names:
+            val = (ch.text or "").strip()
+            if val:
+                return val
+    return ""
+
+
 def parse(xml_bytes):
-    """兼容 RSS 2.0 与 Atom。
+    """兼容 RSS 1.0(RDF) / RSS 2.0 / Atom。
     返回 [{'title','published','link','summary'}, ...]（RULES-news R1/R2）。
+
+    注意：德国之声用的是 RSS 1.0 RDF，条目是 {http://purl.org/rss/1.0/}item，
+    带命名空间前缀，所以不能按精确标签名 iter("item") 匹配，
+    必须按本地名判断，否则整源解析出 0 条。
     """
     items = []
     root = ET.fromstring(xml_bytes)
 
-    # RSS 2.0: channel/item
-    for it in root.iter("item"):
-        title = (it.findtext("title") or "").strip()
-        link = (it.findtext("link") or "").strip()
-        pub = (it.findtext("pubDate") or "").strip()
-        summary = (it.findtext("description") or "").strip()
+    for it in root.iter():
+        if _local(it.tag) != "item":
+            continue
+        title = _text(it, "title")
+        link = _text(it, "link")
+        if not link:                                   # Atom 风格：href 属性
+            for ch in it:
+                if _local(ch.tag) == "link":
+                    link = (ch.get("href") or "").strip()
+                    if link:
+                        break
+        pub = _text(it, "pubDate", "date", "published", "updated")
+        summary = _text(it, "description", "summary", "content", "encoded")
         if title or link:
             items.append({
                 "title": title,
@@ -187,7 +213,7 @@ def parse(xml_bytes):
                 "summary": clean_text(summary),
             })
 
-    # Atom: entry
+    # Atom: entry（RDF/2.0 都没抓到时的兜底）
     if not items:
         ns = {"a": "http://www.w3.org/2005/Atom"}
         for it in root.iter("{http://www.w3.org/2005/Atom}entry"):
@@ -206,7 +232,7 @@ def parse(xml_bytes):
                     "summary": clean_text(summary),
                 })
 
-    # R5：标题与链接都为空的条目直接丢弃
+    # R5：标题为空的条目直接丢弃
     return [x for x in items if x["title"]]
 
 
@@ -224,17 +250,32 @@ def enrich(items):
     return items
 
 
+CST = timezone(timedelta(hours=8))
+
+
+def _to_cst(dt):
+    if dt.tzinfo is None:          # "%Z" 解析出的 GMT 是无时区的
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(CST)
+
+
 def short_time(raw):
-    """把各种时间格式压成 2026-12-07 09:30 这样的短格式，解析不了就原样截断。"""
+    """把各种时间格式压成 2026-12-07 09:30（北京时间），解析不了就原样截断。"""
     if not raw:
         return "时间未知"
+    text = raw.strip()
     for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z",
-                "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ"):
+                "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ",
+                "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
         try:
-            return datetime.strptime(raw.strip(), fmt).strftime("%Y-%m-%d %H:%M")
+            return _to_cst(datetime.strptime(text, fmt)).strftime("%Y-%m-%d %H:%M")
         except ValueError:
             continue
-    return raw.strip()[:25]
+    try:                            # ISO 8601 带偏移或毫秒
+        return _to_cst(datetime.fromisoformat(text.replace("Z", "+00:00"))).strftime("%Y-%m-%d %H:%M")
+    except ValueError:
+        pass
+    return text[:25]
 
 
 def main():
