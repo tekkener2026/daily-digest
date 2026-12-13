@@ -18,7 +18,7 @@ from datetime import datetime, timezone, timedelta
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import news_fetch as nf  # noqa: E402
 
-OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
+OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 ARCHIVE_DIR = os.path.join(OUT_DIR, "archive")
 CST = timezone(timedelta(hours=8))
 
