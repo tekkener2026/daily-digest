@@ -2,7 +2,11 @@
 # -*- coding: utf-8 -*-
 """
 news_fetch.py —— 主流媒体新闻抓取（RSS + 正文首段回退）
-源：Al Jazeera、BBC News、The Guardian
+
+源：全部为中文媒体（用户要求站点内容必须是中文，不许整段英文）
+    - 德国之声中文、法国国际广播电台中文、纽约时报中文网、BBC 中文
+    这四家都是国际新闻的中文版，由记者直接用中文撰写，质量优于机器翻译。
+
 只用 Python 标准库，无需装第三方包。
 输出：纯文本到标准输出（由 ensure.sh 重定向到 /opt/jobs/data/news/latest.txt）
 
@@ -23,9 +27,10 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from concurrent.futures import ThreadPoolExecutor
 
 SOURCES = [
-    ("半岛电视台 Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
-    ("英国广播公司 BBC", "https://feeds.bbci.co.uk/news/rss.xml"),
-    ("卫报 The Guardian", "https://www.theguardian.com/world/rss"),
+    ("德国之声中文", "https://rss.dw.com/rdf/rss-chi-all"),
+    ("法国国际广播电台中文", "https://www.rfi.fr/cn/rss"),
+    ("纽约时报中文网", "https://cn.nytimes.com/rss/"),
+    ("BBC 中文", "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml"),
 ]
 
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -89,7 +94,7 @@ def fetch(url, accept="application/rss+xml, application/xml, text/xml, */*"):
     req = urllib.request.Request(url, headers={
         "User-Agent": UA,
         "Accept": accept,
-        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.5",
     })
     with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
         return resp.read()

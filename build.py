@@ -17,6 +17,24 @@ from datetime import datetime, timezone, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import news_fetch as nf  # noqa: E402
+import translate as tr  # noqa: E402
+
+# 繁体转简体（BBC 中文只有繁体版）。可选依赖，装不上就保留繁体，不影响出站。
+try:
+    from opencc import OpenCC  # type: ignore
+    _CC = OpenCC("t2s")
+except Exception:  # noqa: BLE001
+    _CC = None
+
+
+def to_simplified(text):
+    if not text or _CC is None:
+        return text
+    try:
+        return _CC.convert(text)
+    except Exception:  # noqa: BLE001
+        return text
+
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 ARCHIVE_DIR = os.path.join(OUT_DIR, "archive")
@@ -38,6 +56,47 @@ def collect():
             result.append((name, [], "%s: %s" % (type(exc).__name__, exc)))
         time.sleep(0.4)
     return result
+
+
+def localize(sections):
+    """把任何非中文内容翻成中文（用户硬性要求：页面不许出现整段英文）。
+
+    优先使用原生中文源；这里只是保险，处理个别源混进的英文条目。
+    翻译失败时保留原文，但会在页面上标注「原文未翻译」，绝不静默丢弃。
+    """
+    for _name, items, err in sections:
+        if err or not items:
+            continue
+        for it in items:
+            # 标题
+            raw_title = it.get("title", "")
+            title = to_simplified(raw_title)
+            if title and not tr.is_chinese(title):
+                zh = tr.translate(title)
+                it["title_original"] = title
+                if zh:
+                    it["title"] = zh
+                    it["translated"] = True
+                else:
+                    it["title"] = title
+                    it["translated"] = False
+            else:
+                it["title"] = title
+            # 摘要
+            raw_sum = it.get("summary", "")
+            summary = to_simplified(raw_sum)
+            if summary and not tr.is_chinese(summary):
+                zh = tr.translate(summary)
+                it["summary_original"] = summary
+                if zh:
+                    it["summary"] = zh
+                    it["summary_translated"] = True
+                else:
+                    it["summary"] = summary
+                    it["summary_translated"] = False
+            else:
+                it["summary"] = summary
+    return sections
 
 
 CSS = """
@@ -86,6 +145,8 @@ def render(sections, now):
                 title = esc(it.get("title", "(无标题)"))
                 head = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(link), title) if link else title
                 tag = '<span class="tag">正文首段</span>' if it.get("from_body") else ""
+                if it.get("translated") is False or it.get("summary_translated") is False:
+                    tag += '<span class="tag warn">原文未翻译</span>'
                 summary = esc(it.get("summary", "")) or "该源未提供摘要"
                 parts.append(
                     '<article><h3>%s</h3><div class="time">%s%s</div><div class="summary">%s</div></article>'
@@ -104,14 +165,15 @@ def render(sections, now):
 <body>
 <header><div class="wrap">
 <h1>每日新闻速览 %s</h1>
-<div class="meta">最近更新：%s ｜ 来源：%d 家主流媒体 ｜ <a href="archive/">历史归档</a>%s</div>
+<div class="meta">最近更新：%s ｜ 来源：%d 家中文媒体 ｜ <a href="archive/">历史归档</a>%s</div>
 </div></header>
 <main class="wrap">%s</main>
 <footer>
-本页由 GitHub Actions 定时抓取自动生成，内容版权归原媒体所有，仅作个人阅读索引。<br>
-原始来源：Al Jazeera ｜ BBC News ｜ The Guardian
+本页由 1 号服务器定时抓取自动生成，内容版权归原媒体所有，仅作个人阅读索引。<br>
+数据来源：%s
 </footer>
-</body></html>""" % (CSS, badge, now.strftime("%Y-%m-%d %H:%M"), total, "", "".join(parts))
+</body></html>""" % (CSS, badge, now.strftime("%Y-%m-%d %H:%M"), total, "",
+                     "".join(parts), " ｜ ".join(name for name, _i, _e in sections))
 
     # badge 放在 h1 里更合适
     page = page.replace("<h1>每日新闻速览 ", "<h1>每日新闻速览<span class=\"badge %s\">%d/%d 源正常</span> " % (
@@ -124,6 +186,8 @@ def main():
     now = datetime.now(CST)
 
     sections = collect()
+    sections = localize(sections)
+    tr.save_cache()
     page, ok, total = render(sections, now)
 
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8", newline="\n") as fh:
@@ -180,6 +244,9 @@ def main():
         )
 
     print("生成完成：%d/%d 源正常，输出 %s" % (ok, total, OUT_DIR))
+    st = tr.stats()
+    print("翻译：本次消耗 %d 字符（预算 %d），缓存 %d 条" % (
+        st["used_chars"], st["budget"], st["cached"]))
     return 0 if ok else 1
 
 

@@ -1,275 +1,280 @@
 {
- "generated_at": "2026-12-13T23:40:11.785012+08:00",
- "sources_ok": 3,
- "sources_total": 3,
+ "generated_at": "2026-12-14T00:03:11.454894+08:00",
+ "sources_ok": 4,
+ "sources_total": 4,
  "sources": [
   {
-   "name": "半岛电视台 Al Jazeera",
+   "name": "德国之声中文",
+   "error": null,
+   "items": []
+  },
+  {
+   "name": "法国国际广播电台中文",
    "error": null,
    "items": [
     {
-     "title": "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
-     "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands",
-     "published": "Sun, 13 Dec 2026 15:12:09 +0000",
-     "summary": "Iraq’s foreign minister says Baghdad’s foreign policy is all about balance. Caught between the interests of the economic and military powerhouse the United States and neighbouring Iran, Fuad Hussein says keeping good relationships with both countries even in a time of war is in the interest of all Iraqis. At the same time, he says, it’s essential for maintaining stability in the entire region.…",
-     "from_body": true
+     "title": "迈阿密特习会在即 中美人工智能对话据报陷入停滞",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E8%BF%88%E9%98%BF%E5%AF%86%E7%89%B9%E4%B9%A0%E4%BC%9A%E5%9C%A8%E5%8D%B3-%E4%B8%AD%E7%BE%8E%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AF%B9%E8%AF%9D%E6%8D%AE%E6%8A%A5%E9%99%B7%E5%85%A5%E5%81%9C%E6%BB%9E",
+     "published": "Sun, 13 Dec 2026 15:53:07 GMT",
+     "summary": "在美中两国领导人即将会晤之际，双方围绕人工智能展开的磋商进展甚微。据英国《金融时报》援引三位知情人士报导称，原计划作为迈阿密二十国集团（G20）峰会一部分的中美人工智能对话安排已陷入停滞。",
+     "from_body": false
     },
     {
-     "title": "Anti-Semitic banners and shouts of ‘Mussolini’ mar Lazio vs Roma derby",
-     "link": "https://www.aljazeera.com/sports/2026/12/13/anti-semitic-banners-and-shouts-of-mussolini-mar-lazio-vs-roma-derby",
-     "published": "Sun, 13 Dec 2026 15:06:06 +0000",
-     "summary": "Far-right fans make presence felt at the football derby, which Serie A leaders Lazio won 2-1 to go six points clear. Anti-Semitic banners and loud shouts of “Mussolini” as the ⁠name of ⁠a player descended from Italy’s fascist dictator was read out before kickoff highlighted the presence of far-right elements at Sunday’s Rome ⁠football derby between Lazio and AS Roma.",
-     "from_body": true
+     "title": "德国外长：期待北京终于能向普京发出明确信息",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E5%BE%B7%E5%9B%BD%E5%A4%96%E9%95%BF-%E6%9C%9F%E5%BE%85%E5%8C%97%E4%BA%AC%E7%BB%88%E4%BA%8E%E8%83%BD%E5%90%91%E6%99%AE%E4%BA%AC%E5%8F%91%E5%87%BA%E6%98%8E%E7%A1%AE%E4%BF%A1%E6%81%AF",
+     "published": "Sun, 13 Dec 2026 13:34:39 GMT",
+     "summary": "本周曾对中国进行访问的德国外交部长瓦德富尔（Johann Wadephul）在受访时就俄乌战争表示：“中国必须顾及我们的核心利益，这包括俄罗斯结束这场战争。我们期待北京终于能向普京发出一个明确的信息”。",
+     "from_body": false
     },
     {
-     "title": "Man City’s appeal over breaches of financial rules to begin on Monday",
-     "link": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday",
-     "published": "Sun, 13 Dec 2026 15:05:12 +0000",
-     "summary": "If held under ‘standard directions’, hearing can last no more than five days with a decision within 30 days of the final day of the hearing. Manchester City’s appeal against serious breaches of Premier League financial rules is set to be heard from Monday.",
-     "from_body": true
+     "title": "一对中国母子因在济州机场未经授权拍摄军机被捕",
+     "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261213-%E4%B8%80%E5%AF%B9%E4%B8%AD%E5%9B%BD%E6%AF%8D%E5%AD%90%E5%9B%A0%E5%9C%A8%E6%B5%8E%E5%B7%9E%E6%9C%BA%E5%9C%BA%E6%9C%AA%E7%BB%8F%E6%8E%88%E6%9D%83%E6%8B%8D%E6%91%84%E5%86%9B%E6%9C%BA%E8%A2%AB%E6%8D%95",
+     "published": "Sun, 13 Dec 2026 14:49:28 GMT",
+     "summary": "韩国济州警察厅周日表示，已逮捕一名在济州机场擅自拍摄军用飞机的50多岁中国籍女子及其十几岁的儿子，并正在对其进行调查。",
+     "from_body": false
     },
     {
-     "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security",
-     "published": "Sun, 13 Dec 2026 14:41:10 +0000",
-     "summary": "‘The suffering of Gaza’s residents… is a human tragedy, and contributes nothing to Israel’s security.’ Israel’s new foreign minister Yair Lapid has outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood in the near future.",
-     "from_body": true
+     "title": "塞尔维亚特大爆炸事故：全国哀悼三天",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261213-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E7%89%B9%E5%A4%A7%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85-%E5%85%A8%E5%9B%BD%E5%93%80%E6%82%BC%E4%B8%89%E5%A4%A9",
+     "published": "Sun, 13 Dec 2026 11:33:04 GMT",
+     "summary": "在首都贝尔格莱德附近的一家军民两用工厂周六发生灾难性爆炸后，塞尔维亚于周日开启为期三天的全国哀悼。此次爆炸造成至少11人死亡，近1800人受伤，数十栋房屋被夷为平地。",
+     "from_body": false
     },
     {
-     "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
-     "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
-     "published": "Sun, 13 Dec 2026 14:13:37 +0000",
-     "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted. Israeli Prime Minister Gadi Eisenkot is set to approve the establishment of a state commission of inquiry into the October 7, 2023 Hamas-led attacks on southern Israel.",
-     "from_body": true
+     "title": "印度海军参谋长：对中国在印度洋基础设施有所认知并纳入考量",
+     "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261213-%E5%8D%B0%E5%BA%A6%E6%B5%B7%E5%86%9B%E5%8F%82%E8%B0%8B%E9%95%BF-%E5%AF%B9%E4%B8%AD%E5%9B%BD%E5%9C%A8%E5%8D%B0%E5%BA%A6%E6%B4%8B%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%9C%89%E6%89%80%E8%AE%A4%E7%9F%A5%E5%B9%B6%E7%BA%B3%E5%85%A5%E8%80%83%E9%87%8F",
+     "published": "Sun, 13 Dec 2026 12:42:44 GMT",
+     "summary": "印度海军参谋长斯瓦米纳坦（Krishna Swaminathan）周五在出席活动时表示，印度海军已在广阔的印度洋地区内识别出七个潜在的执行任务区域——其中包括该地区各咽喉点及其周边可能出现的热点地带。印度海军可根据当地地理环境、在场各方力量以及其所感知到的威胁，提前在这些区域部署部队。",
+     "from_body": false
     },
     {
-     "title": "Why Japan’s male-only royal succession rules are sparking protests",
-     "link": "https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests",
-     "published": "Sun, 13 Dec 2026 14:12:06 +0000",
-     "summary": "Supporters of Japan’s Princess Aiko have gathered at weekends in Tokyo and other cities for weeks demanding that the 25-year-old only child of Emperor Naruhito be allowed to inherit his throne. Four days after her birthday on December 5, nearly 200 people marched through Tokyo’s Ginza district chanting “Princess Aiko should be the heir!” to what is called the Chrysanthemum Throne.…",
-     "from_body": true
+     "title": "特朗普的G20表演秀场已就绪，高光时刻留给与习近平的双边会晤",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261213-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84g20%E8%A1%A8%E6%BC%94%E7%A7%80%E5%9C%BA%E5%B7%B2%E5%B0%B1%E7%BB%AA%EF%BC%8C%E9%AB%98%E5%85%89%E6%97%B6%E5%88%BB%E7%95%99%E7%BB%99%E4%B8%8E%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%9A%84%E5%8F%8C%E8%BE%B9%E4%BC%9A%E6%99%A4",
+     "published": "Sun, 13 Dec 2026 13:45:36 GMT",
+     "summary": "本期法国世界报头版大篇幅聚焦2027年法国大选，各党派目前动向、乌克兰军队逐渐蚕食东线战场领土、法国外交部对马克龙的不满、巴黎公共课外托管丑闻不断、迈阿密为即将举办的二十国集团峰会做最后的准备、挪威对俄罗斯的北极策略表达不满等。本次节目中，我们继续为您选取和中国相关的话题做综述。",
+     "from_body": false
     },
     {
-     "title": "How X amplified Milwaukee mosque shooter’s video, manifesto",
-     "link": "https://www.aljazeera.com/news/2026/12/13/how-x-amplified-milwaukee-mosque-shooters-video-manifesto",
-     "published": "Sun, 13 Dec 2026 14:10:35 +0000",
-     "summary": "Within hours of attack, attacker’s video was seen millions of times on Elon Musk’s X platform. The gunman behind Friday’s deadly shooting outside an Islamic centre and mosque in Milwaukee in the United States livestreamed the attack on the Australian online platform, Kick.",
-     "from_body": true
+     "title": "泽连斯基与图斯克通话：俄罗斯不得不听中方意见",
+     "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261213-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E4%B8%8E%E5%9B%BE%E6%96%AF%E5%85%8B%E9%80%9A%E8%AF%9D-%E4%BF%84%E7%BD%97%E6%96%AF%E4%B8%8D%E5%BE%97%E4%B8%8D%E5%90%AC%E4%B8%AD%E6%96%B9%E6%84%8F%E8%A7%81",
+     "published": "Sun, 13 Dec 2026 10:18:02 GMT",
+     "summary": "乌克兰总统泽连斯基周六表示，他与本周刚结束访华行程的波兰总理图斯克进行了通话，两位领导人讨论了图斯克访华的成果、欧洲相关议题以及双边合作。",
+     "from_body": false
     },
     {
-     "title": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/bosco-bakery-the-daily-bread-that-supports-a-nigerian-childrens-centre",
-     "published": "Sun, 13 Dec 2026 14:06:59 +0000",
-     "summary": "When money ran low for the Don Bosco Child Protection Centre, Father Chikezie Ekugbah decided the Centre would bake and sell bread to be able to continue caring for the vulnerable children it hosts.",
-     "from_body": true
+     "title": "中国约谈通用汽车等美国车企 反对美国限制中国网联汽车",
+     "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261213-%E4%B8%AD%E5%9B%BD%E7%BA%A6%E8%B0%88%E9%80%9A%E7%94%A8%E6%B1%BD%E8%BD%A6%E7%AD%89%E7%BE%8E%E5%9B%BD%E8%BD%A6%E4%BC%81-%E5%8F%8D%E5%AF%B9%E7%BE%8E%E5%9B%BD%E9%99%90%E5%88%B6%E4%B8%AD%E5%9B%BD%E7%BD%91%E8%81%94%E6%B1%BD%E8%BD%A6",
+     "published": "Sun, 13 Dec 2026 11:05:54 GMT",
+     "summary": "中美汽车产业领域的贸易摩擦再度升温。中国商务部周六证实，近日已约谈通用汽车等美国汽车制造商，要求相关企业说明对美国拟议中的《2026年网联汽车安全法案》的立场，并警告美国方面不要采取损害中美经贸关系稳定的行动。",
+     "from_body": false
     },
     {
-     "title": "Trump, Obama and the fight over racial segregation in US",
-     "link": "https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us",
-     "published": "Sun, 13 Dec 2026 14:06:03 +0000",
-     "summary": "On Deja Vu, Nikole Hannah-Jones explores the legacy of segregation and the unfinished US fight for civil rights. After slavery ended, the United States began dismantling white supremacy. For 12 years, Black men voted, held office and built a multiracial democracy – until a counter-revolution imposed Jim Crow and stripped Black Americans of their new rights.…",
-     "from_body": true
+     "title": "特朗普：普京将线上参加G20峰会，泽连斯基对未受邀表达不满",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%99%AE%E4%BA%AC%E5%B0%86%E7%BA%BF%E4%B8%8A%E5%8F%82%E5%8A%A0g20%E5%B3%B0%E4%BC%9A%EF%BC%8C%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%AF%B9%E6%9C%AA%E5%8F%97%E9%82%80%E8%A1%A8%E8%BE%BE%E4%B8%8D%E6%BB%A1",
+     "published": "Sun, 13 Dec 2026 09:19:01 GMT",
+     "summary": "12月12日，美国总统特朗普表示，他已于前一天与乌克兰总统泽连斯基进行电话交谈。特朗普对俄乌至今仍未达成和平协议表示不满，并再次敦促双方尽快结束战争。他还表示，普京将通过Zoom远程参加二十国集团活动。至于为何没有邀请泽连斯基，特朗普表示，俄罗斯是二十国集团成员国，而乌克兰并不是。此次二十国集团峰会定于12月14日至15日举行。",
+     "from_body": false
     },
     {
-     "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
-     "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
-     "published": "Sun, 13 Dec 2026 13:54:56 +0000",
-     "summary": "The Yemeni Armed Forces claimed 68 air attacks on Houthi positions in Taiz, as fighting for the control of city enters a fourth day. Saudi Arabian forces have intercepted and destroyed a drone launched by Yemen’s Houthis towards the Riyadh region, the Saudi-led coalition fighting the armed group said.",
-     "from_body": true
+     "title": "中国举行南京大屠杀89周年国家公祭 日本驻华使馆呼吁在华日本人注意安全",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261213-%E4%B8%AD%E5%9B%BD%E4%B8%BE%E8%A1%8C%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%8089%E5%91%A8%E5%B9%B4%E5%9B%BD%E5%AE%B6%E5%85%AC%E7%A5%AD-%E6%97%A5%E6%9C%AC%E9%A9%BB%E5%8D%8E%E4%BD%BF%E9%A6%86%E5%91%BC%E5%90%81%E5%9C%A8%E5%8D%8E%E6%97%A5%E6%9C%AC%E4%BA%BA%E6%B3%A8%E6%84%8F%E5%AE%89%E5%85%A8",
+     "published": "Sun, 13 Dec 2026 08:54:40 GMT",
+     "summary": "12月13日是“南京大屠杀”事件发生89周年，中国13日上午在江苏省南京市的“侵华日军南京大屠杀遇难同胞纪念馆”举行国家公祭仪式。",
+     "from_body": false
     },
     {
-     "title": "Residents remain in shock after Serbia’s Baric explosion",
-     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion",
-     "published": "Sun, 13 Dec 2026 13:52:09 +0000",
-     "summary": "Residents in the town of Baric described the moment they witnessed the damage from the Prva Iskra-Namenska factory blast. The incident impacted homes, killed at least 11 and injured over 1,700 people.",
-     "from_body": true
+     "title": "新上任的以色列国防部长和外交部长积极与美国互动，期待深化盟友关系",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261212-%E6%96%B0%E4%B8%8A%E4%BB%BB%E7%9A%84%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E9%95%BF%E5%92%8C%E5%A4%96%E4%BA%A4%E9%83%A8%E9%95%BF%E7%A7%AF%E6%9E%81%E4%B8%8E%E7%BE%8E%E5%9B%BD%E4%BA%92%E5%8A%A8%EF%BC%8C%E6%9C%9F%E5%BE%85%E6%B7%B1%E5%8C%96%E7%9B%9F%E5%8F%8B%E5%85%B3%E7%B3%BB",
+     "published": "Sat, 12 Dec 2026 23:31:55 GMT",
+     "summary": "以色列国防部周六表示，以色列新任国防部长阿维格多·利伯曼在与美国副总统万斯通话时表示，他期待深化以色列与关键盟友美国之间的关系。",
+     "from_body": false
     },
     {
-     "title": "Malcolm X: Justice by any means",
-     "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means",
-     "published": "Sun, 13 Dec 2026 13:33:45 +0000",
-     "summary": "From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US. Malcolm X’s extraordinary journey from troubled youth to influential civil rights leader. Born Malcolm Little in 1925, his childhood was shattered by his father’s suspicious death and mother’s institutionalisation.…",
-     "from_body": true
+     "title": "礼尚往来： 特朗普星期二在迈阿密设晚宴招待习近平，可能谈什么？",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261212-%E7%A4%BC%E5%B0%9A%E5%BE%80%E6%9D%A5-%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%9F%E6%9C%9F%E4%BA%8C%E5%9C%A8%E8%BF%88%E9%98%BF%E5%AF%86%E8%AE%BE%E6%99%9A%E5%AE%B4%E6%8B%9B%E5%BE%85%E4%B9%A0%E8%BF%91%E5%B9%B3%EF%BC%8C%E5%8F%AF%E8%83%BD%E8%B0%88%E4%BB%80%E4%B9%88",
+     "published": "Sat, 12 Dec 2026 23:36:00 GMT",
+     "summary": "美国白宫表示，美国总统特朗普将于周二在G20峰会结束后，于迈阿密设晚宴款待中国国家主席习近平，但预计这次会晤不会有重大声明发布。",
+     "from_body": false
     }
    ]
   },
   {
-   "name": "英国广播公司 BBC",
+   "name": "纽约时报中文网",
    "error": null,
    "items": [
     {
-     "title": "Buckingham Palace issued warning over Andrew bankers’ North Korea links",
-     "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
-     "published": "Sun, 13 Dec 2026 06:01:25 GMT",
-     "summary": "David Rowland and the then-Prince Andrew at Royal Ascot, 2006 Buckingham Palace privately alerted a European prime minister after receiving warnings in 2019 about controversial business contacts of Andrew Mountbatten-Windsor, according to emails seen by the BBC.",
-     "from_body": true
+     "title": "美国联邦执法部门搜查神韵艺术团纽约总部",
+     "link": "https://cn.nytimes.com/usa/20261211/shen-yun-investigation-federal-raid/",
+     "published": "Fri, 11 Dec 2026 02:13:16 +0800",
+     "summary": "这是针对该团体持续数年的刑事调查的一次重大升级。知情人士表示，国土安全部特工搜查了神韵位于纽约州的总部园区龙泉寺。当局还搜查了多名法轮功相关人士的住所。 Julie Jacobson/Associated Press 著名舞蹈团体神韵艺术团位于纽约州北部的总部遭到联邦当局搜查。",
+     "from_body": false
     },
     {
-     "title": "Widespread damage seen in town of Baric after factory explosion",
-     "link": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo",
-     "published": "Sun, 13 Dec 2026 12:57:57 GMT",
-     "summary": "There is destruction \"everywhere you look\" in the Serbian town affected by a deadly blast at an explosives factory on Saturday, the BBC's Europe correspondent reports. Nick Beake is inside Baric, at a spot around 500m from the site of the factory, where the level of damage the town has sustained is clear.",
-     "from_body": true
+     "title": "在美铁列车上偶遇拜登",
+     "link": "https://cn.nytimes.com/usa/20261211/biden-amtrak-train/",
+     "published": "Fri, 11 Dec 2026 02:11:25 +0800",
+     "summary": "在一列开往华盛顿的美铁列车上，时报一名驻白宫记者与前总统拜登偶遇。他们聊到特朗普、哈里斯，以及民主党的未来，但这次偶然而随性的谈话很快被特勤局特工打断。 Shawn McCreesh/The New York Times 周四，美铁列车上的乔·拜登。",
+     "from_body": false
     },
     {
-     "title": "Merit in BBC being funded by everyone, director general says",
-     "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go",
-     "published": "Sun, 13 Dec 2026 15:13:31 GMT",
-     "summary": "There is merit in a BBC funded by everyone, director general Matt Brittin has told Sunday with Laura Kuenssberg. Asked about reports the corporation could be funded by a household levy tied to council tax , Brittin said: \"I don't think that mechanic is great, but I do think there is merit in having a universal BBC that is for everyone, funded by everyone.\"",
-     "from_body": true
+     "title": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系",
+     "link": "https://cn.nytimes.com/business/20261211/nvidia-europe-asml-us/",
+     "published": "Fri, 11 Dec 2026 12:33:02 +0800",
+     "summary": "欧洲多年来一直夹在美中争夺经济与技术霸权的激烈竞争中间。随着英伟达间谍丑闻加剧各方猜疑，欧洲不得不在自身经济利益与国家安全利益的冲突中寻求平衡。 Stephanie Lecocq/Reuters 随着英伟达间谍丑闻加剧各方的猜疑，欧洲正在重新调整与北京和华盛顿的关系。",
+     "from_body": false
     },
     {
-     "title": "Christmas travel and last day for post: Your essential guide to the festive period",
-     "link": "https://www.bbc.co.uk/news/articles/c6n839e57d0no",
-     "published": "Sun, 13 Dec 2026 00:10:35 GMT",
-     "summary": "No trains will run on Christmas Day, and very few will operate on Boxing Day Christmas is less than two weeks away. High streets are lit up, shops are blasting Wham! and you've had your first mince pie.",
-     "from_body": true
+     "title": "梁杰财之死让未成年人司法量刑问题成为焦点",
+     "link": "https://cn.nytimes.com/usa/20261211/subway-attack-liang-jiecai-family-court/",
+     "published": "Fri, 11 Dec 2026 11:44:28 +0800",
+     "summary": "本案中两名年龄较小的袭击者将在家庭法院受审。一些政界人士和因梁杰财遇害而感到愤怒的人呼吁重新审视纽约州法律，他们认为现行法律在追究青少年责任方面力度不足。 Angela Weiss/Agence France-Presse — Getty Images 两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。",
+     "from_body": false
     },
     {
-     "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-     "link": "https://www.bbc.co.uk/news/articles/cj752gxznryxo",
-     "published": "Sun, 13 Dec 2026 00:28:39 GMT",
-     "summary": "Listen: Michael Palin tells BBC Radio 4's Paddy O'Connell he is 'not sure truce is possible' over John Cleese and Eric Idle feud Sir Michael Palin has said \"we seem to have lost our sense of humour\" after reports of a feud between his former Monty Python co-stars Eric Idle and John Cleese.",
-     "from_body": true
+     "title": "家人称美国地震学家陈友麟在中国被秘密审判",
+     "link": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/",
+     "published": "Fri, 11 Dec 2026 11:19:27 +0800",
+     "summary": "陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押，当局指控他从事间谍活动。其妻子表示，中国于10月对其案件进行了闭门审理。 Yufang Rong, via Reuters 陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。",
+     "from_body": false
     },
     {
-     "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
-     "link": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo",
-     "published": "Sun, 13 Dec 2026 02:21:28 GMT",
-     "summary": "Mrs Bennet's unexpected feminist monologue to her husband has sparked debate among fans and critics When the new Pride and Prejudice TV series dropped a week ago, it instantly split the internet. There had been huge hype around the new Netflix adaptation, not least because of its star-studded cast, including Olivia Colman, Emma Corrin, Jack Lowden and Rufus Sewell.",
-     "from_body": true
+     "title": "黄仁勋称将重塑英伟达海外业务，以防范走私",
+     "link": "https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/",
+     "published": "Fri, 11 Dec 2026 10:54:24 +0800",
+     "summary": "这将是英伟达的一次重大转变。黄仁勋表示，英伟达将不再把芯片卖断给海外中间商，而是只允许中间商组装超级计算机，再由英伟达对外出租，以掌控其芯片的最终去向。 Kenny Holston/The New York Times 周四，英伟达首席执行官黄仁勋抵达国会山。",
+     "from_body": false
     },
     {
-     "title": "The hunt for missing flight MH370 is back on but will finding it solve the mystery?",
-     "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o",
-     "published": "Sun, 13 Dec 2026 00:27:57 GMT",
-     "summary": "The renewed search has brought fresh hope that the mystery may finally be solved, as families continue to endure more than a decade of uncertainty while awaiting answers about the aircraft's disappearance",
-     "from_body": true
+     "title": "在英伟达丑闻中，站在对立面的万斯与鲁比奥",
+     "link": "https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/",
+     "published": "Fri, 11 Dec 2026 10:07:42 +0800",
+     "summary": "两人被视为2028年共和党总统候选人的主要竞争者。他们为同一位总统效力，但在伊朗战争、人工智能的崛起等重大议题上存在分歧。黄仁勋事件更让他们站在了对立面。 Gabriela Bhaskar and Haiyun Jiang/The New York Times 副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。",
+     "from_body": false
     },
     {
-     "title": "Cocaine has never been cheaper, purer, more available - or more deadly",
-     "link": "https://www.bbc.co.uk/news/articles/cqde1jzkkw5wo",
-     "published": "Sun, 13 Dec 2026 01:08:30 GMT",
-     "summary": "Most mornings, around 10am, small bags of powdered cocaine were passed around the building site where Harrison worked in Essex. \"We used to call it our 'morning coffee',\" Harrison tells me. \"A couple of lines and a couple of cans to take the edge off.\"",
-     "from_body": true
+     "title": "巴菲特的开放式婚姻",
+     "link": "https://cn.nytimes.com/style/20261211/warren-buffett-astrid-menks-susie-buffett-marriage/",
+     "published": "Fri, 11 Dec 2026 08:03:02 +0800",
+     "summary": "这位“奥马哈先知”在投资上作风稳健，但在非传统爱情观上似乎具有超越时代的洞察力。早在“多伴侣关系”和“三人行”成为流行语之前，他就在婚姻中进行了实践。 Scott Olson/Getty Images 沃伦·巴菲特与第二任妻子阿斯特丽德·门克斯在2014年的太阳谷会议上。在巴菲特与第一任妻子苏西（她于2004年去世）婚姻存续期间，门克斯与巴菲特便保持着长期的开放式关系。",
+     "from_body": false
     },
     {
-     "title": "A £22 pigeon cap reveals how Britain's museums are changing and embracing 'vibes'",
-     "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko",
-     "published": "Sun, 13 Dec 2026 00:03:30 GMT",
-     "summary": "As a Cub Scout, I well remember my pocket money burning a hole in my cagoule pocket as we visited some museum or gallery. There was a thrill that came from spending cash at a gift shop - on a badge, or a pen with a comical moving picture.",
-     "from_body": true
+     "title": "想养狗但没条件？在中国，你可以用app租赁宠物",
+     "link": "https://cn.nytimes.com/china/20261209/china-pet-rental-app/",
+     "published": "Thu, 10 Dec 2026 11:12:11 +0800",
+     "summary": "收入低、房租高、居住空间狭小，许多年轻人负担不起养宠物的成本，租赁平台为他们提供了无需承担长期责任的陪伴。但也有动物权益组织批评该平台缺乏必要保障措施。 Lexie Li and Sylvia Xu 在中国，“汪步”应用的用户租来雪纳瑞犬“威士忌”和比格犬“奥斯卡”，带它们外出散步。",
+     "from_body": false
     },
     {
-     "title": "500 applications and no luck: A top student's battle to find a job in China",
-     "link": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o",
-     "published": "Sat, 12 Dec 2026 22:59:55 GMT",
-     "summary": "Xiao Zhang applied for 500 jobs over a year - but did not land even one With a knot of anxiety in her stomach, a wad of her family's savings, and a pack of ready-to-eat sausage her mother had squeezed into her luggage, *Xiao Zhang was ready to set off on a formidable journey – a job hunt in China's capital.",
-     "from_body": true
+     "title": "白宫通讯主任张振熙辞职：特朗普政府的“斗犬”",
+     "link": "https://cn.nytimes.com/usa/20261210/steven-cheung-trump-white-house/",
+     "published": "Thu, 10 Dec 2026 02:49:28 +0800",
+     "summary": "张振熙是特朗普的理想发言人，他的好斗、粗野、粗俗且极具冒犯性的表达成功传达了特朗普白宫的态度。他将美国政府的最高通讯职位完全用于攻击政府的批评者。 Al Drago for The New York Times 去年，白宫通讯主任张振熙在“空军一号”上。",
+     "from_body": false
     },
     {
-     "title": "Folic acid's addition to white flour may now save lives, says dad of boy with spina bifida",
-     "link": "https://www.bbc.co.uk/news/articles/cqkg5xx2w82zo",
-     "published": "Sun, 13 Dec 2026 06:27:44 GMT",
-     "summary": "Dad Aidan, 10-year-old Adam and mum Paula welcome the new law The father of a 10-year-old boy with spina bifida has said he believes a new law requiring food producers to add folic acid to non-wholemeal flour could save lives.",
-     "from_body": true
+     "title": "何为正义？如何应对暴力？梁杰财案引发亚裔思考与辩论",
+     "link": "https://cn.nytimes.com/usa/20261210/jacky-liang-subway-death-asian-american-reaction/",
+     "published": "Thu, 10 Dec 2026 02:20:38 +0800",
+     "summary": "这起杀戮案件再次凸显亚裔美国人社区长期以来在如何应对暴力问题上的分歧。部分亚裔主张加强执法力度、严厉打击犯罪，另一部分则侧重于寻找解决社会和经济弊病的方案。 Ryan Murphy/Getty Images 42岁的厨师梁杰财在乘坐纽约市地铁回家途中遭一群青少年殴打致死后，抗议的民众步行穿过布鲁克林大桥。",
+     "from_body": false
     },
     {
-     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-     "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o",
-     "published": "Sun, 13 Dec 2026 11:33:40 GMT",
-     "summary": "Gabe Firment (left) and Blake Miguez won the two last congressional contests in the US midterms The Republican Party has won the last two congressional contests in the US midterm elections following a runoff election in Louisiana, the BBC's US media partner CBS News has projected.",
-     "from_body": true
+     "title": "纽约市长马姆达尼就梁杰财案道歉",
+     "link": "https://cn.nytimes.com/usa/20261210/mamdani-jacky-liang-asian-leaders-subway-attack/",
+     "published": "Thu, 10 Dec 2026 02:19:38 +0800",
+     "summary": "马姆达尼与亚裔美国人社区领袖举行会议，表示自己对这起袭击事件的最初回应不够充分，现在的重点是“寻求伸张正义”。马姆达尼最初的回应被批评不够及时、缺乏共情。 Angelina Katsanis/Reuters 中国移民梁杰财在地铁遇袭身亡后，市长佐兰·马姆达尼周三邀请亚裔美国人团体与他会面。",
+     "from_body": false
     }
    ]
   },
   {
-   "name": "卫报 The Guardian",
+   "name": "BBC 中文",
    "error": null,
    "items": [
     {
-     "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
-     "published": "Fri, 11 Dec 2026 11:48:18 GMT",
-     "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country. Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.",
+     "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点",
+     "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad",
+     "published": "Sun, 13 Dec 2026 03:08:13 GMT",
+     "summary": "据中国官方媒体报导，中国国家主席习近平周日（12月13日）上午乘专机离开北京，应美国总统特朗普邀请，赴美国佛罗里达州迈阿密出席二十国集团（G20）领导人第二十一次峰会。 白宫确认特朗普将在G20会后与习近平进行小规模双边晚宴，预期不会有重大事宜宣布。中国驻美大使谢峰表示，这次访美将「为中美关系稳定发展继续注入强劲动能，实现中美关系历史性、标志性『大年』的圆满收官。」 一年四会，本身就创了纪录。今年5月，特朗普访问北京，双方谈及晶片与波音采购；9月，习近平对美国进行国事访问，白宫会谈涉及关税对等调降与恢复军事沟通；11月，两人在深圳APEC峰会再度会晤，并与普京举行中美俄三方峰会。",
+     "from_body": true
+    },
+    {
+     "title": "美国多地举行悼念集会，遇害厨师梁杰财的家人呼吁团结",
+     "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad",
+     "published": "Sun, 13 Dec 2026 03:35:22 GMT",
+     "summary": "在布鲁克林举行的一场悼念活动上，遇害者梁杰财（Liang Jie Cai，暱称Jacky）的家人呼吁团结起来。支持者高喊「我们都是梁杰财」（We are Jacky）的口号，要求改善公共安全、追究责任、加强对亚裔美国人的保护。 上个月发生的袭击事件在美国和中国引发广泛的愤怒。针对涉案的三名未成年人，检察官并未以仇恨罪起诉他们，其中一名男童案发时年仅12岁。 梁杰财的表弟吴继明（音译Jiming Wu）在布鲁克林的悼念活动上发言，感谢现场及世界各地人士的支持。他引用一句中国俗语，呼吁大家团结。",
+     "from_body": true
+    },
+    {
+     "title": "投了500份求职申请仍没回音：中国顶尖大学优异生的求职之战",
+     "link": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad",
+     "published": "Sun, 13 Dec 2026 10:23:03 GMT",
+     "summary": "她胃里一阵翻腾，焦虑不安，拿著家里的几千块钱、以及母亲塞进行李的一包哈尔滨红肠，小张准备踏上一段艰难的旅程——前往中国首都求职。 过去一年，她申请了超过500份工作，却始终没有成功。最初，她在北京的大学宿舍里开始寻找工作，之后回到位于北方边陲老工业地带的家乡哈尔滨阿城，在她儿时的家中继续求职。 作为一名优等生，她一直按部就班，做足了所有准备。然而，去年9月的一个清晨，站在火车站的她不禁眼泛泪光，她知道原先的计划已经失败，必须改变策略。",
+     "from_body": true
+    },
+    {
+     "title": "中国汽车正在全球取代日本车吗？相似的剧本，迥异的时代",
+     "link": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad",
+     "published": "Sun, 13 Dec 2026 05:02:29 GMT",
+     "summary": "上世纪七八十年代，日本小型车大量驶入美国市场。底特律的工人在街头砸毁丰田汽车，华盛顿向东京施压，要求限制出口。日本车企随后转身，把工厂建到了美国中西部。 标志性的一刻发生在2026年第三季：市场研究机构Dataforce的数据显示，当季中国品牌在欧洲的注册量同比增长约一倍，市场份额达12.7%，首次在一个完整季度内超过日本品牌的11.9%。五年前，这个数字还只有约1%。 这不是孤立的市场波动。在中国本土，日系品牌9月零售份额跌至10.7%，不及2020年峰值23.1%的一半；在日系深耕逾半个世纪的东南亚，中日车企同样此消彼长。美国研究机构Mobility Global的统计显示，今年前9个月，中国汽车在39个国家和地区的销售份额超过日系。",
+     "from_body": true
+    },
+    {
+     "title": "为何拥抱独处有助改善心理健康",
+     "link": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad",
+     "published": "Sun, 13 Dec 2026 10:07:17 GMT",
+     "summary": "很少有事情比独处更让我沮丧。我属于那种需要与人相伴才能充满活力的人，因此即便只是短暂的独处，对我来说也难以忍受。不过，或许我该转换一下心态。 这些研究结果出炉之际，全球估计约有16%的人感到孤独。虽然这些研究未必能解决长期孤立所带来的后果，但却为那些在独处时感到挣扎的人，提供了一种新的应对方法。这也显示出，每个人都能从短暂的独处时光中获益。 「如果将独处视为社交失败或遭到排挤的证明，这可能会加剧孤独感，」奥地利维也纳大学（University of Vienna）的亚娜·尼基廷（Jana Nikitin）解释。「但若将其视为休息、自主、反思或调节情绪的机会，独处带来的威胁感便会降低，甚至可能获益。」",
+     "from_body": true
+    },
+    {
+     "title": "「在街上不要说中文」：东京推人落轨案后，在日华人夹在悲伤与敌意之间",
+     "link": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad",
+     "published": "Fri, 11 Dec 2026 09:01:26 GMT",
+     "summary": "加班到晚上9点后，花店早已关门，洸希只好转到超市。他买了白菊花与雏菊相衬的花束，前往东京马喰町站外献花，悼念一名19岁的日本女大学生。 看到新闻的那刻，洸希感到不可思议，而得知嫌疑人为中国籍时，他不禁想：「居然又出现了一个很敏感的三个字，就是『中国籍』那三个字。」 上周一（11月30）傍晚，一名中国籍留学生在东京马喰町站，把女大学生簗瀬遥（Haruka Yanase）推落铁轨致死。嫌疑人张雨轩遭警方当场拘捕，上周三（12月2日）因涉嫌杀人罪被移送检方。",
+     "from_body": true
+    },
+    {
+     "title": "中央经济工作会议定调2027：就业跃升为最大关切",
+     "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad",
+     "published": "Fri, 11 Dec 2026 11:19:33 GMT",
+     "summary": "中共中央经济工作会议12月9日至10日在北京举行。这场每年岁末召开的高层会议，是观察中国来年经济政策基调的重要窗口。 今年的会后通稿中 ，「就业」出现12次，被提到了前所未有的高度。 外界惯于从通稿的字里行间，揣测中国经济在2027年面临的挑战以及北京的应对之策。专家们普遍相信，明年的国内生产总值（GDP）增长目标、赤字率等关键指标已在党内达成一致，但按惯例，要到明年3月的全国「两会」才会正式公布。",
+     "from_body": true
+    },
+    {
+     "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？",
+     "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad",
+     "published": "Fri, 11 Dec 2026 10:07:58 GMT",
+     "summary": "美国科技公司Meta近日于香港、台湾推出名为「Muse」的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。 有别于只会「问答」的聊天机器人，人工智能代理能协助用户「办事」，自动处理格价、订票、电邮等生活事务。但科技专家警告，免费的应用背后有代价，大量个人资料或会被科技公司利用。 「你觉得Meta和Muse会做慈善吗？大家要醒一醒，不要只顾著使用，你使用会贡献很多资料。」香港软件及应用程式安全研究员赖灼东对BBC中文说。",
+     "from_body": true
+    },
+    {
+     "title": "哈里、梅根、马克龙全遭殃 道德黑客曝光护照资料外泄事件",
+     "link": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad",
+     "published": "Fri, 11 Dec 2026 13:34:06 GMT",
+     "summary": "一名美国安全研究员在网上发布了一些照片，显示似乎是属于知名人士、经过遮盖处理的护照，这其中包括英国萨塞克斯公爵哈里王子及公爵夫人梅根（Prince Harry and Meghan, Duke and Duchess of Sussex）。 伊顿·兹维尔（Eaton Zveare）告诉 BBC，他利用六个国家出入境与移民管理系统中的漏洞，取得了数百万人的资料，并表示这些弱点如今已被修复。 他还分享了看似属于前英国首相贝理雅爵士（Sir Tony Blair）和约翰逊（Boris Johnson）的护照，并称这些资料是经由尼日利亚取得。此外还有法国总统艾曼纽尔·马克龙（Emmanuel Macron；马克宏）及 OpenAI 创办人山姆·奥特曼（Sam Altman；阿尔特曼）的签证申请资料。",
+     "from_body": true
+    },
+    {
+     "title": "特朗普称曾就梁杰财案致电习近平 市长曼达尼就回应迟缓致歉",
+     "link": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad",
+     "published": "Fri, 11 Dec 2026 13:53:26 GMT",
+     "summary": "美国总统特朗普（Donald Trump；川普）表示，他日前就中国移民厨师梁杰财（Jacky Liang Jie Cai）遇袭身亡事件与中国国家主席习近平通话。 与此同时， 纽约市长佐兰·曼达尼（Zohran Mamdani；马姆达尼） 据称在闭门会晤美国亚裔社群领袖时，就梁杰财命案发生后回应过慢致歉。 11月25日，42岁中国籍厨师梁杰财在纽约地铁列车及其后的月台上遭三名年轻人袭击，其中包括一名案发时12岁的男童。他于数日后伤重不治。",
+     "from_body": true
+    },
+    {
+     "title": "纽约地铁有多少罪案？",
+     "link": "https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad",
+     "published": "Fri, 11 Dec 2026 13:49:05 GMT",
+     "summary": "中国移民梁杰财在纽约地铁遇袭身亡，让外界再次关注当地公共交通系统的治安问题。资料显示，当地公共交通系统内的谋杀案同比增加了一倍多，今年截止目前共有10宗。",
      "from_body": false
     },
     {
-     "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-     "published": "Thu, 10 Dec 2026 17:42:51 GMT",
-     "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations. The Home Office said it was the first time visas had been suspended for…",
-     "from_body": false
-    },
-    {
-     "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-     "link": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
-     "published": "Thu, 10 Dec 2026 12:00:27 GMT",
-     "summary": "Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’ The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict. The investigation by the Centre for Information Resilience (CIR) blames the government’s…",
-     "from_body": false
-    },
-    {
-     "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-     "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
-     "published": "Thu, 10 Dec 2026 06:00:20 GMT",
-     "summary": "Shoppers unwittingly supporting an industry that can subject birds to painful feather removal, campaigners say Seven leading fashion retailers, including River Island and Anthropologie, have been selling products made with real ostrich feathers labelled as fake, an investigation has found. Campaigners said shoppers seeking to avoid animal cruelty were unwittingly supporting an industry in which…",
-     "from_body": false
-    },
-    {
-     "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-     "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
-     "published": "Thu, 10 Dec 2026 06:00:20 GMT",
-     "summary": "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations. The documents, seen by the Guardian, show…",
-     "from_body": false
-    },
-    {
-     "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-     "link": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
-     "published": "Fri, 11 Dec 2026 12:00:06 GMT",
-     "summary": "Money, reportedly shipped in airplanes, is from Venezuelan oil sales after US took over financial management The US government shipped more than half a billion dollars in cash to Venezuela’s central bank from July to September 2026 after taking control of the country’s oil revenues following the capture of President Nicolás Maduro. A person familiar with the operation said the cash was shipped…",
-     "from_body": false
-    },
-    {
-     "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-     "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
-     "published": "Fri, 11 Dec 2026 06:23:16 GMT",
-     "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel. The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west…",
-     "from_body": false
-    },
-    {
-     "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-     "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-     "published": "Thu, 10 Dec 2026 20:13:00 GMT",
-     "summary": "‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment The buyer of the $5.8m (£4.4m) “ revenge dress ” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile. The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after Page Six reported that they did so for two…",
-     "from_body": false
-    },
-    {
-     "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
-     "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
-     "published": "Thu, 10 Dec 2026 20:12:34 GMT",
-     "summary": "Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”. Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of…",
-     "from_body": false
-    },
-    {
-     "title": "Chileans turn on far-right president who took power after election landslide",
-     "link": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
-     "published": "Thu, 10 Dec 2026 11:00:26 GMT",
-     "summary": "José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency. Chileans across the political spectrum appear to be…",
-     "from_body": false
-    },
-    {
-     "title": "French journalist accused of making up visit to North Korea for new book",
-     "link": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-     "published": "Fri, 11 Dec 2026 13:29:19 GMT",
-     "summary": "Anne-Isabelle Tollet faces scrutiny over account of running in Pyongyang marathon after experts cast doubt on trip A French journalist is facing scrutiny after claims that her new book about travelling to North Korea to participate in the Pyongyang marathon is a false account and that she did not actually go to the country. Anne-Isabelle Tollet, who has worked for the TV news channel France 24…",
-     "from_body": false
-    },
-    {
-     "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-     "link": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
-     "published": "Fri, 11 Dec 2026 10:32:12 GMT",
-     "summary": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo…",
-     "from_body": false
+     "title": "花23万元能买个「铁饭碗」？BBC调查中国的招聘陷阱",
+     "link": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad",
+     "published": "Thu, 10 Dec 2026 15:09:21 GMT",
+     "summary": "2025年5月一个飘著细雨的早晨，24岁的中国毕业生小晒（化名），蹬著一辆锈迹斑斑的自行车，穿过天津的大街小巷。他一路经过低矮的老社区、便利商店，空气中飘著早餐店刚出炉的包子的香气。街道逐渐变宽，他转入沿著海河延伸的繁华商业区。 他的目的地是一栋光鲜亮丽的摩天大楼。他的新雇主——中食（天津）物产集团有限公司（下简称「中食物产」）——租下了39楼整整一层办公大楼。大厦入口处的一张宣传海报上写著：「名企聚集地，出入皆非凡」。",
+     "from_body": true
     }
    ]
   }
