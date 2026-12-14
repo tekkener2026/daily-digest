@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T11:45:04.326703+08:00",
+ "generated_at": "2026-12-14T15:46:03.459764+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,34 @@
    "error": null,
    "items": [
     {
+     "title": "甘肃地震致至少61人死亡",
+     "link": "https://cn.nytimes.com/china/20261214/china-earthquake-gansu/",
+     "published": "Mon, 14 Dec 2026 02:47:09 +0800",
+     "summary": "据中国官方媒体报道，地震造成至少61人死亡、121人受伤，6000多间房屋倒塌，另有44人被困。震中位于甘肃和宁夏交界的高海拔农村地区，救援人员在冰雪中展开救援。 Gansu Fire and Rescue Corps/Xinhua, via Associated Press 周一，地震发生后，白银市的救援人员正准备展开行动。",
+     "from_body": false
+    },
+    {
+     "title": "流行文化偶像？旧金山举办黄仁勋模仿大赛",
+     "link": "https://cn.nytimes.com/technology/20261214/san-francisco-jensen-huang-look-alike-contest/",
+     "published": "Mon, 14 Dec 2026 01:12:44 +0800",
+     "summary": "黄仁勋在丑闻曝光迅速后成为重要的流行文化人物，“撞脸大赛“也在各地出现。在人工智能热潮的中心旧金山，有十几名身穿皮夹克、灰白头发的模仿者角逐100美元奖金。 Heather Diehl for The New York Times 周六下午，黄仁勋撞脸大赛的参赛者在旧金山米申多洛雷斯公园排成一排。他们当然全都穿着皮夹克。",
+     "from_body": false
+    },
+    {
+     "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
+     "link": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/",
+     "published": "Mon, 14 Dec 2026 12:28:19 +0800",
+     "summary": "根据时报民调，美国选民如今对巴勒斯坦人的同情略多于对以色列人的同情，大多数选民反对向以色列提供更多援助。以色利新政府面临的首要问题之一就是如何修复美以关系。 Abir Sultan/Agence France-Presse — Getty Images 周四，本雅明·内塔尼亚胡在以色列议会。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普希望实现“无核化”，中国则在寻求核扩张",
+     "link": "https://cn.nytimes.com/world/20261214/trump-xi-china-denuclearization/",
+     "published": "Mon, 14 Dec 2026 11:54:15 +0800",
+     "summary": "一项关于中国秘密核燃料制造综合设施的研究显示，习近平可能正在寻找加速核武库扩张的途径，部分手段是利用一个能够大规模提纯钚的秘密强力激光设施群。 Mark Schiefelbein/Associated Press 2019年北京阅兵式上，载有洲际弹道导弹的中国军车。",
+     "from_body": false
+    },
+    {
      "title": "纽约市民为梁杰财举行烛光悼念活动",
      "link": "https://cn.nytimes.com/usa/20261214/liang-jiecai-vigil-nyc/",
      "published": "Mon, 14 Dec 2026 11:21:29 +0800",
@@ -242,34 +270,6 @@
      "published": "Fri, 11 Dec 2026 11:44:28 +0800",
      "summary": "本案中两名年龄较小的袭击者将在家庭法院受审。一些政界人士和因梁杰财遇害而感到愤怒的人呼吁重新审视纽约州法律，他们认为现行法律在追究青少年责任方面力度不足。 Angela Weiss/Agence France-Presse — Getty Images 两名年龄较小的青少年将因对梁杰财实施致命袭击一案，在家庭法院面临指控。",
      "from_body": false
-    },
-    {
-     "title": "家人称美国地震学家陈友麟在中国被秘密审判",
-     "link": "https://cn.nytimes.com/world/20261211/china-trump-north-korea-seismologist-trial/",
-     "published": "Fri, 11 Dec 2026 11:19:27 +0800",
-     "summary": "陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押，当局指控他从事间谍活动。其妻子表示，中国于10月对其案件进行了闭门审理。 Yufang Rong, via Reuters 陈友麟与妻子荣玉仿，照片拍摄日期不详。陈友麟曾在美国政府资助下开展有关朝鲜核试验的研究，2024年在中国被拘押。",
-     "from_body": false
-    },
-    {
-     "title": "黄仁勋称将重塑英伟达海外业务，以防范走私",
-     "link": "https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/",
-     "published": "Fri, 11 Dec 2026 10:54:24 +0800",
-     "summary": "这将是英伟达的一次重大转变。黄仁勋表示，英伟达将不再把芯片卖断给海外中间商，而是只允许中间商组装超级计算机，再由英伟达对外出租，以掌控其芯片的最终去向。 Kenny Holston/The New York Times 周四，英伟达首席执行官黄仁勋抵达国会山。",
-     "from_body": false
-    },
-    {
-     "title": "在英伟达丑闻中，站在对立面的万斯与鲁比奥",
-     "link": "https://cn.nytimes.com/usa/20261211/rubio-vance-nvidia/",
-     "published": "Fri, 11 Dec 2026 10:07:42 +0800",
-     "summary": "两人被视为2028年共和党总统候选人的主要竞争者。他们为同一位总统效力，但在伊朗战争、人工智能的崛起等重大议题上存在分歧。黄仁勋事件更让他们站在了对立面。 Gabriela Bhaskar and Haiyun Jiang/The New York Times 副总统万斯带有孤立主义倾向，而国务卿鲁比奥则更像是共和党传统派系中的一名鹰派人物。",
-     "from_body": false
-    },
-    {
-     "title": "巴菲特的开放式婚姻",
-     "link": "https://cn.nytimes.com/style/20261211/warren-buffett-astrid-menks-susie-buffett-marriage/",
-     "published": "Fri, 11 Dec 2026 08:03:02 +0800",
-     "summary": "这位“奥马哈先知”在投资上作风稳健，但在非传统爱情观上似乎具有超越时代的洞察力。早在“多伴侣关系”和“三人行”成为流行语之前，他就在婚姻中进行了实践。 Scott Olson/Getty Images 沃伦·巴菲特与第二任妻子阿斯特丽德·门克斯在2014年的太阳谷会议上。在巴菲特与第一任妻子苏西（她于2004年去世）婚姻存续期间，门克斯与巴菲特便保持着长期的开放式关系。",
-     "from_body": false
     }
    ]
   },
@@ -278,17 +278,31 @@
    "error": null,
    "items": [
     {
-     "title": "中国官方媒体：甘肃发生地震 39人死亡",
+     "title": "中国甘肃地震致61人死亡 应急人员在严寒下搜救",
      "link": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad",
-     "published": "Mon, 14 Dec 2026 02:49:07 GMT",
-     "summary": "正在美国出席二十国集团（G20）领导人峰会的中国国家主席习近平作出指示，要求「全力开展搜救」，「最大限度减少人员伤亡」。 白银市素有「铜城」之称，是一座在1950年代因大规模铜及金属开采业而兴起的新兴城市。如今该市人口约150万，其中约40万人居住在受灾的会宁县。",
+     "published": "Mon, 14 Dec 2026 05:18:31 GMT",
+     "summary": "中国当局表示，地震发生在当地时间周一（12月14日）05:13（格林尼治标准时间21:13），震央位于白银市会宁县，震源深度10公里。 正在美国出席二十国集团（G20）领导人峰会的中国国家主席习近平作出指示，要求「全力开展搜救」，「最大限度减少人员伤亡」。 白银市素有「铜城」之称，是一座在1950年代因大规模铜及金属开采业而兴起的新兴城市。如今该市人口约150万，其中约40万人居住在受灾的会宁县。",
      "from_body": true
     },
     {
-     "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点",
-     "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad",
-     "published": "Sun, 13 Dec 2026 03:08:13 GMT",
-     "summary": "据中国官方媒体报导，中国国家主席习近平周日（12月13日）上午乘专机离开北京，应美国总统特朗普邀请，赴美国佛罗里达州迈阿密出席二十国集团（G20）领导人第二十一次峰会。 白宫确认特朗普将在G20会后与习近平进行小规模双边晚宴，预期不会有重大事宜宣布。中国驻美大使谢峰表示，这次访美将「为中美关系稳定发展继续注入强劲动能，实现中美关系历史性、标志性『大年』的圆满收官。」 一年四会，本身就创了纪录。今年5月，特朗普访问北京，双方谈及晶片与波音采购；9月，习近平对美国进行国事访问，白宫会谈涉及关税对等调降与恢复军事沟通；11月，两人在深圳APEC峰会再度会晤，并与普京举行中美俄三方峰会。",
+     "title": "习近平抵美出席G20：特朗普未亲自接机，白宫为何降低「习特会」期待？",
+     "link": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad",
+     "published": "Mon, 14 Dec 2026 07:16:12 GMT",
+     "summary": "中国国家主席习近平周日（12月13日）抵达美国佛罗里达州迈阿密，出席二十国集团（G20）峰会。与今年9月访美时不同，美国总统特朗普此次并未亲自前往机场迎接。 多位学者对BBC中文指出，特朗普未亲自接机不宜被过度解读。尽管中美双方仍希望透过领导人会晤取得进展，但美国国内政治掣肘、双方尚未解决的政策分歧，以及北京对未来政治局势的考量，都可能限制此次会晤取得重大突破的空间。 据中国官媒报道，习近平抵达迈阿密国际机场时，现场铺设红地毯，礼兵分列两侧，美国政府高级官员到场迎接，但报道并未透露美方接机官员的身份。中国驻美大使谢锋亦到场迎接。",
+     "from_body": true
+    },
+    {
+     "title": "G20峰会：特朗普如何将迈阿密变成全球政治中心",
+     "link": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad",
+     "published": "Mon, 14 Dec 2026 04:34:53 GMT",
+     "summary": "在迈阿密灼热的阳光下，全球最大经济体的领导人将于周一与周二（12月14-15日）齐聚，参加在美国总统唐纳德·特朗普（Donald Trump 川普）私人度假村举行的G20峰会。 去年9月，特朗普宣布他将于迈阿密-戴德县的酒店与高尔夫度假村特朗普国家多拉尔（Trump National Doral）主办各国元首峰会。 这个选择并非巧合。近年来，南佛罗里达州曾主办乌克兰战争相关谈判，成为监督尼古拉斯·马杜罗（Nicolás Maduro）被逮捕的行动中心，并成为总统意识形态盟友的聚会地。",
+     "from_body": true
+    },
+    {
+     "title": "遭丈夫下药、陌生人性侵，英国女子：「这种事可能发生在任何人身上」",
+     "link": "https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad",
+     "published": "Mon, 14 Dec 2026 06:22:41 GMT",
+     "summary": "乔安妮（Joanne Young）的丈夫多年来一直对她下药并强奸她，还容许其他男子在她失去知觉时性侵她。她表示，这种事情可能发生在任何人身上。 乔安妮接受BBC《新闻之夜》（Newsnight）节目独家访问时表示，自己对长期遭受性侵的经历毫无记忆。她说，过去一直以为自己20年的婚姻生活「快乐」。 前保守党地方议员兼商人菲腊·杨（Philip Young；菲利普·杨）今年较早前承认56项性罪行，其中48项涉及乔安妮，包括对她下药、性侵犯及强奸。",
      "from_body": true
     },
     {
@@ -310,6 +324,13 @@
      "link": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad",
      "published": "Sun, 13 Dec 2026 03:35:22 GMT",
      "summary": "在布鲁克林举行的一场悼念活动上，遇害者梁杰财（Liang Jie Cai，暱称Jacky）的家人呼吁团结起来。支持者高喊「我们都是梁杰财」（We are Jacky）的口号，要求改善公共安全、追究责任、加强对亚裔美国人的保护。 上个月发生的袭击事件在美国和中国引发广泛的愤怒。针对涉案的三名未成年人，检察官并未以仇恨罪起诉他们，其中一名男童案发时年仅12岁。 梁杰财的表弟吴继明（音译Jiming Wu）在布鲁克林的悼念活动上发言，感谢现场及世界各地人士的支持。他引用一句中国俗语，呼吁大家团结。",
+     "from_body": true
+    },
+    {
+     "title": "习近平赴美出席G20峰会：接机规格、贸易、AI、能源等四大看点",
+     "link": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad",
+     "published": "Sun, 13 Dec 2026 03:08:13 GMT",
+     "summary": "据中国官方媒体报导，中国国家主席习近平周日（12月13日）上午乘专机离开北京，应美国总统特朗普邀请，赴美国佛罗里达州迈阿密出席二十国集团（G20）领导人第二十一次峰会。 白宫确认特朗普将在G20会后与习近平进行小规模双边晚宴，预期不会有重大事宜宣布。中国驻美大使谢峰表示，这次访美将「为中美关系稳定发展继续注入强劲动能，实现中美关系历史性、标志性『大年』的圆满收官。」 一年四会，本身就创了纪录。今年5月，特朗普访问北京，双方谈及晶片与波音采购；9月，习近平对美国进行国事访问，白宫会谈涉及关税对等调降与恢复军事沟通；11月，两人在深圳APEC峰会再度会晤，并与普京举行中美俄三方峰会。",
      "from_body": true
     },
     {
@@ -338,27 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad",
      "published": "Sun, 13 Dec 2026 10:07:17 GMT",
      "summary": "很少有事情比独处更让我沮丧。我属于那种需要与人相伴才能充满活力的人，因此即便只是短暂的独处，对我来说也难以忍受。不过，或许我该转换一下心态。 这些研究结果出炉之际，全球估计约有16%的人感到孤独。虽然这些研究未必能解决长期孤立所带来的后果，但却为那些在独处时感到挣扎的人，提供了一种新的应对方法。这也显示出，每个人都能从短暂的独处时光中获益。 「如果将独处视为社交失败或遭到排挤的证明，这可能会加剧孤独感，」奥地利维也纳大学（University of Vienna）的亚娜·尼基廷（Jana Nikitin）解释。「但若将其视为休息、自主、反思或调节情绪的机会，独处带来的威胁感便会降低，甚至可能获益。」",
-     "from_body": true
-    },
-    {
-     "title": "中央经济工作会议定调2027：就业跃升为最大关切",
-     "link": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad",
-     "published": "Fri, 11 Dec 2026 11:19:33 GMT",
-     "summary": "中共中央经济工作会议12月9日至10日在北京举行。这场每年岁末召开的高层会议，是观察中国来年经济政策基调的重要窗口。 今年的会后通稿中 ，「就业」出现12次，被提到了前所未有的高度。 外界惯于从通稿的字里行间，揣测中国经济在2027年面临的挑战以及北京的应对之策。专家们普遍相信，明年的国内生产总值（GDP）增长目标、赤字率等关键指标已在党内达成一致，但按惯例，要到明年3月的全国「两会」才会正式公布。",
-     "from_body": true
-    },
-    {
-     "title": "Muse登陆台湾香港：AI代理能做什么？风险怎么防？",
-     "link": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad",
-     "published": "Fri, 11 Dec 2026 10:07:58 GMT",
-     "summary": "美国科技公司Meta近日于香港、台湾推出名为「Muse」的人工智能代理（AI agent），迅速登上两地的苹果App Store免费应用程式排行榜首位。 有别于只会「问答」的聊天机器人，人工智能代理能协助用户「办事」，自动处理格价、订票、电邮等生活事务。但科技专家警告，免费的应用背后有代价，大量个人资料或会被科技公司利用。 「你觉得Meta和Muse会做慈善吗？大家要醒一醒，不要只顾著使用，你使用会贡献很多资料。」香港软件及应用程式安全研究员赖灼东对BBC中文说。",
-     "from_body": true
-    },
-    {
-     "title": "哈里、梅根、马克龙全遭殃 道德黑客曝光护照资料外泄事件",
-     "link": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad",
-     "published": "Fri, 11 Dec 2026 13:34:06 GMT",
-     "summary": "一名美国安全研究员在网上发布了一些照片，显示似乎是属于知名人士、经过遮盖处理的护照，这其中包括英国萨塞克斯公爵哈里王子及公爵夫人梅根（Prince Harry and Meghan, Duke and Duchess of Sussex）。 伊顿·兹维尔（Eaton Zveare）告诉 BBC，他利用六个国家出入境与移民管理系统中的漏洞，取得了数百万人的资料，并表示这些弱点如今已被修复。 他还分享了看似属于前英国首相贝理雅爵士（Sir Tony Blair）和约翰逊（Boris Johnson）的护照，并称这些资料是经由尼日利亚取得。此外还有法国总统艾曼纽尔·马克龙（Emmanuel Macron；马克宏）及 OpenAI 创办人山姆·奥特曼（Sam Altman；阿尔特曼）的签证申请资料。",
      "from_body": true
     }
    ]
