@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T03:55:05.364790+08:00",
- "sources_ok": 3,
+ "generated_at": "2026-12-16T07:56:04.682026+08:00",
+ "sources_ok": 4,
  "sources_total": 4,
  "sources": [
   {
@@ -98,6 +98,41 @@
    "error": null,
    "items": [
     {
+     "title": "黄仁勋缺席特朗普晚宴，美议员促收紧对华AI芯片出口管制",
+     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261215-%E9%BB%84%E4%BB%81%E5%8B%8B%E7%BC%BA%E5%B8%AD%E7%89%B9%E6%9C%97%E6%99%AE%E6%99%9A%E5%AE%B4%EF%BC%8C%E7%BE%8E%E8%AE%AE%E5%91%98%E4%BF%83%E6%94%B6%E7%B4%A7%E5%AF%B9%E5%8D%8Eai%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6",
+     "published": "Tue, 15 Dec 2026 20:50:18 GMT",
+     "summary": "美国国会对先进人工智能（AI）芯片流向中国的疑虑升温。 众议院中国问题特别委员会主席穆勒纳尔（John Moolenaar）敦促特朗普政府进一步收紧对华芯片出口限制，包括扩大受制裁中国企业名单，以及限制中国企业透过海外及美国境内数据中心租用AI运算资源。 与此同时，美国国会正加大对英伟达（Nvidia）及其执行长黄仁勋的关注，调查受管制的美国先进芯片会否透过第三方流入中国。 黄仁勋虽获邀，但最终还是没有出席特朗普晚宴。",
+     "from_body": false
+    },
+    {
+     "title": "中欧关系：G20峰会期间，习近平一边释放积极信号，一边展示强硬立场",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261215-%E4%B8%AD%E6%AC%A7%E5%85%B3%E7%B3%BB-g20%E5%B3%B0%E4%BC%9A%E6%9C%9F%E9%97%B4%EF%BC%8C%E4%B9%A0%E8%BF%91%E5%B9%B3%E4%B8%80%E8%BE%B9%E9%87%8A%E6%94%BE%E7%A7%AF%E6%9E%81%E4%BF%A1%E5%8F%B7%EF%BC%8C%E4%B8%80%E8%BE%B9%E5%B1%95%E7%A4%BA%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
+     "published": "Tue, 15 Dec 2026 23:45:55 GMT",
+     "summary": "欢迎收听要闻分析节目，本次节目的主题是看G20峰会期间，中国国家主席习近平先后会见欧盟委员会主席冯德莱恩、欧洲理事会主席科斯塔和法国总统马克龙。",
+     "from_body": false
+    },
+    {
+     "title": "俄外长：美方较欧洲更理解俄罗斯立场",
+     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261215-%E4%BF%84%E5%A4%96%E9%95%BF-%E7%BE%8E%E6%96%B9%E8%BE%83%E6%AC%A7%E6%B4%B2%E6%9B%B4%E7%90%86%E8%A7%A3%E4%BF%84%E7%BD%97%E6%96%AF%E7%AB%8B%E5%9C%BA",
+     "published": "Tue, 15 Dec 2026 20:15:56 GMT",
+     "summary": "俄罗斯外长拉夫罗夫星期二表示，美国比欧洲更愿意了解俄罗斯发动乌克兰战争的“根本原因”，并形容与美方的接触专业、坦率，甚至带有友好气氛。法新社报道，拉夫罗夫是在美国佛罗里达州出席二十国集团（G20）峰会期间作出上述表示。",
+     "from_body": false
+    },
+    {
+     "title": "德国极右翼州长推“遣返办公室” 加快驱逐移民",
+     "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261215-%E5%BE%B7%E5%9B%BD%E6%9E%81%E5%8F%B3%E7%BF%BC%E5%B7%9E%E9%95%BF%E6%8E%A8-%E9%81%A3%E8%BF%94%E5%8A%9E%E5%85%AC%E5%AE%A4-%E5%8A%A0%E5%BF%AB%E9%A9%B1%E9%80%90%E7%A7%BB%E6%B0%91",
+     "published": "Tue, 15 Dec 2026 20:12:04 GMT",
+     "summary": "德国东部萨克森—安哈尔特州新任州长、西格蒙德星期二首次在州议会发表施政演说，宣布将设立“遣返办公室”，加快遣返没有合法居留权的移民，兑现竞选时主打的强硬移民政策。路透社报道，西格蒙德所属的德国另类选择党，也就是AfD，在9月州选中历史性胜选，这是该党首次执掌德国一个联邦州政府。",
+     "from_body": false
+    },
+    {
+     "title": "法国人口出生率的下降速度开始放缓",
+     "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261215-%E6%B3%95%E5%9B%BD%E4%BA%BA%E5%8F%A3%E5%87%BA%E7%94%9F%E7%8E%87%E7%9A%84%E4%B8%8B%E9%99%8D%E9%80%9F%E5%BA%A6%E5%BC%80%E5%A7%8B%E6%94%BE%E7%BC%93",
+     "published": "Tue, 15 Dec 2026 19:58:29 GMT",
+     "summary": "根据法国国家人口研究所12月15日发布的年度报告，法国人口出生率的下降开始放缓，法国生育率下降的周期可能即将结束。",
+     "from_body": false
+    },
+    {
      "title": "美制裁将生效 ICC吁欧盟立即行动",
      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261215-%E7%BE%8E%E5%88%B6%E8%A3%81%E5%B0%86%E7%94%9F%E6%95%88-icc%E5%90%81%E6%AC%A7%E7%9B%9F%E7%AB%8B%E5%8D%B3%E8%A1%8C%E5%8A%A8",
      "published": "Tue, 15 Dec 2026 19:06:34 GMT",
@@ -145,48 +180,98 @@
      "published": "Tue, 15 Dec 2026 17:24:44 GMT",
      "summary": "据共同社报导，日本首相高市早苗于周二（15日）在二十国集团峰会会场内，与中国国家主席习近平进行了数分钟的交谈。具体内容不明。",
      "from_body": false
-    },
-    {
-     "title": "特朗普：我和习近平处得来，这是一件积极的事",
-     "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261215-%E7%89%B9%E6%9C%97%E6%99%AE-%E6%88%91%E5%92%8C%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%A4%84%E5%BE%97%E6%9D%A5%EF%BC%8C%E8%BF%99%E6%98%AF%E4%B8%80%E4%BB%B6%E7%A7%AF%E6%9E%81%E7%9A%84%E4%BA%8B",
-     "published": "Tue, 15 Dec 2026 16:54:39 GMT",
-     "summary": "美国总统特朗普（Donald Trump）周二在二十国集团峰会场边与来自亚美尼亚、阿塞拜疆、哈萨克斯坦、乌兹别克斯坦和土耳其的领导人举行了《特朗普国际和平与繁荣之路协议》签署仪式。期间，特朗普谈到，自己喜欢中国国家主席习近平，并称“我想他也喜欢我；如果不是这样，他也不会能这样做；我的意思是，他说过，你知道，他不能与许多人有这样的关系，而我们之间的关系非常好，这是一件非常好的事”。",
-     "from_body": false
-    },
-    {
-     "title": "涉受限芯片 阿里合伙人持股公司据报是被美起诉的邵树伟关联公司算力客户",
-     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261215-%E6%B6%89%E5%8F%97%E9%99%90%E8%8A%AF%E7%89%87-%E9%98%BF%E9%87%8C%E5%90%88%E4%BC%99%E4%BA%BA%E6%8C%81%E8%82%A1%E5%85%AC%E5%8F%B8%E6%8D%AE%E6%8A%A5%E6%98%AF%E8%A2%AB%E7%BE%8E%E8%B5%B7%E8%AF%89%E7%9A%84%E9%82%B5%E6%A0%91%E4%BC%9F%E5%85%B3%E8%81%94%E5%85%AC%E5%8F%B8%E7%AE%97%E5%8A%9B%E5%AE%A2%E6%88%B7",
-     "published": "Tue, 15 Dec 2026 14:29:27 GMT",
-     "summary": "据彭博社报导，一家由阿里巴巴集团高管控制的上海公司，曾是与总部位于新加坡的云计算公司Megaspeed的前高管黄乐和刚刚宣布辞去利通电子董事长职务的邵树伟关联公司的大型算力客户。黄乐和邵树伟均是英伟达受限芯片转运案调查的核心人物，后者已因与超微电脑联合创办人廖益贤等人合谋，将集成了英伟达尖端技术的高性能计算机服务器转运至中国而遭到起诉。",
-     "from_body": false
-    },
-    {
-     "title": "美贸易代表称有信心贸易休战协议将会延期 指个人倾向较短期限",
-     "link": "https://www.rfi.fr/cn/%E7%BB%8F%E8%B4%B8/20261215-%E7%BE%8E%E8%B4%B8%E6%98%93%E4%BB%A3%E8%A1%A8%E7%A7%B0%E6%9C%89%E4%BF%A1%E5%BF%83%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98%E5%8D%8F%E8%AE%AE%E5%B0%86%E4%BC%9A%E5%BB%B6%E6%9C%9F-%E6%8C%87%E4%B8%AA%E4%BA%BA%E5%80%BE%E5%90%91%E4%BA%8E%E8%BE%83%E7%9F%AD%E6%9C%9F%E9%99%90",
-     "published": "Tue, 15 Dec 2026 15:29:35 GMT",
-     "summary": "美国贸易代表格里尔（Jamieson Greer）周二在受访时表示，有信心美中双方会在明年1月10日现行贸易休战协议到期前将其延长。格里尔补充说，其更倾向于进行短期续期，以确保中方能持续遵守协议条款。",
-     "from_body": false
-    },
-    {
-     "title": "中美延长贸易休战？G20峰会”特习会“成焦点",
-     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261215-%E4%B8%AD%E7%BE%8E%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98-g20%E5%B3%B0%E4%BC%9A-%E7%89%B9%E4%B9%A0%E4%BC%9A-%E6%88%90%E7%84%A6%E7%82%B9",
-     "published": "Tue, 15 Dec 2026 15:23:56 GMT",
-     "summary": "迈阿密20国集团峰会第二天，能源和人工智能成为会议两大重点，这是东道主美国为此次峰会所设立的核心议题。特朗普将呼吁各主要经济体增加能源生产，加强AI创新领域的合作，借此推动全球经济增长。而在峰会接近尾声之际，外界尤其关注中美领导人今天的会晤，在这一两人今年的第四次会晤中，能否就延长即将在1月10日到期的中美贸易休战备受关注。",
-     "from_body": false
-    },
-    {
-     "title": "G20中国对欧盟态度忽冷忽热！习近平告诉马克龙：在这个“关键时刻”做出“正确的选择”",
-     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261215-g20%E4%B8%AD%E5%9B%BD%E5%AF%B9%E6%AC%A7%E7%9B%9F%E6%80%81%E5%BA%A6%E5%BF%BD%E5%86%B7%E5%BF%BD%E7%83%AD-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%91%8A%E8%AF%89%E9%A9%AC%E5%85%8B%E9%BE%99-%E5%9C%A8%E8%BF%99%E4%B8%AA-%E5%85%B3%E9%94%AE%E6%97%B6%E5%88%BB-%E5%81%9A%E5%87%BA-%E6%AD%A3%E7%A1%AE%E7%9A%84%E9%80%89%E6%8B%A9",
-     "published": "Tue, 15 Dec 2026 14:43:13 GMT",
-     "summary": "周二12月15日出刊的法国主要日报头版关注国内新闻，例如《解放报》推出明年法国总统大选专题。与此同时，各报国际版面持续解析G20迈阿密峰会，《回声报》的迈阿密特派记者发回报道指出，G20峰会间隙，中国对欧盟态度忽冷忽热！",
-     "from_body": false
     }
    ]
   },
   {
    "name": "纽约时报中文网",
-   "error": "TimeoutError: The read operation timed out",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "梁杰财案与亚裔受到的非人化对待",
+     "link": "https://cn.nytimes.com/opinion/20261215/jacky-liang-subway-murder-nyc/",
+     "published": "Tue, 15 Dec 2026 01:50:31 +0800",
+     "summary": "王干著有《美丽国度：不被记录的黑户童年》(Beautiful Country: A Memoir of an Undocumented Childhood)。她目前正在创作一部以纽约唐人街为背景的历史小说。",
+     "from_body": true
+    },
+    {
+     "title": "“双11”也不再买买买，中国国内消费持续低迷",
+     "link": "https://cn.nytimes.com/business/20261215/china-retail-sales-slump/",
+     "published": "Tue, 15 Dec 2026 12:41:34 +0800",
+     "summary": "数据显示，11月社会消费品零售总额同比仅增长0.5%，低于预期。这反映出中国经济的日益分化，出口继续高涨的同时，国内经济持续疲软，政府提振内需的努力效果减弱。 The New York Times 预计中国将再次录得创纪录的贸易顺差，但国内经济持续疲软。",
+     "from_body": false
+    },
+    {
+     "title": "白宫是如何说服英伟达让黄仁勋复职的",
+     "link": "https://cn.nytimes.com/technology/20261215/jensen-huang-nvidia-trump-jay-clayton/",
+     "published": "Tue, 15 Dec 2026 12:41:02 +0800",
+     "summary": "知情人透露，国家情报总监克莱顿安排一名英伟达律师与万斯的国家安全顾问西姆斯取得了联系。西姆斯告诉这名律师，黄仁勋没有对国家安全构成威胁，也没有受到司法部调查。 Kenny Holston/The New York Times 周四，英伟达首席执行官黄仁勋在众议院情报常设特别委员会的一场闭门保密听证会上作证后离开国会山。",
+     "from_body": false
+    },
+    {
+     "title": "梁杰财案中17岁嫌犯将在成人法庭接受审判",
+     "link": "https://cn.nytimes.com/usa/20261215/not-guilty-murder-plea-subway-attack-liang-jiecai/",
+     "published": "Tue, 15 Dec 2026 11:58:54 +0800",
+     "summary": "法官裁定，17岁的加迪斯特应作为成年人接受审判。此前，其律师为其作出无罪抗辩。加迪斯特是三名被告中唯一能在成人法院受审的，另两人将在家庭法院受审。 Ryan Murphy for The New York Times 位于布鲁克林汉密尔顿堡公园大道地铁站的一处临时的梁杰财悼念场所。",
+     "from_body": false
+    },
+    {
+     "title": "从薯条、汽车到棺材：“第二次中国冲击”令欧洲警觉",
+     "link": "https://cn.nytimes.com/business/20261215/europe-china-shock-fries-coffins-cars/",
+     "published": "Tue, 15 Dec 2026 11:04:38 +0800",
+     "summary": "中国的贸易战略不仅正在重创德国汽车业和北欧的化工业，也在冲击薯条和棺材制造等传统行业，还在抢占电动汽车电池和人工智能创新等代表未来的产业领域。 Jam Sta Rosa/Agence France-Presse — Getty Images 马尼拉街头炸薯条的小贩。菲律宾的薯条市场正在迅速增长，中国的马铃薯加工企业在这一市场日益占据主导地位。",
+     "from_body": false
+    },
+    {
+     "title": "通用汽车和福特在电池领域追赶中国竞争对手",
+     "link": "https://cn.nytimes.com/business/20261215/gm-ford-electric-vehicles-batteries/",
+     "published": "Tue, 15 Dec 2026 10:21:29 +0800",
+     "summary": "随着电动汽车在全世界日益受到欢迎，通用汽车和福特均在努力扩大电池制造能力。但大多数美国电视工厂都面临在零部件和原材料方面依赖中国供应商的问题。 在通用汽车的实验室里，矿物和化学品在巨大的不锈钢大桶中不断翻搅，调制一种出用于电动汽车电池的“秘方”。",
+     "from_body": false
+    },
+    {
+     "title": "习近平警告欧洲：缓解贸易紧张局势的方法是加强贸易",
+     "link": "https://cn.nytimes.com/world/20261215/china-europe-g20-trade-tensions-tariffs/",
+     "published": "Tue, 15 Dec 2026 07:00:36 +0800",
+     "summary": "习近平在迈阿密与欧洲官员会晤，警告他们不要设法减少对中国商品的依赖。他淡化欧洲对对华贸易失衡的担忧，还提到自己支持欧盟的“战略自主”，即减少对美国的依赖。 Xie Huanchi/Xinhua, via Agence France-Presse — Getty Images 周日，中国国家主席习近平在迈阿密会见欧盟两位最高官员安东尼奥·科斯塔和乌尔苏拉·冯德莱恩。",
+     "from_body": false
+    },
+    {
+     "title": "甘肃地震致至少61人死亡",
+     "link": "https://cn.nytimes.com/china/20261214/china-earthquake-gansu/",
+     "published": "Mon, 14 Dec 2026 02:47:09 +0800",
+     "summary": "据中国官方媒体报道，地震造成至少61人死亡、121人受伤，6000多间房屋倒塌，另有44人被困。震中位于甘肃和宁夏交界的高海拔农村地区，救援人员在冰雪中展开救援。 Gansu Fire and Rescue Corps/Xinhua, via Associated Press 周一，地震发生后，白银市的救援人员正准备展开行动。",
+     "from_body": false
+    },
+    {
+     "title": "流行文化偶像？旧金山举办黄仁勋模仿大赛",
+     "link": "https://cn.nytimes.com/technology/20261214/san-francisco-jensen-huang-look-alike-contest/",
+     "published": "Mon, 14 Dec 2026 01:12:44 +0800",
+     "summary": "黄仁勋在丑闻曝光迅速后成为重要的流行文化人物，“撞脸大赛“也在各地出现。在人工智能热潮的中心旧金山，有十几名身穿皮夹克、灰白头发的模仿者角逐100美元奖金。 Heather Diehl for The New York Times 周六下午，黄仁勋撞脸大赛的参赛者在旧金山米申多洛雷斯公园排成一排。他们当然全都穿着皮夹克。",
+     "from_body": false
+    },
+    {
+     "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
+     "link": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/",
+     "published": "Mon, 14 Dec 2026 12:28:19 +0800",
+     "summary": "根据时报民调，美国选民如今对巴勒斯坦人的同情略多于对以色列人的同情，大多数选民反对向以色列提供更多援助。以色利新政府面临的首要问题之一就是如何修复美以关系。 Abir Sultan/Agence France-Presse — Getty Images 周四，本雅明·内塔尼亚胡在以色列议会。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普希望实现“无核化”，中国则在寻求核扩张",
+     "link": "https://cn.nytimes.com/world/20261214/trump-xi-china-denuclearization/",
+     "published": "Mon, 14 Dec 2026 11:54:15 +0800",
+     "summary": "一项关于中国秘密核燃料制造综合设施的研究显示，习近平可能正在寻找加速核武库扩张的途径，部分手段是利用一个能够大规模提纯钚的秘密强力激光设施群。 Mark Schiefelbein/Associated Press 2019年北京阅兵式上，载有洲际弹道导弹的中国军车。",
+     "from_body": false
+    },
+    {
+     "title": "纽约市民为梁杰财举行烛光悼念活动",
+     "link": "https://cn.nytimes.com/usa/20261214/liang-jiecai-vigil-nyc/",
+     "published": "Mon, 14 Dec 2026 11:21:29 +0800",
+     "summary": "周六，数百名纽约人聚集在日落公园，为梁杰财举行烛光悼念活动。在美国其他地方也举行了多场与此相关的集会。梁杰财的遭遇在全美引发了社会各界的共鸣。 Madison Swart for The New York Times 周六，社区居民在布鲁克林参加纪念梁杰财的烛光悼念活动。",
+     "from_body": false
+    }
+   ]
   },
   {
    "name": "BBC 中文",
