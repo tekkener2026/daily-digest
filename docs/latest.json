@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:56:04.682026+08:00",
+ "generated_at": "2026-12-16T11:57:04.589891+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,27 @@
    "error": null,
    "items": [
     {
+     "title": "美国卡芯片，中国控制稀土和机器人",
+     "link": "https://cn.nytimes.com/business/20261216/us-china-trade-war-chips-robots/",
+     "published": "Wed, 16 Dec 2026 10:54:47 +0800",
+     "summary": "中国出台出口管制措施，涵盖机器狗，以及太阳能、生物制药和电池领域的尖端技术。中美正在多个产业设置壁垒，将供应链武器化，使其他国家不得不应对日益复杂的局面。 Wang Zhao/Agence France-Presse — Getty Images 深圳一家工厂的工人正在检查机器人。利用机器人提高工厂生产线的效率是北京政策制定者关注的重点之一。",
+     "from_body": false
+    },
+    {
+     "title": "巴菲特的遗产是如何分配的",
+     "link": "https://cn.nytimes.com/business/20261216/warren-buffett-will-beneficiaries/",
+     "published": "Wed, 16 Dec 2026 09:39:37 +0800",
+     "summary": "根据巴菲特的遗嘱，他将大部分财富捐给了慈善事业，但也为家人、员工、他的桥牌搭档及一名CNBC主播留下了一笔可观的财产。他的遗嘱也体现了他标志性的投资风格。 Angela Weiss/Agence France-Presse — Getty Images 投资者沃伦·巴菲特于12月1日去世，留下了巨额财富。",
+     "from_body": false
+    },
+    {
+     "title": "美国忽视了人工智能最重大的风险",
+     "link": "https://cn.nytimes.com/opinion/20261216/ai-technology-china/",
+     "published": "Wed, 16 Dec 2026 08:26:08 +0800",
+     "summary": "政府应要求科技公司在推进人工智能研发之前先加强内部安全。这既切断了中国追赶美国的主要途径，又为探索治理AI的方法赢得了时间。 Aaron Fernandez",
+     "from_body": false
+    },
+    {
      "title": "梁杰财案与亚裔受到的非人化对待",
      "link": "https://cn.nytimes.com/opinion/20261215/jacky-liang-subway-murder-nyc/",
      "published": "Tue, 15 Dec 2026 01:50:31 +0800",
@@ -249,27 +270,6 @@
      "published": "Mon, 14 Dec 2026 01:12:44 +0800",
      "summary": "黄仁勋在丑闻曝光迅速后成为重要的流行文化人物，“撞脸大赛“也在各地出现。在人工智能热潮的中心旧金山，有十几名身穿皮夹克、灰白头发的模仿者角逐100美元奖金。 Heather Diehl for The New York Times 周六下午，黄仁勋撞脸大赛的参赛者在旧金山米申多洛雷斯公园排成一排。他们当然全都穿着皮夹克。",
      "from_body": false
-    },
-    {
-     "title": "内塔尼亚胡卸任，美以关系能否迎来转机？",
-     "link": "https://cn.nytimes.com/world/20261214/us-israel-netanyahu-us/",
-     "published": "Mon, 14 Dec 2026 12:28:19 +0800",
-     "summary": "根据时报民调，美国选民如今对巴勒斯坦人的同情略多于对以色列人的同情，大多数选民反对向以色列提供更多援助。以色利新政府面临的首要问题之一就是如何修复美以关系。 Abir Sultan/Agence France-Presse — Getty Images 周四，本雅明·内塔尼亚胡在以色列议会。",
-     "from_body": false
-    },
-    {
-     "title": "特朗普希望实现“无核化”，中国则在寻求核扩张",
-     "link": "https://cn.nytimes.com/world/20261214/trump-xi-china-denuclearization/",
-     "published": "Mon, 14 Dec 2026 11:54:15 +0800",
-     "summary": "一项关于中国秘密核燃料制造综合设施的研究显示，习近平可能正在寻找加速核武库扩张的途径，部分手段是利用一个能够大规模提纯钚的秘密强力激光设施群。 Mark Schiefelbein/Associated Press 2019年北京阅兵式上，载有洲际弹道导弹的中国军车。",
-     "from_body": false
-    },
-    {
-     "title": "纽约市民为梁杰财举行烛光悼念活动",
-     "link": "https://cn.nytimes.com/usa/20261214/liang-jiecai-vigil-nyc/",
-     "published": "Mon, 14 Dec 2026 11:21:29 +0800",
-     "summary": "周六，数百名纽约人聚集在日落公园，为梁杰财举行烛光悼念活动。在美国其他地方也举行了多场与此相关的集会。梁杰财的遭遇在全美引发了社会各界的共鸣。 Madison Swart for The New York Times 周六，社区居民在布鲁克林参加纪念梁杰财的烛光悼念活动。",
-     "from_body": false
     }
    ]
   },
@@ -278,6 +278,13 @@
    "error": null,
    "items": [
     {
+     "title": "Nvidia丑闻会否让竞争对手得利？",
+     "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad",
+     "published": "Wed, 16 Dec 2026 00:16:16 GMT",
+     "summary": "在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 Nvidia，占据人工智能芯片市场超过76%的份额。 黄仁勋在11月初承认曾有婚外情 ，其中一段关系涉及一名涉嫌为中国从事间谍活动的人士。安托万表示，这些披露所引发的后续影响，很可能会严重分散公司的注意力。",
+     "from_body": true
+    },
+    {
      "title": "普京在G20发表演说后  特朗普称结束乌克兰战争「一个巴掌拍不响」",
      "link": "https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad",
      "published": "Tue, 15 Dec 2026 09:25:34 GMT",
@@ -285,10 +292,31 @@
      "from_body": true
     },
     {
+     "title": "唐宁街调查英国大使特朗普简报如何外泄",
+     "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad",
+     "published": "Wed, 16 Dec 2026 03:50:25 GMT",
+     "summary": "英国驻美国大使撰写的一份备忘录遭外泄后，当局展开调查。备忘录指出，特朗普（Donald Trump；川普）与普京（Vladimir Putin）的「友谊」正阻碍结束乌克兰战争的进展。 《泰晤士报》（The Times）报导 ，克里斯蒂安·特纳爵士（Sir Christian Turner）在本周二十国集团（G20）峰会举行前，向首相贝安德（Andy Burnham）提交的一份政策建议备忘录中作出上述评论。",
+     "from_body": true
+    },
+    {
      "title": "特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？",
      "link": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad",
      "published": "Tue, 15 Dec 2026 03:15:06 GMT",
      "summary": "然而，随着两人准备在迈阿密举行的二十国集团（G20）峰会期间进行今年第四次、也是最后一次会晤，这种脆弱的平静正面临多重挑战。 此外，在英伟达（Nvidia；辉达）间谍丑闻后，美国国会两党要求对北京采取更强硬立场的压力日益增加。有关先进美国晶片在出口限制下仍被走私至中国的指控，再次引发加强审查的呼声。当局已宣布新规定。 特朗普在致辞时提及，企业因关税受惠，因在美国设厂就没有关税；向与会政要介绍习近平，形容其为「我的好朋友」，提及今年见面次数应创纪录；又指他深受大家尊敬。",
+     "from_body": true
+    },
+    {
+     "title": "少年校内杀学姐因「精神失常」判无罪，死者母亲追寻公道",
+     "link": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad",
+     "published": "Tue, 15 Dec 2026 00:00:51 GMT",
+     "summary": "书桌上放著叶芯嫙的润唇膏和手机，旁边是一张装裱好的照片，照片中16岁的她在学校运动会上戴著奖牌留影。床上整齐地摆放著她的毛绒玩具和Hello Kitty毛毯。 在追寻答案的过程中，她提出的诉讼也带出一系列更棘手的问题，涉及青少年精神健康、校园安全，以及父母未能履行对子女的照顾责任时，应承担怎样的法律责任。 根据法庭听取的目击者证词，以及精神科医生对涉案男生的访谈纪录，男生尾随她进入洗手间。由于他是未成年人，根据马来西亚法律，其身份不得公开。",
+     "from_body": true
+    },
+    {
+     "title": "梁杰财纽约遇袭致死：涉案青少年不认罪",
+     "link": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
+     "published": "Tue, 15 Dec 2026 06:17:36 GMT",
+     "summary": "17岁少年奈扎亚·加迪斯特（Naizaya Gaddist）被控在纽约市地铁袭击餐厅厨师梁杰财（Liang Jie Cai），导致对方死亡。他否认谋杀罪。 法官周一裁定，加迪斯特将以成年人身份在布鲁克林刑事法院（Brooklyn Criminal Court）受审。他的律师此前曾要求将案件转交家事法庭审理，因为该法庭的判刑较轻。 42岁的中国移民梁杰财（家人暱称他为Jacky）于11月25日从一家粤菜餐厅下班回家途中，在布鲁克林一列地铁车厢内，被两名男孩及一名女孩接近。",
      "from_body": true
     },
     {
@@ -306,24 +334,10 @@
      "from_body": true
     },
     {
-     "title": "G20峰会：普京称乌克兰战争「并非入侵」  贝安德敦促他「立即停止杀戮」",
+     "title": "G20：普京称乌克兰战争「并非入侵」  贝安德促「立即停止杀戮」",
      "link": "https://www.bbc.com/zhongwen/articles/c6702l0g178qo/trad",
      "published": "Tue, 15 Dec 2026 04:27:03 GMT",
      "summary": "俄罗斯总统普京（Vladimir Putin，普丁）在美国总统特朗普（Donald Trump，川普）于佛罗里达州高尔夫球度假村主办的二十国集团（G20）峰会上，强硬否认俄罗斯曾入侵乌克兰。 中国国家主席习近平、法国总统马克龙（Emmanuel Macron）及巴西总统卢拉（Lula）等领导人亦出席这场为期两天的峰会。华盛顿表示，峰会将聚焦于让G20重返促进经济增长的「核心使命」。 周一（12月14日），G20峰会在迈阿密的特朗普国家多拉尔高尔夫球度假村（Trump National Doral）揭幕。普京透过视像连线发言，这是他多年来首次有机会向众多如今被他视为对俄罗斯抱有敌意的国家领导人讲话。",
-     "from_body": true
-    },
-    {
-     "title": "梁杰财纽约遇袭致死：涉案青少年不认罪",
-     "link": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
-     "published": "Tue, 15 Dec 2026 06:17:36 GMT",
-     "summary": "17岁少年奈扎亚·加迪斯特（Naizaya Gaddist）被控在纽约市地铁袭击餐厅厨师梁杰财（Liang Jie Cai），导致对方死亡。他否认谋杀罪。 法官周一裁定，加迪斯特将以成年人身份在布鲁克林刑事法院（Brooklyn Criminal Court）受审。他的律师此前曾要求将案件转交家事法庭审理，因为该法庭的判刑较轻。 42岁的中国移民梁杰财（家人暱称他为Jacky）于11月25日从一家粤菜餐厅下班回家途中，在布鲁克林一列地铁车厢内，被两名男孩及一名女孩接近。",
-     "from_body": true
-    },
-    {
-     "title": "少年校内杀学姐因「精神失常」判无罪，死者母亲追寻公道",
-     "link": "https://www.bbc.com/zhongwen/articles/cwrkg3r1ly7go/trad",
-     "published": "Tue, 15 Dec 2026 00:00:51 GMT",
-     "summary": "书桌上放著叶芯嫙的润唇膏和手机，旁边是一张装裱好的照片，照片中16岁的她在学校运动会上戴著奖牌留影。床上整齐地摆放著她的毛绒玩具和Hello Kitty毛毯。 在追寻答案的过程中，她提出的诉讼也带出一系列更棘手的问题，涉及青少年精神健康、校园安全，以及父母未能履行对子女的照顾责任时，应承担怎样的法律责任。 根据法庭听取的目击者证词，以及精神科医生对涉案男生的访谈纪录，男生尾随她进入洗手间。由于他是未成年人，根据马来西亚法律，其身份不得公开。",
      "from_body": true
     },
     {
@@ -345,20 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad",
      "published": "Mon, 14 Dec 2026 04:34:53 GMT",
      "summary": "在迈阿密灼热的阳光下，全球最大经济体的领导人将于周一与周二（12月14-15日）齐聚，参加在美国总统唐纳德·特朗普（Donald Trump 川普）私人度假村举行的G20峰会。 去年9月，特朗普宣布他将于迈阿密-戴德县的酒店与高尔夫度假村特朗普国家多拉尔（Trump National Doral）主办各国元首峰会。 这个选择并非巧合。近年来，南佛罗里达州曾主办乌克兰战争相关谈判，成为监督尼古拉斯·马杜罗（Nicolás Maduro）被逮捕的行动中心，并成为总统意识形态盟友的聚会地。",
-     "from_body": true
-    },
-    {
-     "title": "白金汉宫曾就安德鲁银行家与朝鲜联系发警告 香港商人牵涉其中",
-     "link": "https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad",
-     "published": "Mon, 14 Dec 2026 07:45:36 GMT",
-     "summary": "根据BBC看到的电邮，英国白金汉宫（Buckingham Palace）在2019年收到关于安德鲁·蒙巴顿—温莎（Andrew Mountbatten-Windsor）有争议的「商业接触警告」后，私下向一位欧洲总理通报。 王室获悉，前王子安德鲁称为「信任的金钱管家」的乔纳森·罗兰（Jonathan Rowland）与其父大卫·罗兰（David Rowland）曾前往朝鲜（北韩）讨论金融交易。而当时这个共产独裁政权正受国际制裁。",
-     "from_body": true
-    },
-    {
-     "title": "贝安德称若普京透过影片参加G20峰会 他将提出公开谴责",
-     "link": "https://www.bbc.com/zhongwen/articles/cvde10d11lppo/trad",
-     "published": "Mon, 14 Dec 2026 00:28:52 GMT",
-     "summary": "英国首相贝安德（Andy Burnham）表示，他不会在俄罗斯总统弗拉基米尔·普京（Vladimir Putin）遥距出席二十国集团（G20）峰会时中途离场，而是会公开批评其所作所为，因为他「已经仔细考虑过这个问题」。 克里姆林宫发言人德米特里·佩斯科夫（Dmitry Peskov）向俄罗斯官方塔斯社（Tass）证实，普京将远程参加G20峰会，相关技术细节正在商讨中。 根据塔斯社报道，佩斯科夫表示，该提案是美国总统唐纳德·特朗普（Donald Trump；川普）在上星期五（12月11日）与普京的通话中提出的。",
      "from_body": true
     }
    ]
