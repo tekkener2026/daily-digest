@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:02:04.825536+08:00",
+ "generated_at": "2026-12-17T12:03:09.430087+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,27 @@
    "error": null,
    "items": [
     {
+     "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+     "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/",
+     "published": "Thu, 17 Dec 2026 09:57:27 +0800",
+     "summary": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
+     "from_body": false
+    },
+    {
+     "title": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
+     "link": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/",
+     "published": "Thu, 17 Dec 2026 09:56:10 +0800",
+     "summary": "中国听取了西方对中国出口激增的怨言，但明确表示无意迎合其要求。面对中国模式导致全球经济失衡的指责，习近平将自己塑造为自由贸易捍卫者，督促批评者让市场来决定。 Kenny Holston/The New York Times 周二，中国国家主席习近平与特朗普总统在后者位于佛罗里达州的度假村出席二十国集团领导人峰会。习近平主张，他对中国经济发展的愿景与其他国家的计划可以“并行不悖”。",
+     "from_body": false
+    },
+    {
+     "title": "北京对“习特会”高度评价，但现实情况更为复杂",
+     "link": "https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/",
+     "published": "Thu, 17 Dec 2026 09:49:26 +0800",
+     "summary": "中国官方在通报中赞扬中美找到了“正确相处之道”，称两位领导人达成了“重要共识”。但在这些积极的措辞背后，中美在芯片、关键矿产出口等问题上分歧仍在。 Kenny Holston/The New York Times 周二晚，中国国家主席习近平与特朗普总统在佛罗里达州多拉尔共进晚餐前。",
+     "from_body": false
+    },
+    {
      "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
      "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/",
      "published": "Wed, 16 Dec 2026 02:55:53 +0800",
@@ -249,27 +270,6 @@
      "published": "Tue, 15 Dec 2026 12:41:02 +0800",
      "summary": "知情人透露，国家情报总监克莱顿安排一名英伟达律师与万斯的国家安全顾问西姆斯取得了联系。西姆斯告诉这名律师，黄仁勋没有对国家安全构成威胁，也没有受到司法部调查。 Kenny Holston/The New York Times 周四，英伟达首席执行官黄仁勋在众议院情报常设特别委员会的一场闭门保密听证会上作证后离开国会山。",
      "from_body": false
-    },
-    {
-     "title": "梁杰财案中17岁嫌犯将在成人法庭接受审判",
-     "link": "https://cn.nytimes.com/usa/20261215/not-guilty-murder-plea-subway-attack-liang-jiecai/",
-     "published": "Tue, 15 Dec 2026 11:58:54 +0800",
-     "summary": "法官裁定，17岁的加迪斯特应作为成年人接受审判。此前，其律师为其作出无罪抗辩。加迪斯特是三名被告中唯一能在成人法院受审的，另两人将在家庭法院受审。 Ryan Murphy for The New York Times 位于布鲁克林汉密尔顿堡公园大道地铁站的一处临时的梁杰财悼念场所。",
-     "from_body": false
-    },
-    {
-     "title": "从薯条、汽车到棺材：“第二次中国冲击”令欧洲警觉",
-     "link": "https://cn.nytimes.com/business/20261215/europe-china-shock-fries-coffins-cars/",
-     "published": "Tue, 15 Dec 2026 11:04:38 +0800",
-     "summary": "中国的贸易战略不仅正在重创德国汽车业和北欧的化工业，也在冲击薯条和棺材制造等传统行业，还在抢占电动汽车电池和人工智能创新等代表未来的产业领域。 Jam Sta Rosa/Agence France-Presse — Getty Images 马尼拉街头炸薯条的小贩。菲律宾的薯条市场正在迅速增长，中国的马铃薯加工企业在这一市场日益占据主导地位。",
-     "from_body": false
-    },
-    {
-     "title": "通用汽车和福特在电池领域追赶中国竞争对手",
-     "link": "https://cn.nytimes.com/business/20261215/gm-ford-electric-vehicles-batteries/",
-     "published": "Tue, 15 Dec 2026 10:21:29 +0800",
-     "summary": "随着电动汽车在全世界日益受到欢迎，通用汽车和福特均在努力扩大电池制造能力。但大多数美国电视工厂都面临在零部件和原材料方面依赖中国供应商的问题。 在通用汽车的实验室里，矿物和化学品在巨大的不锈钢大桶中不断翻搅，调制一种出用于电动汽车电池的“秘方”。",
-     "from_body": false
     }
    ]
   },
@@ -292,10 +292,10 @@
      "from_body": true
     },
     {
-     "title": "Nvidia丑闻会否让竞争对手得利？",
-     "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad",
-     "published": "Wed, 16 Dec 2026 00:16:16 GMT",
-     "summary": "在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 Nvidia，占据人工智能芯片市场超过76%的份额。 黄仁勋在11月初承认曾有婚外情 ，其中一段关系涉及一名涉嫌为中国从事间谍活动的人士。安托万表示，这些披露所引发的后续影响，很可能会严重分散公司的注意力。",
+     "title": "BBC新收费每户每年150英镑，为何难以说服英国民众？",
+     "link": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad",
+     "published": "Thu, 17 Dec 2026 00:23:59 GMT",
+     "summary": "英国首相将计划中的新收费制度形容为历来首次减费，把BBC牌照费由180英镑降至150英镑（折约1500港元；1280人民币；6330新台币），并规定全英国所有家庭都必须缴付。他声称，这有助保障正受生活成本危机困扰的民众。 一些政客、部分传媒和英国民众认为，这是一项不公平的税收，剥夺了人们的选择权。既然有人不使用BBC的服务，或根本不支持BBC，为甚么他们也要付费？ 随着有关方案在明年展开讨论，我们将听到更多类似的争论。这场公关角力也会愈演愈烈，令BBC被推到文化战争的风口浪尖。对BBC而言，这无疑是一个尴尬的处境。",
      "from_body": true
     },
     {
@@ -306,10 +306,10 @@
      "from_body": true
     },
     {
-     "title": "唐宁街调查英国大使特朗普简报如何外泄",
-     "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad",
-     "published": "Wed, 16 Dec 2026 03:50:25 GMT",
-     "summary": "英国驻美国大使撰写的一份备忘录遭外泄后，当局展开调查。备忘录指出，特朗普（Donald Trump；川普）与普京（Vladimir Putin）的「友谊」正阻碍结束乌克兰战争的进展。 《泰晤士报》（The Times）报导 ，克里斯蒂安·特纳爵士（Sir Christian Turner）在本周二十国集团（G20）峰会举行前，向首相贝安德（Andy Burnham）提交的一份政策建议备忘录中作出上述评论。",
+     "title": "你身体内住著其他人的细胞，它们如何影响你的健康？",
+     "link": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad",
+     "published": "Thu, 17 Dec 2026 00:23:20 GMT",
+     "summary": "这本该是例行公事：2002年美国女子莉迪雅·费尔柴尔德（Lydia Fairchild）申请福利津贴，被要求证明她与两个孩子的亲属关系。然而，DNA亲子鉴定的结果却显示，她并非这两个孩子的生母。 结果，她不仅拿不到需要的经济援助，还很快被指控涉及精心诈欺。有关当局甚至要求将她的两个孩子交由社福机构照顾。直到她在法律观察员面前生下第三个孩子，再次亲子鉴定失败后， 她的团队才终于查清真相 。 「很少科学家知道这件事，」莉丝·巴尔内乌（Lise Barnéoud）说道。她的书《隐藏的客人》（Hidden Guests） 讲述了莉迪雅的故事 ，并最近入围2026年 英国皇家学会科学图书奖。",
      "from_body": true
     },
     {
@@ -317,6 +317,20 @@
      "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad",
      "published": "Wed, 16 Dec 2026 04:48:17 GMT",
      "summary": "人工智能巨头Anthropic（安特罗匹克公司）的共同创办人杰克·克拉克（Jack Clark）表示，「奇点」已经到来——这是一个假设性的时刻，指科技的智能超越人类。 他说：「我现在在Anthropic投入所有时间做的事，就是为奇点的到来作准备，而我们基本上认为，奇点已在今年夏天开始。」 上个月，一名数学家声称利用Anthropic的人工智能模型Claude，解决了困扰专家长达170年的黎曼猜想（Riemann hypothesis）。",
+     "from_body": true
+    },
+    {
+     "title": "Nvidia丑闻会否让竞争对手得利？",
+     "link": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad",
+     "published": "Wed, 16 Dec 2026 00:16:16 GMT",
+     "summary": "在 Nvidia（辉达／英伟达）领导层卷入的丑闻风波背后，这家公司在用于训练和运行人工智能（Artificial Intelligence, AI；人工智慧）的芯片（晶片）市场上，仍然占据主导地位。 研究公司 Yole Group 的半导体分析师雨果·安托万（Hugo Antoine）指出，由黄仁勋（Jensen Huang）共同创办并领导的 Nvidia，占据人工智能芯片市场超过76%的份额。 黄仁勋在11月初承认曾有婚外情 ，其中一段关系涉及一名涉嫌为中国从事间谍活动的人士。安托万表示，这些披露所引发的后续影响，很可能会严重分散公司的注意力。",
+     "from_body": true
+    },
+    {
+     "title": "唐宁街调查英国大使特朗普简报如何外泄",
+     "link": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad",
+     "published": "Wed, 16 Dec 2026 03:50:25 GMT",
+     "summary": "英国驻美国大使撰写的一份备忘录遭外泄后，当局展开调查。备忘录指出，特朗普（Donald Trump；川普）与普京（Vladimir Putin）的「友谊」正阻碍结束乌克兰战争的进展。 《泰晤士报》（The Times）报导 ，克里斯蒂安·特纳爵士（Sir Christian Turner）在本周二十国集团（G20）峰会举行前，向首相贝安德（Andy Burnham）提交的一份政策建议备忘录中作出上述评论。",
      "from_body": true
     },
     {
@@ -334,24 +348,10 @@
      "from_body": true
     },
     {
-     "title": "特朗普与习近平今年第四度会晤，哪些关键议题攸关双方利益？",
-     "link": "https://www.bbc.com/zhongwen/articles/cr9d7w7devq4o/trad",
-     "published": "Tue, 15 Dec 2026 03:15:06 GMT",
-     "summary": "然而，随着两人准备在迈阿密举行的二十国集团（G20）峰会期间进行今年第四次、也是最后一次会晤，这种脆弱的平静正面临多重挑战。 此外，在英伟达（Nvidia；辉达）间谍丑闻后，美国国会两党要求对北京采取更强硬立场的压力日益增加。有关先进美国晶片在出口限制下仍被走私至中国的指控，再次引发加强审查的呼声。当局已宣布新规定。 特朗普在致辞时提及，企业因关税受惠，因在美国设厂就没有关税；向与会政要介绍习近平，形容其为「我的好朋友」，提及今年见面次数应创纪录；又指他深受大家尊敬。",
-     "from_body": true
-    },
-    {
      "title": "梁杰财纽约遇袭致死：涉案青少年不认罪",
      "link": "https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad",
      "published": "Tue, 15 Dec 2026 06:17:36 GMT",
      "summary": "17岁少年奈扎亚·加迪斯特（Naizaya Gaddist）被控在纽约市地铁袭击餐厅厨师梁杰财（Liang Jie Cai），导致对方死亡。他否认谋杀罪。 法官周一裁定，加迪斯特将以成年人身份在布鲁克林刑事法院（Brooklyn Criminal Court）受审。他的律师此前曾要求将案件转交家事法庭审理，因为该法庭的判刑较轻。 42岁的中国移民梁杰财（家人暱称他为Jacky）于11月25日从一家粤菜餐厅下班回家途中，在布鲁克林一列地铁车厢内，被两名男孩及一名女孩接近。",
-     "from_body": true
-    },
-    {
-     "title": "从北京到苏格兰王室行宫，英国是否正开启对华关系新篇章？",
-     "link": "https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad",
-     "published": "Tue, 15 Dec 2026 09:02:03 GMT",
-     "summary": "多年来，英国与中国的关系在热情接待和冷淡警告之间摇摆不定。如今，英国首相贝安德（Andy Burnham）希望结束这种外交上的过山车式局面。 他在迈阿密举行的二十国集团（G20）峰会期间，与中国国家主席习近平首次会晤，似乎要向北京发出信号：英国已准备好与世界第二大经济体建立更稳定、可预测的关系。 甚至有消息称，英王查理斯三世（King Charles III；查尔斯）将在1月访问英国期间，邀请中国总理李强前往巴尔莫勒尔城堡（Balmoral）。",
      "from_body": true
     },
     {
