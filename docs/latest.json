@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:09:04.629911+08:00",
+ "generated_at": "2026-12-18T16:10:04.397121+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -98,6 +98,13 @@
    "error": null,
    "items": [
     {
+     "title": "摩擦升温：中国对三家在华欧企展开补贴初步调查 料包法国企业",
+     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E6%91%A9%E6%93%A6%E5%8D%87%E6%B8%A9-%E4%B8%AD%E5%9B%BD%E5%AF%B9%E4%B8%89%E5%AE%B6%E5%9C%A8%E5%8D%8E%E6%AC%A7%E4%BC%81%E5%B1%95%E5%BC%80%E8%A1%A5%E8%B4%B4%E5%88%9D%E6%AD%A5%E8%B0%83%E6%9F%A5-%E6%96%99%E5%8C%85%E6%B3%95%E5%9B%BD%E4%BC%81%E4%B8%9A",
+     "published": "Fri, 18 Dec 2026 06:26:07 GMT",
+     "summary": "中国与欧盟因产业补贴问题出现经贸摩擦有升温迹象。中国商务部新闻发言人黄玲确认，对三家在华欧盟企业正式展开外国补贴影响初步调查，并已发放调查问题单，下一步将根据情况，决定是否发布公告正式启动调查。评论关注，中方此举是否一种对等反制与谈判筹码的延伸。",
+     "from_body": false
+    },
+    {
      "title": "特朗普的否决被美国国会推翻了",
      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261217-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%E4%BA%86",
      "published": "Thu, 17 Dec 2026 22:30:16 GMT",
@@ -173,13 +180,6 @@
      "published": "Thu, 17 Dec 2026 21:32:38 GMT",
      "summary": "美国国会及行政部门中国问题委员会（Congressional-Executive Commission on China，CECC）发布2026年度报告，指中国过去一年进一步加强对社会及少数民族的控制，透过法律和行政措施限制言论、宗教及公民社会活动，并将部分打压措施延伸至海外。报告警告，中国的人权问题已不只影响境内民众，也可能威胁美国社区、企业及市场，尤其是强迫劳动商品进入美国供应链，以及中国当局对海外批评人士施加压力等问题。",
      "from_body": false
-    },
-    {
-     "title": "美商务部长在国会否认监管不力指控，并称黄乐预计“很快”受到刑事起诉",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261217-%E7%BE%8E%E5%95%86%E5%8A%A1%E9%83%A8%E9%95%BF%E5%9C%A8%E5%9B%BD%E4%BC%9A%E5%90%A6%E8%AE%A4%E7%9B%91%E7%AE%A1%E4%B8%8D%E5%8A%9B%E6%8C%87%E6%8E%A7%EF%BC%8C%E5%B9%B6%E7%A7%B0%E9%BB%84%E4%B9%90%E9%A2%84%E8%AE%A1-%E5%BE%88%E5%BF%AB-%E5%8F%97%E5%88%B0%E5%88%91%E4%BA%8B%E8%B5%B7%E8%AF%89",
-     "published": "Thu, 17 Dec 2026 15:55:01 GMT",
-     "summary": "美国商务部长卢特尼克周四在国会就英伟达丑闻接受听证时，否认自己在国家安全问题上存在“监管不力”的情况。卢特尼克态度强硬，并宣布黄乐预计将“很快、很快”受到刑事起诉。",
-     "from_body": false
     }
    ]
   },
@@ -187,6 +187,20 @@
    "name": "纽约时报中文网",
    "error": null,
    "items": [
+    {
+     "title": "还原梁杰财之死：短短六分钟内究竟发生了什么？",
+     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/",
+     "published": "Fri, 18 Dec 2026 01:37:58 +0800",
+     "summary": "Nate Schweber、Maia Coleman、Matthew Haag、Hurubie Meko、Santul Nerkar、Liu Yi、Sarah Chatta、Davaughnia Wilson和Wesley Parnell对本文有报道贡献。Susan C. Beachy有研究贡献。",
+     "from_body": true
+    },
+    {
+     "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
+     "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
+     "published": "Fri, 18 Dec 2026 12:44:37 +0800",
+     "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
+     "from_body": false
+    },
     {
      "title": "梁杰财案15岁涉案女孩获准回家候审",
      "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-15-year-old-released-subway-attack/",
@@ -206,13 +220,6 @@
      "link": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/",
      "published": "Fri, 18 Dec 2026 09:59:13 +0800",
      "summary": "卢特尼克在参议院作证时表示，他认为黄乐参与了芯片走私，预计她很快会受到起诉。但这一信息披露未得到司法部明确确认。黄乐是中国公民，不太可能将她引渡至美国受审。 Haiyun Jiang/The New York Times 商务部长霍华德·卢特尼克对国会议员表示，他预计“很快、很快”就会有刑事指控提出。",
-     "from_body": false
-    },
-    {
-     "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
-     "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
-     "published": "Fri, 18 Dec 2026 09:33:43 +0800",
-     "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
      "from_body": false
     },
     {
@@ -263,13 +270,6 @@
      "published": "Thu, 17 Dec 2026 09:49:26 +0800",
      "summary": "中国官方在通报中赞扬中美找到了“正确相处之道”，称两位领导人达成了“重要共识”。但在这些积极的措辞背后，中美在芯片、关键矿产出口等问题上分歧仍在。 Kenny Holston/The New York Times 周二晚，中国国家主席习近平与特朗普总统在佛罗里达州多拉尔共进晚餐前。",
      "from_body": false
-    },
-    {
-     "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
-     "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/",
-     "published": "Wed, 16 Dec 2026 02:55:53 +0800",
-     "summary": "特朗普宣称美国是“无可争议的世界领导者”。峰会期间，他始终把习近平安排在自己身旁；普京虽未到场，却能感受到他的存在。人工智能领域没有出台新的监管措施。 Kenny Holston/The New York Times 周一，特朗普总统与二十国集团峰会与会者在他位于佛罗里达州多拉尔的度假村合影。",
-     "from_body": false
     }
    ]
   },
@@ -292,6 +292,13 @@
      "from_body": true
     },
     {
+     "title": "美国国会通过法案禁售中国汽车至2042年",
+     "link": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad",
+     "published": "Fri, 18 Dec 2026 07:24:24 GMT",
+     "summary": "这项名为《联网车辆安全法》（Connected Vehicle Security Act）的法案，获得共和党与民主党支持，将禁止进口、制造及销售中国汽车与相关技术。 此举被视为美国数十年来汽车产业最重要的立法之一，国会投票后送交美国总统特朗普（Donald Trump；川普）决定是否签署成为法律。 西方车厂正面临海外平价品牌日益加剧的竞争压力，而中国是美国目前最大的汽车制造对手。禁令也将适用于来自俄罗斯、伊朗与北韩的公司。",
+     "from_body": true
+    },
+    {
      "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味著什么？",
      "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
      "published": "Fri, 18 Dec 2026 03:35:12 GMT",
@@ -299,17 +306,10 @@
      "from_body": true
     },
     {
-     "title": "黄仁勋国会承认与更多外籍人士有过性关系 包含一台湾女性",
-     "link": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad",
-     "published": "Thu, 17 Dec 2026 06:51:36 GMT",
-     "summary": "据英国广播公司（BBC）了解，辉达（Nvidia，英伟达）执行长黄仁勋上周在一场机密国会听证会中，承认自己与更多外籍人士发生性关系。 但这些关系的时间点尚不清楚。黄仁勋的发言人表示，他在其他委员会作证时称「2023年1月之后未与其他外籍人士有任何外遇」。 消息人士补充，这是回应共和党众议员埃莉斯·斯特凡尼克（Elise Stefanik）的提问。她问黄仁勋曾与来自多少国家的女性发生性关系。BBC已联系斯特凡尼克办公室求证。",
-     "from_body": true
-    },
-    {
-     "title": "因涉华提问威胁杀掉记者 新西兰市长将接受冲突解决培训",
-     "link": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad",
-     "published": "Thu, 17 Dec 2026 15:53:26 GMT",
-     "summary": "奥克兰市长韦恩·布朗（Wayne Brown）这番充斥粗言秽语的言论，被记者安娜·菲菲尔德（Anna Fifield）记录下来。她在 Substack 平台上撰文表示，当时她在一场活动上走近布朗，询问他最近访问中国的事。 布朗星期四（11月17日）向当地媒体道歉，但他向法新社表示，自己是在一场私人活动上遭记者「堵截」采访。菲菲尔德则对这一说法提出异议。 她说，自己当时以一种她形容为「挑衅式的开场白」向市长自我介绍，称自己是「那个说你是『有用的白痴』的记者」。这个源自冷战时期的标签，用来形容那些附和共产主义论述的西方人。",
+     "title": "取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容",
+     "link": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad",
+     "published": "Fri, 18 Dec 2026 07:45:32 GMT",
+     "summary": "英国首相贝安德（Andy Burnham） 公布了他的十年计划 。他表示，这份计划将为一个「漂流太久」的国家确立清晰愿景。 首相星期四（12月17日）说，这份长达200页的英国计划将「收回控制权」——借用了英国脱欧（Brexit）时期的用语——把权力重新集中到地区与社区，并让人民「重新燃起希望」。 此文包含Google YouTube提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Google YouTube 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。",
      "from_body": true
     },
     {
@@ -327,17 +327,17 @@
      "from_body": true
     },
     {
-     "title": "G20峰会后美中关系走向何方？学者：不要抱有过多幻想",
-     "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad",
-     "published": "Wed, 16 Dec 2026 11:36:10 GMT",
-     "summary": "美国总统特朗普（Donald Trump，川普）与中国国家主席习近平在迈阿密举行的二十国集团（G20）峰会期间再次会面。从特朗普公开表达对习近平的尊重，到两人举行私人晚宴，双方在峰会期间展现友好姿态。 受访学者对BBC中文指出，这次会面反映双方有意愿保持沟通，但两国之间的结构性竞争并未因此化解。特朗普虽然希望稳定对华关系，但其个人外交能否转化为具体的政策，仍存在疑问。 中国外交部12月16日发布的通报称，习近平与特朗普在晚宴期间就美中关系及共同关心的问题深入交换意见，并「达成重要共识」。通报未交代实质性合作安排。美方也尚未说明任何具体协议。",
+     "title": "因涉华提问威胁杀掉记者 新西兰市长将接受冲突解决培训",
+     "link": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad",
+     "published": "Thu, 17 Dec 2026 15:53:26 GMT",
+     "summary": "奥克兰市长韦恩·布朗（Wayne Brown）这番充斥粗言秽语的言论，被记者安娜·菲菲尔德（Anna Fifield）记录下来。她在 Substack 平台上撰文表示，当时她在一场活动上走近布朗，询问他最近访问中国的事。 布朗星期四（11月17日）向当地媒体道歉，但他向法新社表示，自己是在一场私人活动上遭记者「堵截」采访。菲菲尔德则对这一说法提出异议。 她说，自己当时以一种她形容为「挑衅式的开场白」向市长自我介绍，称自己是「那个说你是『有用的白痴』的记者」。这个源自冷战时期的标签，用来形容那些附和共产主义论述的西方人。",
      "from_body": true
     },
     {
-     "title": "Google涉向儿童「强推」AI工具  将付破纪录10亿美元和解",
-     "link": "https://www.bbc.com/zhongwen/articles/c6y977q330z3o/trad",
-     "published": "Thu, 17 Dec 2026 06:38:46 GMT",
-     "summary": "Google将向美国联邦贸易委员会（FTC）支付破纪录的10亿美元（78.4亿港元，67.1亿人民币，331亿新台币），以就一宗指控其在未经家长同意下强迫儿童使用其人工智能（AI，人工智慧）工具的案件达成和解。 这是联邦贸易委员会根据1998年颁布的《儿童网上私隐保护法》（COPPA）开出的历来最高罚款。此前的最高和解金额纪录来自去年夏天针对TikTok的案件。 联邦贸易委员会消费者保护局局长克里斯托弗·穆法里奇（Christopher Mufarrige）形容这项和解具有历史意义。",
+     "title": "黄仁勋国会承认与更多外籍人士有过性关系 包含一台湾女性",
+     "link": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad",
+     "published": "Thu, 17 Dec 2026 06:51:36 GMT",
+     "summary": "据英国广播公司（BBC）了解，辉达（Nvidia，英伟达）执行长黄仁勋上周在一场机密国会听证会中，承认自己与更多外籍人士发生性关系。 但这些关系的时间点尚不清楚。黄仁勋的发言人表示，他在其他委员会作证时称「2023年1月之后未与其他外籍人士有任何外遇」。 消息人士补充，这是回应共和党众议员埃莉斯·斯特凡尼克（Elise Stefanik）的提问。她问黄仁勋曾与来自多少国家的女性发生性关系。BBC已联系斯特凡尼克办公室求证。",
      "from_body": true
     },
     {
