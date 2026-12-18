@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T08:08:03.510446+08:00",
- "sources_ok": 3,
+ "generated_at": "2026-12-18T12:09:04.629911+08:00",
+ "sources_ok": 4,
  "sources_total": 4,
  "sources": [
   {
@@ -185,18 +185,117 @@
   },
   {
    "name": "纽约时报中文网",
-   "error": "TimeoutError: The read operation timed out",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "梁杰财案15岁涉案女孩获准回家候审",
+     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-15-year-old-released-subway-attack/",
+     "published": "Fri, 18 Dec 2026 11:36:19 +0800",
+     "summary": "这名女孩面临袭击未遂、威胁等指控。布鲁克林家事法庭法官周四将其释放，等待明年年初的下一次庭审。法官命令她不得离家，除非有母亲或可承担监护职责的成年人陪同。 Ryan Murphy for The New York Times 庭审期间，抗议者多次聚集在布鲁克林家事法庭外，要求为梁杰财讨回公道。",
+     "from_body": false
+    },
+    {
+     "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+     "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+     "published": "Fri, 18 Dec 2026 10:19:34 +0800",
+     "summary": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+     "from_body": false
+    },
+    {
+     "title": "美商务部长：预计黄乐将因英伟达丑闻被起诉",
+     "link": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/",
+     "published": "Fri, 18 Dec 2026 09:59:13 +0800",
+     "summary": "卢特尼克在参议院作证时表示，他认为黄乐参与了芯片走私，预计她很快会受到起诉。但这一信息披露未得到司法部明确确认。黄乐是中国公民，不太可能将她引渡至美国受审。 Haiyun Jiang/The New York Times 商务部长霍华德·卢特尼克对国会议员表示，他预计“很快、很快”就会有刑事指控提出。",
+     "from_body": false
+    },
+    {
+     "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
+     "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
+     "published": "Fri, 18 Dec 2026 09:33:43 +0800",
+     "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
+     "from_body": false
+    },
+    {
+     "title": "芯片制造商逃避监管多年，英伟达会是例外吗？",
+     "link": "https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/",
+     "published": "Fri, 18 Dec 2026 08:47:37 +0800",
+     "summary": "两年前，英特尔等公司曾因疏于审计分销商、忽视可疑销售等问题被国会质询，但许多大型芯片制造商至今仍未在公司最高管理层设立合规官，也没有企业因这些疏漏而受罚。 Eric Lee for The New York Times 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。",
+     "from_body": false
+    },
+    {
+     "title": "亚裔女遭休班联邦执法者枪杀：行车记录仪公开",
+     "link": "https://cn.nytimes.com/usa/20261217/sf-road-rage-shooting-dashcam-olivia-quinn/",
+     "published": "Thu, 17 Dec 2026 01:43:05 +0800",
+     "summary": "根据公布的行车记录仪画面，在奥利维亚·金·奎因中枪前几分钟，她曾以失常方式驾驶、按喇叭，并反复大喊“我要杀了你”。当局正在评估此案是否可以被认定为正当防卫。 Mike Kai Chen for The New York Times 周二，参加悼念奥利维亚·金·奎因集会的示威者。",
+     "from_body": false
+    },
+    {
+     "title": "联邦检察官介入两起纽约地铁袭击案",
+     "link": "https://cn.nytimes.com/usa/20261217/subway-attacks-tisch-indictment-fbi/",
+     "published": "Thu, 17 Dec 2026 12:46:33 +0800",
+     "summary": "梁杰财案发生后，要求向地铁增派警力、出台更严厉法律追究暴力行为者责任的呼声不断。特朗普政府希望介入这类案件，他本人曾表示只要联邦政府介入，地铁犯罪就会消失。 Jefferson Siegel for The New York Times 纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。",
+     "from_body": false
+    },
+    {
+     "title": "纽约州总检察长对英伟达展开调查",
+     "link": "https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/",
+     "published": "Thu, 17 Dec 2026 12:01:05 +0800",
+     "summary": "自黄仁勋与黄乐的关系曝光以来，英伟达和特朗普政府一直深陷危机，纽约州总检察长詹姆斯的调查标志着这场危机进一步升级。上个月，加州总检察长也向英伟达发出了传票。 Hilary Swift for The New York Times 纽约州总检察长莱蒂西亚·詹姆斯曾向多个重量级人物发起法律挑战，其中包括特朗普总统。",
+     "from_body": false
+    },
+    {
+     "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+     "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/",
+     "published": "Thu, 17 Dec 2026 09:57:27 +0800",
+     "summary": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
+     "from_body": false
+    },
+    {
+     "title": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
+     "link": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/",
+     "published": "Thu, 17 Dec 2026 09:56:10 +0800",
+     "summary": "中国听取了西方对中国出口激增的怨言，但明确表示无意迎合其要求。面对中国模式导致全球经济失衡的指责，习近平将自己塑造为自由贸易捍卫者，督促批评者让市场来决定。 Kenny Holston/The New York Times 周二，中国国家主席习近平与特朗普总统在后者位于佛罗里达州的度假村出席二十国集团领导人峰会。习近平主张，他对中国经济发展的愿景与其他国家的计划可以“并行不悖”。",
+     "from_body": false
+    },
+    {
+     "title": "北京对“习特会”高度评价，但现实情况更为复杂",
+     "link": "https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/",
+     "published": "Thu, 17 Dec 2026 09:49:26 +0800",
+     "summary": "中国官方在通报中赞扬中美找到了“正确相处之道”，称两位领导人达成了“重要共识”。但在这些积极的措辞背后，中美在芯片、关键矿产出口等问题上分歧仍在。 Kenny Holston/The New York Times 周二晚，中国国家主席习近平与特朗普总统在佛罗里达州多拉尔共进晚餐前。",
+     "from_body": false
+    },
+    {
+     "title": "G20峰会的五大要点：特朗普习近平“形影相伴”",
+     "link": "https://cn.nytimes.com/usa/20261216/g20-summit-trump-takeaways/",
+     "published": "Wed, 16 Dec 2026 02:55:53 +0800",
+     "summary": "特朗普宣称美国是“无可争议的世界领导者”。峰会期间，他始终把习近平安排在自己身旁；普京虽未到场，却能感受到他的存在。人工智能领域没有出台新的监管措施。 Kenny Holston/The New York Times 周一，特朗普总统与二十国集团峰会与会者在他位于佛罗里达州多拉尔的度假村合影。",
+     "from_body": false
+    }
+   ]
   },
   {
    "name": "BBC 中文",
    "error": null,
    "items": [
     {
-     "title": "G20峰会后美中关系走向何方？学者：不要抱有过多幻想",
-     "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad",
-     "published": "Wed, 16 Dec 2026 11:36:10 GMT",
-     "summary": "美国总统特朗普（Donald Trump，川普）与中国国家主席习近平在迈阿密举行的二十国集团（G20）峰会期间再次会面。从特朗普公开表达对习近平的尊重，到两人举行私人晚宴，双方在峰会期间展现友好姿态。 受访学者对BBC中文指出，这次会面反映双方有意愿保持沟通，但两国之间的结构性竞争并未因此化解。特朗普虽然希望稳定对华关系，但其个人外交能否转化为具体的政策，仍存在疑问。 中国外交部12月16日发布的通报称，习近平与特朗普在晚宴期间就美中关系及共同关心的问题深入交换意见，并「达成重要共识」。通报未交代实质性合作安排。美方也尚未说明任何具体协议。",
+     "title": "中国企业为何聘请非洲年轻人打电子游戏「代跑刀」？",
+     "link": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad",
+     "published": "Fri, 18 Dec 2026 01:21:24 GMT",
+     "summary": "「我几乎从出生起就在打游戏，」肯尼亚首都内罗毕的大学生罗伯特·伊萨博克（Robert Isaboke）告诉BBC。「是我父亲带我接触游戏的，所以打游戏已经融入我的血液。」 伊萨博克正在攻读网络安全学士学位，同时兼职担任职业游戏玩家，为一家中国企业工作。这类企业被称为「游戏工作室」，专门聘请非洲年轻人，代替中国玩家玩《三角洲行动》（Delta Force）。 在游戏中，拥有不同武器和穿戴护甲能带来实质优势，但获取这些装备非常耗时，而且一旦玩家的角色被击杀，便很容易失去这些装备。",
+     "from_body": true
+    },
+    {
+     "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
+     "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
+     "published": "Fri, 18 Dec 2026 02:31:07 GMT",
+     "summary": "一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。 42岁的华裔厨师梁杰财于11月25日下班回家途中，据称遭到三名青少年袭击，最初在列车上遇袭，其后在月台上再遭攻击。他于12月4日伤重不治。 布鲁克林家事法庭法官雷米·拉姆瑟—厄舍（Raymi Ramseur-Usher）星期四（12月17日）下令将少女交由母亲监护，并要求她在家接受教育。",
+     "from_body": true
+    },
+    {
+     "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味著什么？",
+     "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
+     "published": "Fri, 18 Dec 2026 03:35:12 GMT",
+     "summary": "美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签署法案生效期限的最后时刻行使否决权不到一天。 特朗普主张，这项法案会危及爱泼斯坦受害者的隐私，并可能让美国官员面临法律「攻击」。他将这次推翻否决形容为「不令人意外」，而他的司法部长托德·布兰奇（Todd Blanche）则暗示，可能会提出法律挑战以阻止法案实施。",
      "from_body": true
     },
     {
@@ -214,6 +313,13 @@
      "from_body": true
     },
     {
+     "title": "「身体在说不」：减肥针如何改变圣诞节",
+     "link": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad",
+     "published": "Thu, 17 Dec 2026 06:43:14 GMT",
+     "summary": "对愈来愈多服用「猛健乐」（Mounjaro；满健乐）和「周纤达」（Wegovy）等减重药物的人来说，今年这个充满美食的节日季节将会大不相同。 40岁的尼克·夏农（Nick Shannon）说：「你不太会想到食物，因为你根本不怎么觉得饿。」他今年1月透过英国国民保健服务（NHS）获处方「猛健乐」注射剂。 根据YouGov为食品基金会（The Food Foundation）进行的调查，目前有4%的英国成年人（约220万人）正在使用减重药物。伦敦大学学院（University College London）另一项住户调查则显示，2025年的比例为2.9%。绝大多数使用者都是自费购买这些药物。",
+     "from_body": true
+    },
+    {
      "title": "各国如何为公共广播服务筹措经费？",
      "link": "https://www.bbc.com/zhongwen/articles/cq8e007z83d8o/trad",
      "published": "Thu, 17 Dec 2026 14:38:37 GMT",
@@ -221,10 +327,10 @@
      "from_body": true
     },
     {
-     "title": "「身体在说不」：减肥针如何改变圣诞节",
-     "link": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad",
-     "published": "Thu, 17 Dec 2026 06:43:14 GMT",
-     "summary": "对愈来愈多服用「猛健乐」（Mounjaro；满健乐）和「周纤达」（Wegovy）等减重药物的人来说，今年这个充满美食的节日季节将会大不相同。 40岁的尼克·夏农（Nick Shannon）说：「你不太会想到食物，因为你根本不怎么觉得饿。」他今年1月透过英国国民保健服务（NHS）获处方「猛健乐」注射剂。 根据YouGov为食品基金会（The Food Foundation）进行的调查，目前有4%的英国成年人（约220万人）正在使用减重药物。伦敦大学学院（University College London）另一项住户调查则显示，2025年的比例为2.9%。绝大多数使用者都是自费购买这些药物。",
+     "title": "G20峰会后美中关系走向何方？学者：不要抱有过多幻想",
+     "link": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad",
+     "published": "Wed, 16 Dec 2026 11:36:10 GMT",
+     "summary": "美国总统特朗普（Donald Trump，川普）与中国国家主席习近平在迈阿密举行的二十国集团（G20）峰会期间再次会面。从特朗普公开表达对习近平的尊重，到两人举行私人晚宴，双方在峰会期间展现友好姿态。 受访学者对BBC中文指出，这次会面反映双方有意愿保持沟通，但两国之间的结构性竞争并未因此化解。特朗普虽然希望稳定对华关系，但其个人外交能否转化为具体的政策，仍存在疑问。 中国外交部12月16日发布的通报称，习近平与特朗普在晚宴期间就美中关系及共同关心的问题深入交换意见，并「达成重要共识」。通报未交代实质性合作安排。美方也尚未说明任何具体协议。",
      "from_body": true
     },
     {
@@ -249,31 +355,10 @@
      "from_body": true
     },
     {
-     "title": "你身体内住著其他人的细胞，它们如何影响你的健康？",
-     "link": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad",
-     "published": "Thu, 17 Dec 2026 00:23:20 GMT",
-     "summary": "这本该是例行公事：2002年美国女子莉迪雅·费尔柴尔德（Lydia Fairchild）申请福利津贴，被要求证明她与两个孩子的亲属关系。然而，DNA亲子鉴定的结果却显示，她并非这两个孩子的生母。 结果，她不仅拿不到需要的经济援助，还很快被指控涉及精心诈欺。有关当局甚至要求将她的两个孩子交由社福机构照顾。直到她在法律观察员面前生下第三个孩子，再次亲子鉴定失败后， 她的团队才终于查清真相 。 「很少科学家知道这件事，」莉丝·巴尔内乌（Lise Barnéoud）说道。她的书《隐藏的客人》（Hidden Guests） 讲述了莉迪雅的故事 ，并最近入围2026年 英国皇家学会科学图书奖。",
-     "from_body": true
-    },
-    {
      "title": "G20峰会落幕：俄乌战争、黄仁勋、高市对华表态等六大看点",
      "link": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad",
      "published": "Wed, 16 Dec 2026 06:17:12 GMT",
      "summary": "美国总统特朗普（Donald Trump，川普）在二十国集团（G20）峰会落幕之际，为自己与俄罗斯总统普京（Vladimir Putin）的关系辩护，称这是一件好事。此次峰会凸显华盛顿与盟友在乌克兰战争问题上的严重分歧。 为期两天的峰会，在特朗普位于迈阿密的高尔夫球度假村举行。特朗普在峰会结束时向记者表示，他相信普京有意达成协议，但乌克兰总统泽连斯基（Volodymyr Zelensky）却无此意。",
-     "from_body": true
-    },
-    {
-     "title": "特朗普警告古巴「可能有事发生」，美国会发动入侵吗？",
-     "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad",
-     "published": "Wed, 16 Dec 2026 06:00:13 GMT",
-     "summary": "特朗普（Donald Trump，川普）表示，他的政府「目前还未」考虑在今年年底前对古巴采取军事干预行动，但警告「在不太遥远的将来……可能会发生一些事情」。 美国传媒报道，有关军事计划已经拟定，正等待特朗普和美国国务卿马可·鲁比奥（Marco Rubio，卢比欧）批准。据报，华盛顿亦曾向古巴高级官员提出让他们流亡土耳其，希望借此达成推翻古巴政府的协议。 据了解，古巴移民之子鲁比奥正主导有关计划。他长期主张古巴的政权更迭，本周稍早呼吁该国应迈向一条通往民主的「不可逆转之路」。",
-     "from_body": true
-    },
-    {
-     "title": "Anthropic：人类无法再跟上AI发展的时代已经来临",
-     "link": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad",
-     "published": "Wed, 16 Dec 2026 04:48:17 GMT",
-     "summary": "人工智能巨头Anthropic（安特罗匹克公司）的共同创办人杰克·克拉克（Jack Clark）表示，「奇点」已经到来——这是一个假设性的时刻，指科技的智能超越人类。 他说：「我现在在Anthropic投入所有时间做的事，就是为奇点的到来作准备，而我们基本上认为，奇点已在今年夏天开始。」 上个月，一名数学家声称利用Anthropic的人工智能模型Claude，解决了困扰专家长达170年的黎曼猜想（Riemann hypothesis）。",
      "from_body": true
     }
    ]
