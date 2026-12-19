@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:25:03.882668+08:00",
+ "generated_at": "2026-12-19T12:30:05.194246+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,13 @@
    "error": null,
    "items": [
     {
+     "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
+     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/",
+     "published": "Sat, 19 Dec 2026 09:08:15 +0800",
+     "summary": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。 Lexi Parra/The New York Times 本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。",
+     "from_body": false
+    },
+    {
      "title": "现场图集：梁杰财葬礼在纽约举行",
      "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/",
      "published": "Sat, 19 Dec 2026 07:11:44 +0800",
@@ -262,13 +269,6 @@
      "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/",
      "published": "Thu, 17 Dec 2026 09:57:27 +0800",
      "summary": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
-     "from_body": false
-    },
-    {
-     "title": "中国模式威胁全球经济？习近平以自由贸易捍卫者自居",
-     "link": "https://cn.nytimes.com/business/20261217/china-trade-exports-g20/",
-     "published": "Thu, 17 Dec 2026 09:56:10 +0800",
-     "summary": "中国听取了西方对中国出口激增的怨言，但明确表示无意迎合其要求。面对中国模式导致全球经济失衡的指责，习近平将自己塑造为自由贸易捍卫者，督促批评者让市场来决定。 Kenny Holston/The New York Times 周二，中国国家主席习近平与特朗普总统在后者位于佛罗里达州的度假村出席二十国集团领导人峰会。习近平主张，他对中国经济发展的愿景与其他国家的计划可以“并行不悖”。",
      "from_body": false
     }
    ]
