@@ -1,12 +1,33 @@
 {
- "generated_at": "2026-12-19T16:35:03.732339+08:00",
- "sources_ok": 3,
+ "generated_at": "2026-12-19T20:40:05.420957+08:00",
+ "sources_ok": 4,
  "sources_total": 4,
  "sources": [
   {
    "name": "德国之声中文",
    "error": null,
    "items": [
+    {
+     "title": "四部门约谈哈尔滨官员，病猪肉事件追查升级",
+     "link": "https://www.dw.com/zh/四部门约谈哈尔滨官员，病猪肉事件追查升级/a-80265998?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-19T11:50:00Z",
+     "summary": "在公众对食安问题普遍表示担忧后，中国四个部门约谈哈尔滨市人民政府相关官员，要求调查涉嫌非法屠宰和销售濒死病猪事件。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普称2027将与金正恩会晤 警告削减驻韩美军",
+     "link": "https://www.dw.com/zh/特朗普称2027将与金正恩会晤-警告削减驻韩美军/a-80265834?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-19T10:19:00Z",
+     "summary": "美国总统特朗普12月18日表示，预计明年会和朝鲜领导人金正恩会晤；同时，他还警告正在美国访问的韩国总统李在明，要求缩小贸易逆差，并声称美军可能会撤出韩国。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普称台湾芯片“中国制造” 台湾外交部：错误论述",
+     "link": "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-19T10:15:00Z",
+     "summary": "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。",
+     "from_body": false
+    },
     {
      "title": "为什么这位经济学家表示德国应向东南欧学习？",
      "link": "https://www.dw.com/zh/为什么这位经济学家表示德国应向东南欧学习？/a-80262815?maca=chi-rss-chi-all-1127-rdf",
@@ -69,27 +90,6 @@
      "published": "2026-12-18T10:18:00Z",
      "summary": "美国国务院周五表示，中国外交部在转述美国总统特朗普与中国领导人习近平会晤期间的言论时，关于涉台言论的引述并不准确。美方重申，美国对台政策并未改变。而台北方面指责北京经常通过不精确的转述、过度翻译甚至扭曲美方言论来“替美国说话”。",
      "from_body": false
-    },
-    {
-     "title": "德语媒体：中美博弈正是欧洲的机会",
-     "link": "https://www.dw.com/zh/德语媒体：中美博弈正是欧洲的机会/a-80255031?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-17T14:07:00Z",
-     "summary": "《商报》评论认为，在内需疲软以及中美冲突不断加剧的大背景下，欧洲市场对北京而言比以往任何时候都更有吸引力，这也使欧洲在与中国的博弈中变得更为主动。《莱茵邮报》称，欧印自由贸易协定的签署是让欧洲经济摆脱中美夹击的圣诞厚礼。",
-     "from_body": false
-    },
-    {
-     "title": "剑指中国制造：美国国会将通过《2026年联网汽车安全法案》",
-     "link": "https://www.dw.com/zh/剑指中国制造：美国国会将通过《2026年联网汽车安全法案》/a-80253689?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-17T13:37:00Z",
-     "summary": "美国国会即将通过《2026年联网汽车安全法案》，这意味着美国汽车市场的大门将继续对中国关闭几十年。仅汽车行业而言，中国反制的可能性并不多。",
-     "from_body": false
-    },
-    {
-     "title": "“成瘾性设计”：欧盟对TikTok处以天价罚款",
-     "link": "https://www.dw.com/zh/成瘾性设计-：欧盟对tiktok处以天价罚款/a-80253506?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-17T12:56:00Z",
-     "summary": "欧盟周四宣布对TikTok处以19.1亿欧元罚款，理由是该平台未能保护用户、尤其是少年儿童免受其“成瘾性设计带来的有害影响”。欧盟要求TikTok整改，否则可能面临进一步处罚。TikTok则表示将提起上诉，并指责欧盟的决定是“基于政治考量”。",
-     "from_body": false
     }
    ]
   },
@@ -98,6 +98,69 @@
    "error": null,
    "items": [
     {
+     "title": "法国政府绕过议会投票通过2027年预算案，深层政策分歧留待总统大选",
+     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E6%B3%95%E5%9B%BD%E6%94%BF%E5%BA%9C%E7%BB%95%E8%BF%87%E8%AE%AE%E4%BC%9A%E6%8A%95%E7%A5%A8%E9%80%9A%E8%BF%872027%E5%B9%B4%E9%A2%84%E7%AE%97%E6%A1%88%EF%BC%8C%E6%B7%B1%E5%B1%82%E6%94%BF%E7%AD%96%E5%88%86%E6%AD%A7%E7%95%99%E5%BE%85%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89",
+     "published": "Sat, 19 Dec 2026 12:08:39 GMT",
+     "summary": "周五晚（12月17日），法国总理勒科尔尼援引宪法条款，绕过国民议会投票程序，成功推动2027年预算案获得通过，将重大政策问题的辩论留待总统大选期间展开。",
+     "from_body": false
+    },
+    {
+     "title": "朝鲜劳动党九届三中全会开幕 是否促成新一轮美朝峰会引人关注",
+     "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%9C%9D%E9%B2%9C%E5%8A%B3%E5%8A%A8%E5%85%9A%E4%B9%9D%E5%B1%8A%E4%B8%89%E4%B8%AD%E5%85%A8%E4%BC%9A%E5%BC%80%E5%B9%95-%E6%98%AF%E5%90%A6%E4%BF%83%E6%88%90%E6%96%B0%E4%B8%80%E8%BD%AE%E7%BE%8E%E6%9C%9D%E5%B3%B0%E4%BC%9A%E5%BC%95%E4%BA%BA%E5%85%B3%E6%B3%A8",
+     "published": "Sat, 19 Dec 2026 12:02:59 GMT",
+     "summary": "朝鲜劳动党第九届中央委员会第三次扩大全会18日在平壤开幕。朝鲜官方通讯社朝中社指出，“会议期间将审议和确定2027年党和国家的工作方向”。这次会议开幕当天，美国总统特朗普在佛罗里达州会见来访的韩国总统李在明时再次提及与朝鲜领导人见面的可能性。这次劳动党中央大会是否会为朝美关系未来发展定调引人关注。",
+     "from_body": false
+    },
+    {
+     "title": "黄仁勋复职内幕：英伟达曾获特朗普政府官员保证，复职不构成国安风险",
+     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E9%BB%84%E4%BB%81%E5%8B%8B%E5%A4%8D%E8%81%8C%E5%86%85%E5%B9%95-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%9B%BE%E8%8E%B7%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E5%AE%98%E5%91%98%E4%BF%9D%E8%AF%81%EF%BC%8C%E5%A4%8D%E8%81%8C%E4%B8%8D%E6%9E%84%E6%88%90%E5%9B%BD%E5%AE%89%E9%A3%8E%E9%99%A9",
+     "published": "Sat, 19 Dec 2026 09:39:14 GMT",
+     "summary": "周六（12月19日），路透社称，该机构获得的一封信函显示，英伟达董事会在得到特朗普政府高级官员保证，确认首席执行官黄仁勋不会构成国家安全风险后，重新聘用了他。董事会在致美国参议员科里·布克的信中披露了这一情况。目前，英伟达正面临美国联邦和州政府的调查。与此同时，美国国会两党议员的不满情绪也在加剧，尤其是在总统特朗普敦促黄仁勋复职之后。",
+     "from_body": false
+    },
+    {
+     "title": "世界报：《沙丘3》主角服装触及达赖喇嘛“红线”？能否如期在中国上映难测",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E6%8A%A5%E7%BA%B8%E6%91%98%E8%A6%81/20261219-%E4%B8%96%E7%95%8C%E6%8A%A5-%E6%B2%99%E4%B8%983-%E4%B8%BB%E8%A7%92%E6%9C%8D%E8%A3%85%E8%A7%A6%E5%8F%8A%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B-%E7%BA%A2%E7%BA%BF-%E8%83%BD%E5%90%A6%E5%A6%82%E6%9C%9F%E5%9C%A8%E4%B8%AD%E5%9B%BD%E4%B8%8A%E6%98%A0%E9%9A%BE%E6%B5%8B",
+     "published": "Sat, 19 Dec 2026 11:13:31 GMT",
+     "summary": "大家好，欢迎收听法国报纸摘要。12月19日圣诞佳节前的最后周末，法国又将迎来严峻考验！《解放报》头版引述内政部长洛朗·努涅斯警告称，面对新一轮抗议活动，本周末将有7万名警察和宪兵部署在全国各地街头，他们将“绝不手软”……《费加罗报》则关注法国预算马拉松，指出周五政府被迫援引宪法第49.3条，强制就国家预算和社会保障法案进行信任投票，并以2027年大幅增税告终！与此同时，据《世界报》援用美媒《好莱坞报道》杂志消息表示，许多中国影院宣布取消原定于12月31日上映的美国大片《沙丘3》的官方首映礼，理由是“红线”已被突破。",
+     "from_body": false
+    },
+    {
+     "title": "圣诞前的大游行：法国担忧重演10月17日骚乱，当局部署7万警力严阵以待",
+     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E5%9C%A3%E8%AF%9E%E5%89%8D%E7%9A%84%E5%A4%A7%E6%B8%B8%E8%A1%8C-%E6%B3%95%E5%9B%BD%E6%8B%85%E5%BF%A7%E9%87%8D%E6%BC%9410%E6%9C%8817%E6%97%A5%E9%AA%9A%E4%B9%B1%EF%BC%8C%E5%BD%93%E5%B1%80%E9%83%A8%E7%BD%B27%E4%B8%87%E8%AD%A6%E5%8A%9B%E4%B8%A5%E9%98%B5%E4%BB%A5%E5%BE%85",
+     "published": "Sat, 19 Dec 2026 09:55:55 GMT",
+     "summary": "本周六（12月19日）也是圣诞节前的最后一个周末，法国民众再次举行抗议活动。由于担忧10月17日的骚乱重演，法国当局计划部署大规模安保力量，应对这次抗议生活成本高涨运动的第十轮行动。当局将此次行动定性为“煽动骚乱日”，但目前尚不清楚其规模。此前，10月17日，法国多地发生大量暴力事件和商店遭洗劫事件。根据法国工商会网络的数据，当天共有2488家商铺遭到破坏。",
+     "from_body": false
+    },
+    {
+     "title": "病猪肉事件后续：四部门约谈哈尔滨有关负责人，大面积删稿引发民众不满",
+     "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261219-%E7%97%85%E7%8C%AA%E8%82%89%E4%BA%8B%E4%BB%B6%E5%90%8E%E7%BB%AD-%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E6%9C%89%E5%85%B3%E8%B4%9F%E8%B4%A3%E4%BA%BA%EF%BC%8C%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%88%A0%E7%A8%BF%E5%BC%95%E5%8F%91%E6%B0%91%E4%BC%97%E4%B8%8D%E6%BB%A1",
+     "published": "Sat, 19 Dec 2026 09:18:27 GMT",
+     "summary": "周六（12月19日），中国有关部门就哈尔滨市涉嫌非法屠宰和销售病猪肉事件约谈当地政府负责人，并要求展开调查。这起事件再次引发中国民众对食品安全的担忧。",
+     "from_body": false
+    },
+    {
+     "title": "贝森特与卢特尼克因对华芯片出口问题起争执，特朗普回应已达成一致",
+     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E8%B4%9D%E6%A3%AE%E7%89%B9%E4%B8%8E%E5%8D%A2%E7%89%B9%E5%B0%BC%E5%85%8B%E5%9B%A0%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E9%97%AE%E9%A2%98%E8%B5%B7%E4%BA%89%E6%89%A7%EF%BC%8C%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%B7%B2%E8%BE%BE%E6%88%90%E4%B8%80%E8%87%B4",
+     "published": "Sat, 19 Dec 2026 09:26:40 GMT",
+     "summary": "美国总统特朗普周五（12月18日）表示，商务部长卢特尼克与财政部长贝森特已举行会谈，并“解决了”双方在限制英伟达高端芯片出口中国问题上的分歧。",
+     "from_body": false
+    },
+    {
+     "title": "日本3企业被美国列入贸易黑名单 严格限制进口美国技术与制品",
+     "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261219-%E6%97%A5%E6%9C%AC3%E4%BC%81%E4%B8%9A%E8%A2%AB%E7%BE%8E%E5%9B%BD%E5%88%97%E5%85%A5%E8%B4%B8%E6%98%93%E9%BB%91%E5%90%8D%E5%8D%95-%E4%B8%A5%E6%A0%BC%E9%99%90%E5%88%B6%E8%BF%9B%E5%8F%A3%E7%BE%8E%E5%9B%BD%E6%8A%80%E6%9C%AF%E4%B8%8E%E5%88%B6%E5%93%81",
+     "published": "Sat, 19 Dec 2026 09:21:24 GMT",
+     "summary": "美国商务部18日宣布，将包括3家日本企业在内的共47家经营实体列入出口管制名单，实施事实上相当于禁运的出口限制。理由是这些企业涉嫌参与先进半导体外流等活动。它们将被加入被视为对美国国家安全构成威胁的企业名单——“实体清单”（Entity List）。此举被认为是美国加强对华出口管制措施的一部分，背景是围绕美国半导体巨头英伟达（NVIDIA）发生的相关问题。",
+     "from_body": false
+    },
+    {
+     "title": "黄国昌提2028总统大选蓝白合 民众党候选人做副手也愿意",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261219-%E9%BB%84%E5%9B%BD%E6%98%8C%E6%8F%902028%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E8%93%9D%E7%99%BD%E5%90%88-%E6%B0%91%E4%BC%97%E5%85%9A%E5%80%99%E9%80%89%E4%BA%BA%E5%81%9A%E5%89%AF%E6%89%8B%E4%B9%9F%E6%84%BF%E6%84%8F",
+     "published": "Sat, 19 Dec 2026 09:14:01 GMT",
+     "summary": "民众党主席黄国昌近期动作频频，先是宣布要把民众党的总统提名门票「捐给社会」，向公民社会广征总统人选。再提将于明年3月中旬前提出总统参选人，且民众党最终推出的人，必须要能够接受担任蓝营副手。",
+     "from_body": false
+    },
+    {
      "title": "特朗普：台湾制造的芯片是“中国制造” 对台立场出现转变？",
      "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261219-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84%E8%8A%AF%E7%89%87%E6%98%AF-%E4%B8%AD%E5%9B%BD%E5%88%B6%E9%80%A0-%E5%AF%B9%E5%8F%B0%E7%AB%8B%E5%9C%BA%E6%98%AF%E5%90%A6%E5%87%BA%E7%8E%B0%E8%BD%AC%E5%8F%98",
      "published": "Sat, 19 Dec 2026 08:04:11 GMT",
@@ -105,98 +168,127 @@
      "from_body": false
     },
     {
-     "title": "日本如何面对前所未有的最大挑战---中国",
-     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E9%9D%A2%E5%AF%B9%E6%9C%80%E5%A4%A7%E6%8C%91%E6%88%98%E4%B8%AD%E5%9B%BD-%E6%97%A5%E6%9C%AC%E5%BC%BA%E5%8C%96%E5%9B%BD%E5%AE%89%E6%88%98%E7%95%A5%E5%BA%94%E5%AF%B9",
-     "published": "Fri, 18 Dec 2026 22:53:25 GMT",
-     "summary": "日本政府周三通过新版“安保三文件”，包括『国家安全战略』、『国家防卫战略』以及『防卫力整备计划』，大幅增加军费，将未来5年防卫预算增加54%，达致相当于38200亿欧元，到2031年，防卫相关经费将占GDP的3%。",
+     "title": "日本北海道附近海域发生7.4级地震后，当局警告未来一周可能发生强震",
+     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261219-%E6%97%A5%E6%9C%AC%E5%8C%97%E6%B5%B7%E9%81%93%E9%99%84%E8%BF%91%E6%B5%B7%E5%9F%9F%E5%8F%91%E7%94%9F7-4%E7%BA%A7%E5%9C%B0%E9%9C%87%E5%90%8E%EF%BC%8C%E5%BD%93%E5%B1%80%E8%AD%A6%E5%91%8A%E6%9C%AA%E6%9D%A5%E4%B8%80%E5%91%A8%E5%8F%AF%E8%83%BD%E5%8F%91%E7%94%9F%E5%BC%BA%E9%9C%87",
+     "published": "Sat, 19 Dec 2026 08:38:49 GMT",
+     "summary": "日本气象厅表示，周五（12月18日），日本北部主要岛屿北海道附近海域发生7.4级强烈地震，但此次地震没有引发海啸的危险，并且周五的地震未造成重大损失或人员受伤。日本气象厅随后向北海道及日本东北沿岸另外六个县发布“大地震警报”，呼吁当地居民在未来一周左右提高警惕。",
      "from_body": false
     },
     {
-     "title": "特朗普的否决被国会推翻，更是共和党内部政治力量重新分配的信号",
-     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261218-%E7%89%B9%E6%9C%97%E6%99%AE%E7%9A%84%E5%90%A6%E5%86%B3%E8%A2%AB%E5%9B%BD%E4%BC%9A%E6%8E%A8%E7%BF%BB%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%85%B1%E5%92%8C%E5%85%9A%E5%86%85%E9%83%A8%E6%94%BF%E6%B2%BB%E5%8A%9B%E9%87%8F%E9%87%8D%E6%96%B0%E5%88%86%E9%85%8D%E7%9A%84%E4%BF%A1%E5%8F%B7",
-     "published": "Fri, 18 Dec 2026 23:51:52 GMT",
-     "summary": "周五出版的法国世界报国际版的重点是美国国会推翻特朗普的否决。该报指出，就爱泼斯坦案，特朗普的否决遭到国会推翻，共和党倒戈，总统的影响力明显衰退。",
-     "from_body": false
-    },
-    {
-     "title": "数百人周五聚集纽约，为梁杰财送葬",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261218-%E6%95%B0%E7%99%BE%E4%BA%BA%E5%91%A8%E4%BA%94%E8%81%9A%E9%9B%86%E7%BA%BD%E7%BA%A6%EF%BC%8C%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E4%B8%BE%E8%A1%8C%E8%91%AC%E7%A4%BC",
-     "published": "Fri, 18 Dec 2026 23:39:47 GMT",
-     "summary": "周四，数百人聚集纽约，为在地铁袭击事件中遇害的华裔厨师梁杰财举行葬礼。",
-     "from_body": false
-    },
-    {
-     "title": "中国取消『沙丘3』试映  据称男主角服装灵感来自达赖喇嘛",
-     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E4%B8%AD%E5%9B%BD%E5%8F%96%E6%B6%88-%E6%B2%99%E4%B8%983-%E8%AF%95%E6%98%A0-%E6%8D%AE%E7%A7%B0%E7%94%B7%E4%B8%BB%E8%A7%92%E6%9C%8D%E8%A3%85%E7%81%B5%E6%84%9F%E6%9D%A5%E8%87%AA%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B",
-     "published": "Fri, 18 Dec 2026 22:32:46 GMT",
-     "summary": "《好莱坞报道》（The Hollywood Reporter）独家消息称，北京当局突然取消了本周末好莱坞大片『沙丘3』在北京、上海、深圳等多个城市的优先放映活动。这为该片原定于12月31日在中国正式上映增添了变数。",
-     "from_body": false
-    },
-    {
-     "title": "英伟达芯片转运风波：美国将Megaspeed印尼子公司列入黑名单",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261218-%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87%E8%BD%AC%E8%BF%90%E9%A3%8E%E6%B3%A2-%E7%BE%8E%E5%9B%BD%E5%B0%86megaspeed%E5%8D%B0%E5%B0%BC%E5%AD%90%E5%85%AC%E5%8F%B8%E5%88%97%E5%85%A5%E9%BB%91%E5%90%8D%E5%8D%95",
-     "published": "Fri, 18 Dec 2026 21:24:50 GMT",
-     "summary": "美国政府周五（12月18日）将一批企业列入黑名单，其中包括新加坡Megaspeed International公司的印度尼西亚子公司。这家新加坡企业被指违反美国出口禁令，将英伟达芯片违规转运至中国。",
-     "from_body": false
-    },
-    {
-     "title": "拥有170年历史的巴黎巴诗威BHV百货即将破产清算",
-     "link": "https://www.rfi.fr/cn/%E6%B3%95%E5%9B%BD/20261218-%E6%8B%A5%E6%9C%89170%E5%B9%B4%E5%8E%86%E5%8F%B2%E7%9A%84%E5%B7%B4%E9%BB%8E%E5%B7%B4%E8%AF%97%E5%A8%81bhv%E7%99%BE%E8%B4%A7%E5%8D%B3%E5%B0%86%E7%A0%B4%E4%BA%A7%E6%B8%85%E7%AE%97",
-     "published": "Fri, 18 Dec 2026 21:39:18 GMT",
-     "summary": "拥有170年历史的巴黎标志性百货商场巴诗威（BHV）即将进入司法清算程序。商场管理层周五(12月18日）晚间确认，由于没有任何收购方案能够满足维持商场继续经营的全部条件，破产清算已成定局。",
-     "from_body": false
-    },
-    {
-     "title": "美国民主党将人工智能监管列为新一届国会首要任务",
-     "link": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261218-%E7%BE%8E%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%85%9A%E5%B0%86%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9B%91%E7%AE%A1%E5%88%97%E4%B8%BA%E6%96%B0%E4%B8%80%E5%B1%8A%E5%9B%BD%E4%BC%9A%E9%A6%96%E8%A6%81%E4%BB%BB%E5%8A%A1",
-     "published": "Fri, 18 Dec 2026 21:31:15 GMT",
-     "summary": "即将出任美国参议院多数党领袖的民主党人舒默周五（12月18日）表示，加强人工智能（AI）监管将成为民主党明年1月掌控国会后的“首要任务”。民主党计划在新一届国会履职后的头六个月内推动相关立法，这意味着美国人工智能政策可能发生重大转变，并预示着民主党与总统特朗普之间将展开一场较量。",
-     "from_body": false
-    },
-    {
-     "title": "联合国安理会授权联黎部队2027年继续执行部分任务",
-     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E7%90%86%E4%BC%9A%E6%8E%88%E6%9D%83%E8%81%94%E9%BB%8E%E9%83%A8%E9%98%9F2027%E5%B9%B4%E7%BB%A7%E7%BB%AD%E6%89%A7%E8%A1%8C%E9%83%A8%E5%88%86%E4%BB%BB%E5%8A%A1",
-     "published": "Fri, 18 Dec 2026 21:28:05 GMT",
-     "summary": "联合国安理会周五(12月18日）通过一项决议，授权联合国驻黎巴嫩临时部队（联黎部队）在2027年底完成撤离和清算之前继续执行部分任务，并将明年3月31日定为就未来向黎巴嫩提供支持的具体方式作出决定的最后期限。法国总统马克龙则承诺，法国将继续致力于捍卫黎巴嫩的国家主权。",
-     "from_body": false
-    },
-    {
-     "title": "圣诞停火前夕克里米亚大桥再遭袭 泽连斯基称永久停火迎来良机",
-     "link": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261218-%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9A%E5%A4%A7%E6%A1%A5%E5%86%8D%E9%81%AD%E8%A2%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E7%A7%B0%E6%B0%B8%E4%B9%85%E5%81%9C%E7%81%AB%E8%BF%8E%E6%9D%A5%E8%89%AF%E6%9C%BA",
-     "published": "Fri, 18 Dec 2026 21:35:22 GMT",
-     "summary": "俄罗斯任命的克里米亚地区负责人周五(12月18日）表示，乌克兰当天再次袭击连接俄罗斯本土与克里米亚半岛的大桥，导致交通一度中断。与此同时，乌克兰总统泽连斯基表示，即将实施的三次节日停火为实现永久停火提供了“非常好的机会”，前提是俄罗斯也有这一意愿。",
-     "from_body": false
-    },
-    {
-     "title": "华盛顿称中国有关特朗普涉台言论的引用不准确",
-     "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261218-%E5%8D%8E%E7%9B%9B%E9%A1%BF%E7%A7%B0%E4%B8%AD%E5%9B%BD%E6%9C%89%E5%85%B3%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E8%A8%80%E8%AE%BA%E7%9A%84%E5%BC%95%E7%94%A8%E4%B8%8D%E5%87%86%E7%A1%AE",
-     "published": "Fri, 18 Dec 2026 11:43:03 GMT",
-     "summary": "美国国务院周五表示，中国外交部在转述美国总统特朗普（Donald Trump）与中国国家主席习近平会晤期间的言论时，有关台湾地区领导人的表述并不准确。并重申，美国对台政策并未改变。",
-     "from_body": false
-    },
-    {
-     "title": "中东呼吸综合征（MERS）2015年以来首现中国   致1人死亡",
-     "link": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261218-%E4%B8%AD%E4%B8%9C%E5%91%BC%E5%90%B8%E7%BB%BC%E5%90%88%E5%BE%81-mers-2015%E5%B9%B4%E4%BB%A5%E6%9D%A5%E9%A6%96%E7%8E%B0%E4%B8%AD%E5%9B%BD-%E8%87%B41%E4%BA%BA%E6%AD%BB%E4%BA%A1",
-     "published": "Fri, 18 Dec 2026 15:56:02 GMT",
-     "summary": "中国周五（12月18号）确认新疆地区出现三例中东呼吸综合征（MERS）病例，其中一例导致一名79岁妇女死亡。这是自2015年以来中国首次报告MERS病例。",
+     "title": "中国2026年应届毕业生创新高1,270万人 高等教育不再保证美好未来",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E5%BE%AE%E8%A8%80%E5%BE%AE%E8%AF%AD/20261219-%E4%B8%AD%E5%9B%BD2026%E5%B9%B4%E5%BA%94%E5%B1%8A%E6%AF%95%E4%B8%9A%E7%94%9F%E5%88%9B%E6%96%B0%E9%AB%981-270%E4%B8%87%E4%BA%BA-%E9%AB%98%E7%AD%89%E6%95%99%E8%82%B2%E4%B8%8D%E5%86%8D%E4%BF%9D%E8%AF%81%E7%BE%8E%E5%A5%BD%E6%9C%AA%E6%9D%A5",
+     "published": "Sat, 19 Dec 2026 10:49:12 GMT",
+     "summary": "2026年中国大专院校毕业生人数达1,270万人，创下新高，中国青年失业率已逼近20 %。更有网友戏称，毕业即失业，渐渐成为常态。不是个人不够努力是大环境这样，能够有工作不容易。但真的是如此吗？看看微博上中国网友们如何议论现今求职市场？",
      "from_body": false
     }
    ]
   },
   {
    "name": "纽约时报中文网",
-   "error": "TimeoutError: The read operation timed out",
-   "items": []
+   "error": null,
+   "items": [
+    {
+     "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
+     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/",
+     "published": "Sat, 19 Dec 2026 09:08:15 +0800",
+     "summary": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。 Lexi Parra/The New York Times 本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。",
+     "from_body": false
+    },
+    {
+     "title": "现场图集：梁杰财葬礼在纽约举行",
+     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/",
+     "published": "Sat, 19 Dec 2026 07:11:44 +0800",
+     "summary": "大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。 Lexi Parra/The New York Times",
+     "from_body": false
+    },
+    {
+     "title": "还原梁杰财之死：短短六分钟内究竟发生了什么？",
+     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/",
+     "published": "Fri, 18 Dec 2026 01:37:58 +0800",
+     "summary": "Nate Schweber、Maia Coleman、Matthew Haag、Hurubie Meko、Santul Nerkar、Liu Yi、Sarah Chatta、Davaughnia Wilson和Wesley Parnell对本文有报道贡献。Susan C. Beachy有研究贡献。",
+     "from_body": true
+    },
+    {
+     "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
+     "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
+     "published": "Fri, 18 Dec 2026 12:44:37 +0800",
+     "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
+     "from_body": false
+    },
+    {
+     "title": "梁杰财案15岁涉案女孩获准回家候审",
+     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-15-year-old-released-subway-attack/",
+     "published": "Fri, 18 Dec 2026 11:36:19 +0800",
+     "summary": "这名女孩面临袭击未遂、威胁等指控。布鲁克林家事法庭法官周四将其释放，等待明年年初的下一次庭审。法官命令她不得离家，除非有母亲或可承担监护职责的成年人陪同。 Ryan Murphy for The New York Times 庭审期间，抗议者多次聚集在布鲁克林家事法庭外，要求为梁杰财讨回公道。",
+     "from_body": false
+    },
+    {
+     "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+     "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+     "published": "Fri, 18 Dec 2026 10:19:34 +0800",
+     "summary": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+     "from_body": false
+    },
+    {
+     "title": "美商务部长：预计黄乐将因英伟达丑闻被起诉",
+     "link": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/",
+     "published": "Fri, 18 Dec 2026 09:59:13 +0800",
+     "summary": "卢特尼克在参议院作证时表示，他认为黄乐参与了芯片走私，预计她很快会受到起诉。但这一信息披露未得到司法部明确确认。黄乐是中国公民，不太可能将她引渡至美国受审。 Haiyun Jiang/The New York Times 商务部长霍华德·卢特尼克对国会议员表示，他预计“很快、很快”就会有刑事指控提出。",
+     "from_body": false
+    },
+    {
+     "title": "芯片制造商逃避监管多年，英伟达会是例外吗？",
+     "link": "https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/",
+     "published": "Fri, 18 Dec 2026 08:47:37 +0800",
+     "summary": "两年前，英特尔等公司曾因疏于审计分销商、忽视可疑销售等问题被国会质询，但许多大型芯片制造商至今仍未在公司最高管理层设立合规官，也没有企业因这些疏漏而受罚。 Eric Lee for The New York Times 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。",
+     "from_body": false
+    },
+    {
+     "title": "亚裔女遭休班联邦执法者枪杀：行车记录仪公开",
+     "link": "https://cn.nytimes.com/usa/20261217/sf-road-rage-shooting-dashcam-olivia-quinn/",
+     "published": "Thu, 17 Dec 2026 01:43:05 +0800",
+     "summary": "根据公布的行车记录仪画面，在奥利维亚·金·奎因中枪前几分钟，她曾以失常方式驾驶、按喇叭，并反复大喊“我要杀了你”。当局正在评估此案是否可以被认定为正当防卫。 Mike Kai Chen for The New York Times 周二，参加悼念奥利维亚·金·奎因集会的示威者。",
+     "from_body": false
+    },
+    {
+     "title": "联邦检察官介入两起纽约地铁袭击案",
+     "link": "https://cn.nytimes.com/usa/20261217/subway-attacks-tisch-indictment-fbi/",
+     "published": "Thu, 17 Dec 2026 12:46:33 +0800",
+     "summary": "梁杰财案发生后，要求向地铁增派警力、出台更严厉法律追究暴力行为者责任的呼声不断。特朗普政府希望介入这类案件，他本人曾表示只要联邦政府介入，地铁犯罪就会消失。 Jefferson Siegel for The New York Times 纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。",
+     "from_body": false
+    },
+    {
+     "title": "纽约州总检察长对英伟达展开调查",
+     "link": "https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/",
+     "published": "Thu, 17 Dec 2026 12:01:05 +0800",
+     "summary": "自黄仁勋与黄乐的关系曝光以来，英伟达和特朗普政府一直深陷危机，纽约州总检察长詹姆斯的调查标志着这场危机进一步升级。上个月，加州总检察长也向英伟达发出了传票。 Hilary Swift for The New York Times 纽约州总检察长莱蒂西亚·詹姆斯曾向多个重量级人物发起法律挑战，其中包括特朗普总统。",
+     "from_body": false
+    },
+    {
+     "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
+     "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/",
+     "published": "Thu, 17 Dec 2026 09:57:27 +0800",
+     "summary": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
+     "from_body": false
+    }
+   ]
   },
   {
    "name": "BBC 中文",
    "error": null,
    "items": [
     {
-     "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
-     "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
-     "published": "Fri, 18 Dec 2026 14:11:09 GMT",
-     "summary": "一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。 42岁的华裔厨师梁杰财于11月25日下班回家途中，据称遭到三名青少年袭击，最初在列车上遇袭，其后在月台上再遭攻击。他于12月4日伤重不治。 此文包含Google YouTube提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Google YouTube 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。",
+     "title": "《沙丘3》中国首映礼取消，发行方就达赖喇嘛言论风波道歉",
+     "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad",
+     "published": "Sat, 19 Dec 2026 11:52:35 GMT",
+     "summary": "电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组宣布，该片在中国的首映礼已取消。 该设计师近日曾在接受访问时表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动「因活动安排调整」而取消。中国多个城市的电影院也证实，该片的提前点映场次已取消，但目前仍可购买正式上映后的电影票。",
+     "from_body": true
+    },
+    {
+     "title": "梁杰财纽约举殡，数百人出席悼念",
+     "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad",
+     "published": "Sat, 19 Dec 2026 09:25:34 GMT",
+     "summary": "在周五（12月18日），数百人出席追悼会，悼念上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。 在布鲁克林举行的追悼会上，人们忆述42岁的梁杰财如何辛勤工作，努力养活在中国的家人。多名发言者呼吁当局采取行动，包括加强地铁安全。 11月25日，梁杰财下班乘搭地铁回家途中，在列车上与人发生冲突，其后据称在地铁月台遭两名少年袭击。他于12月4日伤重不治。",
      "from_body": true
     },
     {
@@ -221,6 +313,13 @@
      "from_body": true
     },
     {
+     "title": "取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容",
+     "link": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad",
+     "published": "Fri, 18 Dec 2026 07:45:32 GMT",
+     "summary": "英国首相贝安德（Andy Burnham） 公布了他的十年计划 。他表示，这份计划将为一个「漂流太久」的国家确立清晰愿景。 首相星期四（12月17日）说，这份长达200页的英国计划将「收回控制权」——借用了英国脱欧（Brexit）时期的用语——把权力重新集中到地区与社区，并让人民「重新燃起希望」。 此文包含Google YouTube提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Google YouTube 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。",
+     "from_body": true
+    },
+    {
      "title": "美国人口成长率创有纪录以来最低 迁出移民首次超过迁入",
      "link": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad",
      "published": "Fri, 18 Dec 2026 13:06:20 GMT",
@@ -228,10 +327,10 @@
      "from_body": true
     },
     {
-     "title": "取缔上议院、权力下放与火车票价：英国十年计划都有哪些内容",
-     "link": "https://www.bbc.com/zhongwen/articles/c862pp11g1dwo/trad",
-     "published": "Fri, 18 Dec 2026 07:45:32 GMT",
-     "summary": "英国首相贝安德（Andy Burnham） 公布了他的十年计划 。他表示，这份计划将为一个「漂流太久」的国家确立清晰愿景。 首相星期四（12月17日）说，这份长达200页的英国计划将「收回控制权」——借用了英国脱欧（Brexit）时期的用语——把权力重新集中到地区与社区，并让人民「重新燃起希望」。 此文包含Google YouTube提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Google YouTube 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。",
+     "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
+     "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
+     "published": "Fri, 18 Dec 2026 14:11:09 GMT",
+     "summary": "一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。 42岁的华裔厨师梁杰财于11月25日下班回家途中，据称遭到三名青少年袭击，最初在列车上遇袭，其后在月台上再遭攻击。他于12月4日伤重不治。 此文包含Google YouTube提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Google YouTube 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。",
      "from_body": true
     },
     {
@@ -260,20 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad",
      "published": "Thu, 17 Dec 2026 06:51:36 GMT",
      "summary": "据英国广播公司（BBC）了解，辉达（Nvidia，英伟达）执行长黄仁勋上周在一场机密国会听证会中，承认自己与更多外籍人士发生性关系。 但这些关系的时间点尚不清楚。黄仁勋的发言人表示，他在其他委员会作证时称「2023年1月之后未与其他外籍人士有任何外遇」。 消息人士补充，这是回应共和党众议员埃莉斯·斯特凡尼克（Elise Stefanik）的提问。她问黄仁勋曾与来自多少国家的女性发生性关系。BBC已联系斯特凡尼克办公室求证。",
-     "from_body": true
-    },
-    {
-     "title": "Meta支付180亿美元和解金后 推出首波青少年保护措施",
-     "link": "https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad",
-     "published": "Thu, 17 Dec 2026 06:45:47 GMT",
-     "summary": "根据协议，该公司须在明年2月前为年轻用户实施预设每日使用时间上限。Meta也计划在未来数月，为青少年用户引入夜间与上课时间限制。 Meta副总裁兼副总法律顾问伊森·戴维斯（Ethan Davis）接受BBC采访时表示：「我们自行在自家应用程式推出这些保护措施，对青少年安全是好的一步，但我们真正需要的是同业也采取相同保护。」 美国多位州检察长也表达类似看法。田纳西州检察长乔纳森·斯克梅蒂（Jonathan Skrmetti）说：「这些新保障对全美家庭来说是好消息，但孩子很容易从一个平台跳到另一个平台。」",
-     "from_body": true
-    },
-    {
-     "title": "BBC新收费每户每年150英镑，为何难以说服英国民众？",
-     "link": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad",
-     "published": "Thu, 17 Dec 2026 00:23:59 GMT",
-     "summary": "英国首相将计划中的新收费制度形容为历来首次减费，把BBC牌照费由180英镑降至150英镑（折约1500港元；1280人民币；6330新台币），并规定全英国所有家庭都必须缴付。他声称，这有助保障正受生活成本危机困扰的民众。 一些政客、部分传媒和英国民众认为，这是一项不公平的税收，剥夺了人们的选择权。既然有人不使用BBC的服务，或根本不支持BBC，为甚么他们也要付费？ 随着有关方案在明年展开讨论，我们将听到更多类似的争论。这场公关角力也会愈演愈烈，令BBC被推到文化战争的风口浪尖。对BBC而言，这无疑是一个尴尬的处境。",
      "from_body": true
     }
    ]
