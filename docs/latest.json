@@ -1,12 +1,54 @@
 {
- "generated_at": "2026-12-20T13:00:08.429400+08:00",
- "sources_ok": 4,
+ "generated_at": "2026-12-20T17:05:05.964342+08:00",
+ "sources_ok": 3,
  "sources_total": 4,
  "sources": [
   {
    "name": "德国之声中文",
    "error": null,
    "items": [
+    {
+     "title": "墙外文摘：九合一选战刚落幕，北京已在备战2028",
+     "link": "https://www.dw.com/zh/墙外文摘：九合一选战刚落幕，北京已在备战2028/a-80267444?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-20T08:57:00Z",
+     "summary": "九合一选举结束两天后，国民党副主席张荣恭便率团赴北京。有评论指出，北京为这场选举设了类似“选对会”的工作小组；选后中台办报上去的是“选得不错”，王沪宁一通盘检视便判定不满意。九合一只是2028的预演。",
+     "from_body": false
+    },
+    {
+     "title": "上半年飙涨 下半年暴跌：中国AI泡沫已濒临破裂？",
+     "link": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-20T08:17:00Z",
+     "summary": "中国投入巨资发展人工智能，但回报不足，同时需要防范可能来自美国的冲击。北京方面推行的“低成本”人工智能战略，能否经受住这两重考验？",
+     "from_body": false
+    },
+    {
+     "title": "德国一个州长拥有的权力：什么能做？什么不能做？",
+     "link": "https://www.dw.com/zh/德国一个州长拥有的权力：什么能做？什么不能做？/a-80254975?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-20T08:17:00Z",
+     "summary": "德国一个联邦州的州长拥有哪些权力？在AfD的西格蒙德12月8日当选萨安州州长后，人们开始关注这个问题，以及询问州长的权力受到哪些限制？",
+     "from_body": false
+    },
+    {
+     "title": "德国仍禁循环死亡后器官捐献　医生呼吁放行",
+     "link": "https://www.dw.com/zh/德国仍禁循环死亡后器官捐献　医生呼吁放行/a-80228121?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-20T08:17:00Z",
+     "summary": "德国联邦议院刚通过器官捐献“默认同意”制度，但只有脑死亡者才能捐献器官的规定没有改变。柏林夏里特医院心脏中心拍摄纪录片，呼吁允许循环死亡（心脏死亡）后捐献。法国、西班牙等国早已允许，捐献率远高于德国。",
+     "from_body": false
+    },
+    {
+     "title": "印度希望借稀土矿藏优势 摆脱依赖中国",
+     "link": "https://www.dw.com/zh/印度希望借稀土矿藏优势-摆脱依赖中国/a-80256772?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-20T08:17:00Z",
+     "summary": "印度拥有丰富的稀土矿产资源，但缺乏像中国那样的加工能力。新德里正在行动起来，开发本国资源的同时，也寻求与国外建立合作伙伴关系。",
+     "from_body": false
+    },
+    {
+     "title": "私家屋顶设基站 每年酬金500美元 台湾政府警告国安风险",
+     "link": "https://www.dw.com/zh/私家屋顶设基站-每年酬金500美元-台湾政府警告国安风险/a-80261470?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-20T08:16:00Z",
+     "summary": "美资企业、高精度定位服务商Geodnet不久前招募台湾民众在自家屋顶安装卫星基站，酬劳为每年500美元。台湾国安局警告，此举恐有利于中国将来攻台军事行动，因为该公司核心技术主管曾供职于和军工有关联的中国企业。",
+     "from_body": false
+    },
     {
      "title": "中美贸易依然紧绷 亚洲邻国忧心忡忡",
      "link": "https://www.dw.com/zh/中美贸易依然紧绷-亚洲邻国忧心忡忡/a-80266531?maca=chi-rss-chi-all-1127-rdf",
@@ -47,48 +89,6 @@
      "link": "https://www.dw.com/zh/特朗普称台湾芯片-中国制造-台湾外交部：错误论述/a-80265754?maca=chi-rss-chi-all-1127-rdf",
      "published": "2026-12-19T10:15:00Z",
      "summary": "美国总统特朗普谈及芯片出口管制时，称台湾生产的先进芯片“是在中国制造的”。台湾外交部周六驳斥这是错误论述，强调“台湾制造”就是“台湾制造”。美方官员表示，美国芯片出口政策和对台政策都没有改变。",
-     "from_body": false
-    },
-    {
-     "title": "为什么这位经济学家表示德国应向东南欧学习？",
-     "link": "https://www.dw.com/zh/为什么这位经济学家表示德国应向东南欧学习？/a-80262815?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-19T07:40:00Z",
-     "summary": "保加利亚裔德国经济学家克列夫认为，在应对危机的问题上，长期养尊处优的德国人应当学习东欧人接受新生事物的意愿和韧性。",
-     "from_body": false
-    },
-    {
-     "title": "德国参议院表决：成立工作组评估取缔AFD的依据",
-     "link": "https://www.dw.com/zh/德国参议院表决：成立工作组评估取缔afd的依据/a-80263545?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-18T15:27:00Z",
-     "summary": "德国联邦参议院投票决定成立一个工作组，旨在评估取缔极右翼政党“德国选择党”（AfD）或切断其公共资金来源的法律依据。",
-     "from_body": false
-    },
-    {
-     "title": "美国“中国委员会” 发布2026年报告 呼吁释放张展、黄之锋等多人",
-     "link": "https://www.dw.com/zh/美国-中国委员会-发布2026年报告-呼吁释放张展、黄之锋等多人/a-80263172?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-18T14:55:00Z",
-     "summary": "美国国会及行政当局中国委员会周四（12月17日）发布了年度报告，这是该委员会成立以来的第25份报告。它尤其对中国言论自由、宗教自由、新疆以及西藏和港澳政策、强迫劳动以及跨国镇压等领域进行了详细叙述。",
-     "from_body": false
-    },
-    {
-     "title": "德语媒体：特朗普错失良机",
-     "link": "https://www.dw.com/zh/德语媒体：特朗普错失良机/a-80263168?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-18T14:45:00Z",
-     "summary": "《新苏黎世报》评论称，刚刚结束的G20峰会，未能就当今世界的各类紧要问题找到任何解决方案，而中美两大国应为此承担主要责任。《商报》评论，一些中国企业被迫以“白菜价”战略在海外市场寻求生路，只会加剧了各国同中国的贸易摩擦。",
-     "from_body": false
-    },
-    {
-     "title": "鸿海旗下工厂传“芯片失窃” 近百颗英伟达芯片疑流向中国",
-     "link": "https://www.dw.com/zh/鸿海旗下工厂传-芯片失窃-近百颗英伟达芯片疑流向中国/a-80262741?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-18T13:59:00Z",
-     "summary": "台湾科技巨头鸿海科技集团表示，正配合有关部门调查旗下工厂发生的一起芯片疑似失窃案。据台湾媒体报道，近百颗英伟达高阶芯片疑遭内部人员盗取，并可能流向香港及中国大陆。",
-     "from_body": false
-    },
-    {
-     "title": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
-     "link": "https://www.dw.com/zh/路透：华为拟明年将ai芯片出货量翻番，存储芯片短缺成瓶颈/a-80262275?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-18T13:27:00Z",
-     "summary": "知情人士向路透社透露，中国科技巨头华为计划在2027年将其AI芯片出货量翻倍，达到200万颗以上。但是，该目标可能难以实现，原因在于中国制造先进芯片的产能十分有限，并且面临高带宽内存（HBM）短缺问题。",
      "from_body": false
     }
    ]
@@ -185,98 +185,41 @@
   },
   {
    "name": "纽约时报中文网",
-   "error": null,
-   "items": [
-    {
-     "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
-     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/",
-     "published": "Sat, 19 Dec 2026 09:08:15 +0800",
-     "summary": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。 Lexi Parra/The New York Times 本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。",
-     "from_body": false
-    },
-    {
-     "title": "现场图集：梁杰财葬礼在纽约举行",
-     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/",
-     "published": "Sat, 19 Dec 2026 07:11:44 +0800",
-     "summary": "大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。 Lexi Parra/The New York Times",
-     "from_body": false
-    },
-    {
-     "title": "还原梁杰财之死：短短六分钟内究竟发生了什么？",
-     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/",
-     "published": "Fri, 18 Dec 2026 01:37:58 +0800",
-     "summary": "Nate Schweber、Maia Coleman、Matthew Haag、Hurubie Meko、Santul Nerkar、Liu Yi、Sarah Chatta、Davaughnia Wilson和Wesley Parnell对本文有报道贡献。Susan C. Beachy有研究贡献。",
-     "from_body": true
-    },
-    {
-     "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
-     "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
-     "published": "Fri, 18 Dec 2026 12:44:37 +0800",
-     "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
-     "from_body": false
-    },
-    {
-     "title": "梁杰财案15岁涉案女孩获准回家候审",
-     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-15-year-old-released-subway-attack/",
-     "published": "Fri, 18 Dec 2026 11:36:19 +0800",
-     "summary": "这名女孩面临袭击未遂、威胁等指控。布鲁克林家事法庭法官周四将其释放，等待明年年初的下一次庭审。法官命令她不得离家，除非有母亲或可承担监护职责的成年人陪同。 Ryan Murphy for The New York Times 庭审期间，抗议者多次聚集在布鲁克林家事法庭外，要求为梁杰财讨回公道。",
-     "from_body": false
-    },
-    {
-     "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
-     "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
-     "published": "Fri, 18 Dec 2026 10:19:34 +0800",
-     "summary": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
-     "from_body": false
-    },
-    {
-     "title": "美商务部长：预计黄乐将因英伟达丑闻被起诉",
-     "link": "https://cn.nytimes.com/usa/20261218/alice-huang-indictment-nvidia-lutnick-blanche/",
-     "published": "Fri, 18 Dec 2026 09:59:13 +0800",
-     "summary": "卢特尼克在参议院作证时表示，他认为黄乐参与了芯片走私，预计她很快会受到起诉。但这一信息披露未得到司法部明确确认。黄乐是中国公民，不太可能将她引渡至美国受审。 Haiyun Jiang/The New York Times 商务部长霍华德·卢特尼克对国会议员表示，他预计“很快、很快”就会有刑事指控提出。",
-     "from_body": false
-    },
-    {
-     "title": "芯片制造商逃避监管多年，英伟达会是例外吗？",
-     "link": "https://cn.nytimes.com/technology/20261218/chips-china-russia-nvidia/",
-     "published": "Fri, 18 Dec 2026 08:47:37 +0800",
-     "summary": "两年前，英特尔等公司曾因疏于审计分销商、忽视可疑销售等问题被国会质询，但许多大型芯片制造商至今仍未在公司最高管理层设立合规官，也没有企业因这些疏漏而受罚。 Eric Lee for The New York Times 英伟达首席执行官黄仁勋，摄于去年。该公司的芯片正处于美中围绕人工智能主导权展开的地缘政治较量的中心。",
-     "from_body": false
-    },
-    {
-     "title": "亚裔女遭休班联邦执法者枪杀：行车记录仪公开",
-     "link": "https://cn.nytimes.com/usa/20261217/sf-road-rage-shooting-dashcam-olivia-quinn/",
-     "published": "Thu, 17 Dec 2026 01:43:05 +0800",
-     "summary": "根据公布的行车记录仪画面，在奥利维亚·金·奎因中枪前几分钟，她曾以失常方式驾驶、按喇叭，并反复大喊“我要杀了你”。当局正在评估此案是否可以被认定为正当防卫。 Mike Kai Chen for The New York Times 周二，参加悼念奥利维亚·金·奎因集会的示威者。",
-     "from_body": false
-    },
-    {
-     "title": "联邦检察官介入两起纽约地铁袭击案",
-     "link": "https://cn.nytimes.com/usa/20261217/subway-attacks-tisch-indictment-fbi/",
-     "published": "Thu, 17 Dec 2026 12:46:33 +0800",
-     "summary": "梁杰财案发生后，要求向地铁增派警力、出台更严厉法律追究暴力行为者责任的呼声不断。特朗普政府希望介入这类案件，他本人曾表示只要联邦政府介入，地铁犯罪就会消失。 Jefferson Siegel for The New York Times 纽约市警察局长杰西卡·蒂施与联邦官员共同宣布，就该市地铁系统的袭击案对两名男子提起指控。",
-     "from_body": false
-    },
-    {
-     "title": "纽约州总检察长对英伟达展开调查",
-     "link": "https://cn.nytimes.com/usa/20261217/nvidia-investigation-jensen-huang-ai-attorney-general/",
-     "published": "Thu, 17 Dec 2026 12:01:05 +0800",
-     "summary": "自黄仁勋与黄乐的关系曝光以来，英伟达和特朗普政府一直深陷危机，纽约州总检察长詹姆斯的调查标志着这场危机进一步升级。上个月，加州总检察长也向英伟达发出了传票。 Hilary Swift for The New York Times 纽约州总检察长莱蒂西亚·詹姆斯曾向多个重量级人物发起法律挑战，其中包括特朗普总统。",
-     "from_body": false
-    },
-    {
-     "title": "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片",
-     "link": "https://cn.nytimes.com/business/20261217/china-nvidia-ai-chips/",
-     "published": "Thu, 17 Dec 2026 09:57:27 +0800",
-     "summary": "美国收紧限制让中国企业更难获得芯片。一些中国创业者表示，虽然国产芯片成本更低，但由于在设计和制造能力上仍有差距，他们仍然不愿使用这些本土替代品。 Dongyan Xu",
-     "from_body": false
-    }
-   ]
+   "error": "TimeoutError: The read operation timed out",
+   "items": []
   },
   {
    "name": "BBC 中文",
    "error": null,
    "items": [
+    {
+     "title": "美国扩大出口管制清单  台湾实体罕见入列",
+     "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad",
+     "published": "Sun, 20 Dec 2026 08:14:52 GMT",
+     "summary": "美国商务部周五（12月18日）宣布，在「实体清单」上新增 47个企业及个人 ，分布于12个国家及地区。当中包括三间在香港设址的中国企业、Megaspeed在印尼的子公司，以及12个来自台湾的实体。 上月，英伟达（Nvidia；辉达）行政总裁黄仁勋被揭与新加坡人工智能（AI；人工智慧）公司Megaspeed前高层黄乐（Alice Huang）发展婚外情关系。 在美国新增的实体清单中，有三间企业列在中国一栏，分别为阿普洛科技（Alprotek Technology Limited）、芯通科技（Global Chip Limited）及Wild Bidder Limited。他们都有在香港设址。",
+     "from_body": true
+    },
+    {
+     "title": "以色列反政府示威演变成暴力冲突  数十人受伤",
+     "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad",
+     "published": "Sun, 20 Dec 2026 06:01:20 GMT",
+     "summary": "数以千计右翼示威者周六（12月19日）走上特拉维夫（Tel Aviv）街头，投掷石块、纵火及燃放烟花，抗议以色列新任总理加迪·艾森科特（Gadi Eisenkot）。 警方表示，43名警员受伤。警方施放水炮及催泪气体控制人群，并拘捕45人。部分示威者被拍到踩踏艾森科特的照片，或高喊「阿拉伯人去死」。 以色列总理本雅明·内塔尼亚胡（Benjamin Netanyahu）上周在国会表决后被罢免，他呼吁民众持续示威，直至艾森科特领导、在阿拉伯政党支持下组成的联合政府倒台。内塔尼亚胡表示，政府应该拥有「稳固的犹太人多数」。",
+     "from_body": true
+    },
+    {
+     "title": "日本批准大幅增加防卫开支　称面临「强烈危机感」",
+     "link": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad",
+     "published": "Sun, 20 Dec 2026 08:30:36 GMT",
+     "summary": "新的五年计划是日本全面改革国家安全战略的一部分，当中包括66.3万亿日圆（约4,110亿美元）的军事开支，较2022年现行预算增加54%。 日本首相高市早苗周五（12月18日）表示，这项计划源于「强烈的危机感」，并指现行战略「已无法在迅速变化的世界中保障日本的国家利益」。 日本政府表示，增加国防开支后，2031年的整体安全开支将由目前占国内生产总值（GDP）的2%，提高至3%。目前的水平本身已是此前预算的约两倍。",
+     "from_body": true
+    },
+    {
+     "title": "电影《沙丘3》中国首映礼取消",
+     "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad",
+     "published": "Sun, 20 Dec 2026 04:22:20 GMT",
+     "summary": "电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组宣布，该片在中国的首映礼已取消。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动「因活动安排调整」而取消，但未进一步解释原因。 此前有报道指，这一决定与该片服装设计师近日的言论有关。她透露，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。",
+     "from_body": true
+    },
     {
      "title": "梁杰财纽约举殡，数百人出席悼念",
      "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad",
@@ -289,20 +232,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad",
      "published": "Sun, 20 Dec 2026 02:01:47 GMT",
      "summary": "我正在等待一双节日趣味袜子送到。我比较了亚马逊（Amazon）和沃尔玛（Walmart）的网站，看看哪一家能最快送货，结果亚马逊胜出，这主要是因为我居住的地点。 亚马逊和沃尔玛分别是美国第一和第二大网上零售商， 估计市场占有率 分别为40%和9%。但沃尔玛同时也是美国最大的实体零售商，而亚马逊的实体零售业务规模相对较小，主要集中在旗下的全食超市（Whole Foods）连锁店。 今年3月 ，亚马逊宣布在美国数百个城市和城镇提供一小时送货服务，并在超过2000个城市和城镇提供三小时送货服务，涵盖种类广泛的日常用品。",
-     "from_body": true
-    },
-    {
-     "title": "电影《沙丘3》中国首映礼取消",
-     "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad",
-     "published": "Sun, 20 Dec 2026 04:22:20 GMT",
-     "summary": "电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组表示，该片在中国的首映礼已取消。 该电影的服装设计师近日曾在接受访问时表示，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动「因活动安排调整」而取消。中国多个城市的电影院也证实，该片的提前点映场次已取消，但目前仍可购买正式上映后的电影票。",
-     "from_body": true
-    },
-    {
-     "title": "预订假期时你的个人资料有多安全？我们请教了专家",
-     "link": "https://www.bbc.com/zhongwen/articles/cklyey56xq86o/trad",
-     "published": "Sun, 20 Dec 2026 03:24:45 GMT",
-     "summary": "从超市、银行到政府机构，近期接连发生的网络攻击事件，令人对个人资料究竟有多安全产生严重疑虑。随著外界日益担忧人工智能（artificial intelligence, AI；人工智慧） 可能加速这类攻击 ，有一个行业尤其值得关注：旅游业。 12月10日， 新加坡樟宜机场（Changi Airport）披露 ，黑客窃取了约170万名旅客的个人资料，包括护照资讯。两星期前， 澳洲旅行社 Flight Centre 披露 ，一个第三方住宿预订平台发生资料外泄事件，涉及的资料包括旅客出生日期、护照号码，甚至在少数情况下涉及敏感的健康资讯。在此之前，旅游科技巨头 艾玛迪斯（Amadeus） 、 智游网（Expedia） 和 缤客网（Booking.com） 今年也接连发生网络安全漏洞事件。",
      "from_body": true
     },
     {
@@ -338,20 +267,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad",
      "published": "Fri, 18 Dec 2026 13:06:20 GMT",
      "summary": "根据美国人口普查局（US Census Bureau）周四（12月17日）公布的估算，2025年7月至2026年7月间，美国人口仅增加约50.7万人，成长幅度相对偏低。 这段期间，正值美国总统唐纳·特朗普（Donald Trump；川普）大力收紧移民政策之际。全国净移民出现2.8万余人的流失，为数十年来首次。 白宫发言人劳伦·比斯（Lauren Bis）表示，特朗普的移民打击行动「已导致反向移民，超过300万非法外籍人士离开美国」，并形容这是「对美国劳工与家庭的重大胜利」。",
-     "from_body": true
-    },
-    {
-     "title": "梁杰财出殡前夕 纽约法官下令释放15岁女孩",
-     "link": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad",
-     "published": "Fri, 18 Dec 2026 14:11:09 GMT",
-     "summary": "一名15岁少女因涉嫌参与纽约市地铁列车上残杀梁杰财（Liang 'Jacky' Jie Cai）的案件而被起诉。法官裁定，这名少女将获准离开拘留所。 42岁的华裔厨师梁杰财于11月25日下班回家途中，据称遭到三名青少年袭击，最初在列车上遇袭，其后在月台上再遭攻击。他于12月4日伤重不治。 此文包含Google YouTube提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Google YouTube 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。",
-     "from_body": true
-    },
-    {
-     "title": "「身体在说不」：减肥针如何改变圣诞节",
-     "link": "https://www.bbc.com/zhongwen/articles/ckge339501dvo/trad",
-     "published": "Thu, 17 Dec 2026 06:43:14 GMT",
-     "summary": "对愈来愈多服用「猛健乐」（Mounjaro；满健乐）和「周纤达」（Wegovy）等减重药物的人来说，今年这个充满美食的节日季节将会大不相同。 40岁的尼克·夏农（Nick Shannon）说：「你不太会想到食物，因为你根本不怎么觉得饿。」他今年1月透过英国国民保健服务（NHS）获处方「猛健乐」注射剂。 根据YouGov为食品基金会（The Food Foundation）进行的调查，目前有4%的英国成年人（约220万人）正在使用减重药物。伦敦大学学院（University College London）另一项住户调查则显示，2025年的比例为2.9%。绝大多数使用者都是自费购买这些药物。",
      "from_body": true
     },
     {
