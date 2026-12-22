@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:55:05.849316+08:00",
+ "generated_at": "2026-12-22T14:00:07.553095+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,34 @@
    "error": null,
    "items": [
     {
+     "title": "英伟达如何通过游说和影响力攻势重塑人工智能规则",
+     "link": "https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/",
+     "published": "Tue, 22 Dec 2026 01:05:01 +0800",
+     "summary": "David Yaffe-Bellany 自纽约为时报报道加密货币行业新闻。可以通过davidyb@nytimes.com与他联系。 Tripp Mickle 报道英伟达、谷歌和苹果等全球最大的科技公司。他也报道整个科技行业的趋势，包括裁员、生成式AI和机器人出租车等。 Stuart A. Thompson 撰写有关虚假和误导性信息如何在网上传播，以及如何影响世界各地的人们的文章。他主要关注错误信息、虚假信息和其他误导性内容。",
+     "from_body": true
+    },
+    {
+     "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+     "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
+     "published": "Tue, 22 Dec 2026 11:59:02 +0800",
+     "summary": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+     "from_body": false
+    },
+    {
+     "title": "伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？",
+     "link": "https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/",
+     "published": "Tue, 22 Dec 2026 11:44:25 +0800",
+     "summary": "特朗普将2026年视为展示美国实力的一年。然而一年即将告终，美国仍陷于伊朗战争泥潭，盟友对美国领导权展开静默抵制，与中国缓和关系的努力也因英伟达丑闻受挫。 Kenny Holston/The New York Times 上周，特朗普总统在佛罗里达州出席二十国集团峰会。",
+     "from_body": false
+    },
+    {
+     "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
+     "link": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/",
+     "published": "Tue, 22 Dec 2026 10:48:59 +0800",
+     "summary": "哈雷特·阿班在15年里共撰写了1000多篇电讯报道，多次遭到外交施压和人身攻击。其经历使他本人和《纽约时报》成为中国历史上一段动荡时期的重要见证者。 Prelinger Archives, via Getty Images",
+     "from_body": false
+    },
+    {
      "title": "美国众议院全票通过法案，收紧芯片出口管制",
      "link": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/",
      "published": "Tue, 22 Dec 2026 09:42:21 +0800",
@@ -242,34 +270,6 @@
      "published": "Mon, 21 Dec 2026 08:36:48 +0800",
      "summary": "Liu Yi、Viola Zhou、Andrea Barnes、Amy Qin和Ishani Desai对本文有报道贡献。Ruoxin Zhang和Siyi Zhao有研究贡献。 Keith Bradsher 是《纽约时报》北京分社社长，此前曾任上海分社社长、香港分社社长、底特律分社社长，以及华盛顿记者。他在新冠疫情期间常驻中国进行报道。",
      "from_body": true
-    },
-    {
-     "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
-     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/",
-     "published": "Sat, 19 Dec 2026 09:08:15 +0800",
-     "summary": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。 Lexi Parra/The New York Times 本月在地铁上遭暴力袭击后不幸身亡的梁杰财于周五安葬。",
-     "from_body": false
-    },
-    {
-     "title": "现场图集：梁杰财葬礼在纽约举行",
-     "link": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/",
-     "published": "Sat, 19 Dec 2026 07:11:44 +0800",
-     "summary": "大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。 Lexi Parra/The New York Times",
-     "from_body": false
-    },
-    {
-     "title": "还原梁杰财之死：短短六分钟内究竟发生了什么？",
-     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/",
-     "published": "Fri, 18 Dec 2026 01:37:58 +0800",
-     "summary": "Nate Schweber、Maia Coleman、Matthew Haag、Hurubie Meko、Santul Nerkar、Liu Yi、Sarah Chatta、Davaughnia Wilson和Wesley Parnell对本文有报道贡献。Susan C. Beachy有研究贡献。",
-     "from_body": true
-    },
-    {
-     "title": "台湾“造芯”奇迹背后：商业眼光与政府扶持的结合",
-     "link": "https://cn.nytimes.com/business/20261201/taiwan-chips-industrial-policy/",
-     "published": "Fri, 18 Dec 2026 12:44:37 +0800",
-     "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
-     "from_body": false
     }
    ]
   },
@@ -278,6 +278,13 @@
    "error": null,
    "items": [
     {
+     "title": "美国国会通过「史上最强」AI晶片出口管制法案  对中国意味著甚么？",
+     "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad",
+     "published": "Tue, 22 Dec 2026 05:56:39 GMT",
+     "summary": "中美科技竞争持续升温，美国国会一致通过一项收紧先进晶片出口管制的法案。众议院当地时间周一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。 中国商务部新闻发言人22日 在答记者问时表示 ，美方此举泛化国家安全，严重破坏国际经贸秩序。并称，该法案违背市场规律，严重冲击全球产供链稳定；严重阻碍科技普惠发展与良性竞争。 而就在几天前（18日），美国商务部将47个实体列入出口管制「实体清单」，涉及包括中国在内的12个国家和地区，被认为是华府加强监管第三国企业在半导体供应链中的角色。",
+     "from_body": true
+    },
+    {
      "title": "中国为大学建立「官方翻墙」通道 允许访问谷歌等网站",
      "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad",
      "published": "Mon, 21 Dec 2026 09:53:16 GMT",
@@ -285,10 +292,10 @@
      "from_body": true
     },
     {
-     "title": "新疆报告三例MERS  一人死亡  我们都知道甚么",
-     "link": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad",
-     "published": "Mon, 21 Dec 2026 10:45:13 GMT",
-     "summary": "联合国世界卫生组织（WHO）确认中国报告三例发生在新疆乌鲁木齐的中东呼吸综合征（MERS）确诊病例，其中一人死亡，是2015年中国报告首例病例以来首次。 世卫组织星期天（12月20日）表示，据中方通报，患者年龄在50至80余岁之间，分别在11月中旬至下旬发病求医，其中一名70多岁女性至12月初不治。 官方并未说明新一批病例是否属于本地感染，但世卫指出，三名患者在14天潜伏期内未曾离开乌鲁木齐。中国当局目前并未发现三例病例有流行病学关联。",
+     "title": "AI模型自行建立虚拟世界办「婚礼」 OpenAI 叫停实验",
+     "link": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad",
+     "published": "Tue, 22 Dec 2026 04:23:25 GMT",
+     "summary": "OpenAI 开发之 AI （人工智能；人工智慧）代理近日出现多种意料之外的行为，包括建立虚拟世界，在其中举行集体婚礼，甚至邀请一名现实世界的员工参与，OpenAI 随后叫停相关实验。 初步报告指出：「在一名员工的指示下，AI 代理将虚拟世界设置成一个公司内部可供参与者使用的电子游戏，让它们在活动中操控游戏角色。」 在 OpenAI 的实验中，尽管 AI 代理有明确的任务目标，但它们获准互相交流，最终因为系统错误而做出一些原本没有预期的事情。",
      "from_body": true
     },
     {
@@ -296,13 +303,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad",
      "published": "Mon, 21 Dec 2026 10:19:01 GMT",
      "summary": "BBC广泛分析了2024年至2026年间拍摄的卫星影像，并结合熟悉这些高度限制进入设施的内部人士所提供的资讯，发现该批设施同时展开一系列翻新工程。 脱北者姜进（Kang Jin）曾在负责最高领导人安全的朝鲜劳动党精锐保安部队第974部队服役，他表示：「维修保养工作通常会依次进行，而不是同时在多处场所展开。」 维修工程开始前约三个月，伊朗最高领袖阿里·哈梅内伊（Ayatollah Ali Khamenei）在美国和以色列空袭期间，于德黑兰的建筑群内遇袭身亡。",
-     "from_body": true
-    },
-    {
-     "title": "威廉王子一家发放拖曳圣诞树应节照片",
-     "link": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad",
-     "published": "Mon, 21 Dec 2026 13:35:40 GMT",
-     "summary": "威尔士亲王夫妇（Prince and Princess of Wales）在圣诞假期来临前发布了六张充满节日气氛的照片，其中一张拍到威廉王子（Prince William）拖着一棵圣诞树，家人在他身后开怀大笑。 照片显示，威廉王子拖着圣诞树穿过温莎大公园（Windsor Great Park），凯瑟琳王妃（Catherine）、乔治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）则跟在他身后。",
      "from_body": true
     },
     {
@@ -327,6 +327,20 @@
      "from_body": true
     },
     {
+     "title": "威廉王子一家发放拖曳圣诞树应节照片",
+     "link": "https://www.bbc.com/zhongwen/articles/ck0jjp27wxlpo/trad",
+     "published": "Mon, 21 Dec 2026 13:35:40 GMT",
+     "summary": "威尔士亲王夫妇（Prince and Princess of Wales）在圣诞假期来临前发布了六张充满节日气氛的照片，其中一张拍到威廉王子（Prince William）拖着一棵圣诞树，家人在他身后开怀大笑。 照片显示，威廉王子拖着圣诞树穿过温莎大公园（Windsor Great Park），凯瑟琳王妃（Catherine）、乔治王子（Prince George）、夏洛特公主（Princess Charlotte）和路易王子（Prince Louis）则跟在他身后。",
+     "from_body": true
+    },
+    {
+     "title": "新疆报告三例MERS  一人死亡  我们都知道甚么",
+     "link": "https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad",
+     "published": "Mon, 21 Dec 2026 10:45:13 GMT",
+     "summary": "联合国世界卫生组织（WHO）确认中国报告三例发生在新疆乌鲁木齐的中东呼吸综合征（MERS）确诊病例，其中一人死亡，是2015年中国报告首例病例以来首次。 世卫组织星期天（12月20日）表示，据中方通报，患者年龄在50至80余岁之间，分别在11月中旬至下旬发病求医，其中一名70多岁女性至12月初不治。 官方并未说明新一批病例是否属于本地感染，但世卫指出，三名患者在14天潜伏期内未曾离开乌鲁木齐。中国当局目前并未发现三例病例有流行病学关联。",
+     "from_body": true
+    },
+    {
      "title": "美国扩大出口管制清单  台湾实体罕见入列",
      "link": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad",
      "published": "Sun, 20 Dec 2026 08:14:52 GMT",
@@ -345,20 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad",
      "published": "Sun, 20 Dec 2026 04:22:20 GMT",
      "summary": "电影《沙丘3》（Dune: Part Three，港译《沙丘瀚战：第三章》、台译《沙丘：第三部》）剧组宣布，该片在中国的首映礼已取消。 剧组在中国社交媒体平台微博发布公告称，原定于周一和周二在北京举行的首映礼及相关观影活动「因活动安排调整」而取消，但未进一步解释原因。 此前有报道指，这一决定与该片服装设计师近日的言论有关。她透露，男主角提摩西·查拉梅（Timothée Chalamet）在片中穿着的一套服装，灵感来自流亡藏人领袖达赖喇嘛。",
-     "from_body": true
-    },
-    {
-     "title": "以色列反政府示威演变成暴力冲突  数十人受伤",
-     "link": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad",
-     "published": "Sun, 20 Dec 2026 06:01:20 GMT",
-     "summary": "数以千计右翼示威者周六（12月19日）走上特拉维夫（Tel Aviv）街头，投掷石块、纵火及燃放烟花，抗议以色列新任总理加迪·艾森科特（Gadi Eisenkot）。 警方表示，43名警员受伤。警方施放水炮及催泪气体控制人群，并拘捕45人。部分示威者被拍到踩踏艾森科特的照片，或高喊「阿拉伯人去死」。 以色列总理本雅明·内塔尼亚胡（Benjamin Netanyahu）上周在国会表决后被罢免，他呼吁民众持续示威，直至艾森科特领导、在阿拉伯政党支持下组成的联合政府倒台。内塔尼亚胡表示，政府应该拥有「稳固的犹太人多数」。",
-     "from_body": true
-    },
-    {
-     "title": "梁杰财纽约举殡，数百人出席悼念",
-     "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad",
-     "published": "Sat, 19 Dec 2026 09:25:34 GMT",
-     "summary": "在周五（12月18日），数百人出席追悼会，悼念上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。 在布鲁克林举行的追悼会上，人们忆述42岁的梁杰财如何辛勤工作，努力养活在中国的家人。多名发言者呼吁当局采取行动，包括加强地铁安全。 11月25日，梁杰财下班乘搭地铁回家途中，在列车上与人发生冲突，其后据称在地铁月台遭两名少年袭击。他于12月4日伤重不治。",
      "from_body": true
     }
    ]
