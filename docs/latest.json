@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T05:50:13.128997+08:00",
+ "generated_at": "2026-12-22T09:55:05.849316+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,20 @@
    "error": null,
    "items": [
     {
+     "title": "美国众议院全票通过法案，收紧芯片出口管制",
+     "link": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/",
+     "published": "Tue, 22 Dec 2026 09:42:21 +0800",
+     "summary": "331票赞成、零票反对的表决结果凸显出国会两党对中国获取先进芯片能力的担忧，也基本宣告了英伟达长达数年的游说行动以失败告终。法案将被提交给特朗普总统签署。 Eric Lee for The New York Times 英伟达总裁兼首席执行官黄仁勋去年在华盛顿的一场会议上发言。",
+     "from_body": false
+    },
+    {
+     "title": "中国时隔11年再现MERS病例：三例确诊，一人死亡",
+     "link": "https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/",
+     "published": "Tue, 22 Dec 2026 07:53:48 +0800",
+     "summary": "三名患者在出现症状前14天均未离开乌鲁木齐，当局也未发现他们之间的流行病学关联。三人均患有基础疾病，其中一名79岁确诊女性于本月早些时候死亡。 VCG via Getty Images 10月，中国西北部新疆首府乌鲁木齐。",
+     "from_body": false
+    },
+    {
      "title": "一个分水岭时刻：梁杰财之死如何改变了美国华人社区",
      "link": "https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/",
      "published": "Mon, 21 Dec 2026 02:19:13 +0800",
@@ -256,20 +270,6 @@
      "published": "Fri, 18 Dec 2026 12:44:37 +0800",
      "summary": "作为台湾半导体产业的核心，新竹科学园区的崛起使台湾成为人工智能热潮不可或缺的推动力量。商业眼光与政府扶持共同促成了这一成就。台湾经验也给其他国家带来启示。 Lam Yik Fei for The New York Times 新竹科学园区成为了台湾崛起为高科技经济体的发源地。",
      "from_body": false
-    },
-    {
-     "title": "梁杰财案15岁涉案女孩获准回家候审",
-     "link": "https://cn.nytimes.com/usa/20261218/jacky-liang-15-year-old-released-subway-attack/",
-     "published": "Fri, 18 Dec 2026 11:36:19 +0800",
-     "summary": "这名女孩面临袭击未遂、威胁等指控。布鲁克林家事法庭法官周四将其释放，等待明年年初的下一次庭审。法官命令她不得离家，除非有母亲或可承担监护职责的成年人陪同。 Ryan Murphy for The New York Times 庭审期间，抗议者多次聚集在布鲁克林家事法庭外，要求为梁杰财讨回公道。",
-     "from_body": false
-    },
-    {
-     "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
-     "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
-     "published": "Fri, 18 Dec 2026 10:19:34 +0800",
-     "summary": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
-     "from_body": false
     }
    ]
   },
@@ -306,10 +306,10 @@
      "from_body": true
     },
     {
-     "title": "我让AI替我打电话，发现了什么？",
-     "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad",
-     "published": "Mon, 21 Dec 2026 00:20:43 GMT",
-     "summary": "它会代为拨打电话，以合成语音进行通话，并迅速分析电话另一端真人的说话内容，判断如何回应；整个过程都会按照用户最初提供的指示进行。 我想给这个聊天机械人一项简单的任务，于是让它致电我家附近一间烧烤餐厅，查询素食选择。这间餐厅以黏稠酱汁烤猪肋骨和馅料丰富的汉堡闻名。 美国保险资讯研究所（Insurance Information Institute，III）的罗蕾塔・沃特斯（Loretta Worters）表示，该机构的会员正尝试研究如何应付自动化来电，同时维持服务水平，照顾偏好直接与真人交谈的客户。",
+     "title": "保留标签、立即转售：如何靠不想要的圣诞礼物赚钱",
+     "link": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad",
+     "published": "Tue, 22 Dec 2026 00:25:04 GMT",
+     "summary": "个人理财网站 MoneyMagpie 创办人贾斯敏·伯特尔斯（Jasmine Birtles）表示，圣诞节过后的几天，仍有许多人在寻找便宜货，另一些人则忙着花掉收到的礼金或礼券。 因此，如果你打算出售某件物品，就应该「立即」在eBay、Vinted、Facebook Marketplace 或 Gumtree 等平台上架。 设计师品牌和其他品牌商品对寻找便宜货的买家尤其有吸引力，但务必保留所有包装、标签和吊牌，并确保它们完好无损，因为这可能对售价产生很大影响。",
      "from_body": true
     },
     {
@@ -317,6 +317,13 @@
      "link": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad",
      "published": "Mon, 21 Dec 2026 04:49:45 GMT",
      "summary": "与许多人一样，李奎珉（Lee Gyu Min，音译）在上个月参加韩国大学修学能力考试（Suneung）前感到焦虑。这场以严苛著称、长达九小时的大学入学考试，被视为韩国人一生中最重要的考试之一。 但今年，考试的公平性引发了额外忧虑，因为在考试前几星期，有多名学生被发现在其他考试中偷偷携带人工智能（AI；人工智慧）眼镜。 因此，当局针对全国性的韩国大学修学能力考试（正式名称为College Scholastic Ability Test，简称CSAT），采取了严厉措施，包括在考试当天向全国所有手机发送紧急警报，以查找被偷偷藏起的智能手机。",
+     "from_body": true
+    },
+    {
+     "title": "我让AI替我打电话，发现了什么？",
+     "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad",
+     "published": "Mon, 21 Dec 2026 00:20:43 GMT",
+     "summary": "它会代为拨打电话，以合成语音进行通话，并迅速分析电话另一端真人的说话内容，判断如何回应；整个过程都会按照用户最初提供的指示进行。 我想给这个聊天机械人一项简单的任务，于是让它致电我家附近一间烧烤餐厅，查询素食选择。这间餐厅以黏稠酱汁烤猪肋骨和馅料丰富的汉堡闻名。 美国保险资讯研究所（Insurance Information Institute，III）的罗蕾塔・沃特斯（Loretta Worters）表示，该机构的会员正尝试研究如何应付自动化来电，同时维持服务水平，照顾偏好直接与真人交谈的客户。",
      "from_body": true
     },
     {
@@ -352,13 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad",
      "published": "Sat, 19 Dec 2026 09:25:34 GMT",
      "summary": "在周五（12月18日），数百人出席追悼会，悼念上月在纽约地铁遭暴力袭击身亡的中国厨师梁杰财（Liang 'Jacky' Jie Cai）。出席者包括他的家人、政府官员、其他移民，以及许多素未谋面的民众。 在布鲁克林举行的追悼会上，人们忆述42岁的梁杰财如何辛勤工作，努力养活在中国的家人。多名发言者呼吁当局采取行动，包括加强地铁安全。 11月25日，梁杰财下班乘搭地铁回家途中，在列车上与人发生冲突，其后据称在地铁月台遭两名少年袭击。他于12月4日伤重不治。",
-     "from_body": true
-    },
-    {
-     "title": "美国两党罕见联手推翻爱泼斯坦案否决 对特朗普意味著什么？",
-     "link": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad",
-     "published": "Fri, 18 Dec 2026 08:45:45 GMT",
-     "summary": "美国国会罕有发生跨党派谴责总统场面：参众两院推翻了唐纳德·特朗普（Donald Trump；川普）对一项法案的否决，该法案要求公开更多与已故性犯罪者杰里·爱泼斯坦（Jeffrey Epstein）相关的档案。 这次否决权推翻——特朗普第二任期以来的首次——由共和党主导的众议院与参议院完成，法案随即生效成为法律。周四（12月17日）的决议距离特朗普在签署法案生效期限的最后时刻行使否决权不到一天。 特朗普主张，这项法案会危及爱泼斯坦受害者的隐私，并可能让美国官员面临法律「攻击」。他将这次推翻否决形容为「不令人意外」，而他的司法部长托德·布兰奇（Todd Blanche）则暗示，可能会提出法律挑战以阻止法案实施。",
      "from_body": true
     }
    ]
