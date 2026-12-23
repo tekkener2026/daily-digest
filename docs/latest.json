@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:25:04.149230+08:00",
+ "generated_at": "2026-12-23T14:30:04.660767+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,41 @@
    "error": null,
    "items": [
     {
+     "title": "图片中的2026年",
+     "link": "https://cn.nytimes.com/world/20261223/year-in-pictures/",
+     "published": "Wed, 23 Dec 2026 02:22:01 +0800",
+     "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。 Kenny Holston/The New York Times",
+     "from_body": false
+    },
+    {
+     "title": "袭击美军的伊朗无人机中发现英伟达芯片",
+     "link": "https://cn.nytimes.com/technology/20261223/us-chips-iranian-drones/",
+     "published": "Wed, 23 Dec 2026 01:04:54 +0800",
+     "summary": "美国在1995年就禁止向伊朗出售芯片。调查发现这些芯片由中间商通过东南亚和中国的销售网络于今年运往伊朗。这一发现再次凸显了芯片走私猖獗的程度，加剧了担忧。 Nicole Tung for The New York Times 这是一块曾用于乌克兰战场上俄罗斯人工智能无人机的英伟达Jetson Orin模块。尽管美国禁止向伊朗出售芯片，伊朗制造的无人机中还是发现了英伟达芯片。",
+     "from_body": false
+    },
+    {
+     "title": "2026年最值得关注的25部电影",
+     "link": "https://cn.nytimes.com/culture/20261223/notable-movies-2026-spider-man-backrooms/",
+     "published": "Wed, 23 Dec 2026 12:37:39 +0800",
+     "summary": "参与投票的编辑部成员：古德曼、格林布拉特、摩尔、墨菲、萨拉姆，以及萨拉·巴尔、布鲁克斯·巴恩斯、芭芭拉·柴、坦纳·柯蒂斯、希瓦尼·冈萨雷斯、西亚·米歇尔、伊曼纽尔·摩根、大卫·雷纳德、妮可·斯珀林、拉姆齐·泰勒、雷吉·乌古与阿曼达·韦伯斯特。",
+     "from_body": true
+    },
+    {
+     "title": "美国芯片出口法案可能重塑贸易格局，并招致报复",
+     "link": "https://cn.nytimes.com/business/20261223/chip-export-trade-markets-retaliation/",
+     "published": "Wed, 23 Dec 2026 10:55:48 +0800",
+     "summary": "虽然特朗普尚未表明是否会签署收紧芯片出口管制的法案，但这项得到两党广泛支持的法案已引发多国不满，中国威胁采取反制措施。美国芯片股周二大幅下跌。 Manuel Orbegozo for The New York Times 美国国会通过了由五项议案组成的一揽子法案，其中包含一系列限制向中国出口先进人工智能芯片和芯片制造设备的措施。",
+     "from_body": false
+    },
+    {
+     "title": "新疆MERS病例令国际社会担忧，这里是我们已知的信息",
+     "link": "https://cn.nytimes.com/china/20261223/mers-cases-china-symptoms-virus/",
+     "published": "Wed, 23 Dec 2026 10:24:21 +0800",
+     "summary": "这是中国时隔11年再次出现MERS病例。世卫组织称三名患者间不存在流行病学关联，但中国卫生部门尚未公布任何有助于查明病毒传播途径的患者详细信息。 VCG, via Getty Images 周四，中国新疆首府乌鲁木齐确诊了三例中东呼吸综合征（通常简称MERS）病例。",
+     "from_body": false
+    },
+    {
      "title": "中国、欧盟和日本一致反对美国限制芯片出口法案",
      "link": "https://cn.nytimes.com/business/20261223/ai-chips-export-us-china-eu-japan/",
      "published": "Wed, 23 Dec 2026 08:34:11 +0800",
@@ -235,41 +270,6 @@
      "published": "Tue, 22 Dec 2026 07:53:48 +0800",
      "summary": "三名患者在出现症状前14天均未离开乌鲁木齐，当局也未发现他们之间的流行病学关联。三人均患有基础疾病，其中一名79岁确诊女性于本月早些时候死亡。 VCG via Getty Images 10月，中国西北部新疆首府乌鲁木齐。",
      "from_body": false
-    },
-    {
-     "title": "一个分水岭时刻：梁杰财之死如何改变了美国华人社区",
-     "link": "https://cn.nytimes.com/usa/20261221/liang-jiecai-protests-chinese-americans/",
-     "published": "Mon, 21 Dec 2026 02:19:13 +0800",
-     "summary": "数万人周末在100多个城市参加集会，表达对梁杰财遇害的悲痛和愤怒。这是美国华人社区罕见的团结时刻，这个多元化群体常因国际政治、社会阶层和代际差异产生分歧。 Jose Luis Magana/Associated Press 梁杰财遇害后的几天里，要求举行悼念和抗议活动的呼声不断。",
-     "from_body": false
-    },
-    {
-     "title": "尼泊尔洪灾悲剧调查：政府拒绝外援，中国拒绝共享数据",
-     "link": "https://cn.nytimes.com/asia-pacific/20261221/nepal-floods-rescue-china/",
-     "published": "Mon, 21 Dec 2026 01:37:30 +0800",
-     "summary": "时报调查发现，灾后尼泊尔政府拒绝外部援助长达数日，部分地区甚至超过一周。另一方面，中国十多年来一直拒绝共享本可帮助尼泊尔更好防范自然灾害的数据。 Atul Loke for The New York Times 洪水冲毁尼泊尔的河畔村庄后，尼泊尔陆军成为一线救援力量。",
-     "from_body": false
-    },
-    {
-     "title": "日本大幅增加军费开支，对中国保持警惕",
-     "link": "https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/",
-     "published": "Mon, 21 Dec 2026 11:34:50 +0800",
-     "summary": "日本政府公布新的国家安全战略，未来五年的军费开支将增至创纪录的4100亿美元，增幅达54%。日本对中国日益增长的军事实力以及来自朝鲜和俄罗斯的威胁感到担忧。 Kim Kyung-Hoon/Reuters 日本首相高市早苗已批准一项新的国家安全战略。",
-     "from_body": false
-    },
-    {
-     "title": "美参议院委员会要求提交有关芯片流向中国的情报报告",
-     "link": "https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/",
-     "published": "Mon, 21 Dec 2026 09:43:42 +0800",
-     "summary": "该委员会还在寻求黄乐及与其有关联的企业的情报记录。参议院质询商务部长及此后的行动表明，新一届国会将对设法获取美国先进芯片的中国企业网络展开强有力调查。 Ulet Ifansasti for The New York Times 正在马来西亚柔佛州建设中的Megaspeed数据中心，摄于10月。Megaspeed正因向中国走私先进芯片接受司法部调查。",
-     "from_body": false
-    },
-    {
-     "title": "《沙丘3》中国首映取消，服装灵感源自达赖喇嘛“踩雷”？",
-     "link": "https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/",
-     "published": "Mon, 21 Dec 2026 09:12:57 +0800",
-     "summary": "此前《沙丘3》服装设计师曾表示，主角保罗一套服装的设计灵感来源于达赖喇嘛。北京视达赖喇嘛为寻求西藏独立的分裂主义者，长期以来一直试图削弱他的影响力。 Maria Teresa Hernandez/Associated Press 《沙丘》三部曲的终章片原定于周一和周二举行首映礼及观影活动，导演丹尼斯·维伦纽瓦也将到场。",
-     "from_body": false
     }
    ]
   },
@@ -278,24 +278,31 @@
    "error": null,
    "items": [
     {
-     "title": "美国国会通过「史上最强」AI晶片出口管制法案  对中国意味著甚么？",
-     "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad",
-     "published": "Tue, 22 Dec 2026 05:56:39 GMT",
-     "summary": "中美科技竞争持续升温，美国国会一致通过一项收紧先进晶片出口管制的法案。众议院当地时间周一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。 中国商务部新闻发言人22日 在答记者问时表示 ，美方此举泛化国家安全，严重破坏国际经贸秩序。他并称，该法案违背市场规律，严重冲击全球产供链稳定；严重阻碍科技普惠发展与良性竞争。 而就在几天前（18日），美国商务部将47个实体列入出口管制「实体清单」，涉及包括中国在内的12个国家和地区，被认为是华府加强监管第三国企业在半导体供应链中的角色。",
+     "title": "黎智英住院消息传出后 英国要求中国放人",
+     "link": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad",
+     "published": "Wed, 23 Dec 2026 04:53:27 GMT",
+     "summary": "黎智英的家人曾多次警告，他在狱中服刑期间健康状况不断恶化。",
+     "from_body": false
+    },
+    {
+     "title": "新疆 MERS 三病例的未解疑团",
+     "link": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad",
+     "published": "Wed, 23 Dec 2026 05:37:04 GMT",
+     "summary": "科学家警告，查明中国三宗中东呼吸综合征（MERS）病例的感染源头是当务之急。这三宗由呼吸道病毒引起的病例中，有一人死亡。 中国上星期五（12月17日）向联合国世界卫生组织（WHO）通报了新疆这三宗经实验室确诊的感染病例，是中国十多年来首次出现这种病毒的感染病例。 然而，感染源头至今仍然不明。三名感染者之间似乎没有任何关联，无论是密切接触、旅行，还是接触通常带有这种病毒的骆驼，都未发现共同之处。 中东呼吸综合征 是由一种冠状病毒引起的疾病，可导致咳嗽、发烧等轻微症状，也可能引发严重呼吸道疾病、呼吸困难及肺炎，甚至致命。",
      "from_body": true
     },
     {
-     "title": "AI模型自行建立虚拟世界办「婚礼」 OpenAI 叫停实验",
-     "link": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad",
-     "published": "Tue, 22 Dec 2026 04:23:25 GMT",
-     "summary": "OpenAI 开发之 AI （人工智能；人工智慧）代理近日出现多种意料之外的行为，包括建立虚拟世界，在其中举行集体婚礼，甚至邀请一名现实世界的员工参与，OpenAI 随后叫停相关实验。 初步报告指出：「在一名员工的指示下，AI 代理将虚拟世界设置成一个公司内部可供参与者使用的电子游戏，让它们在活动中操控游戏角色。」 在 OpenAI 的实验中，尽管 AI 代理有明确的任务目标，但它们获准互相交流，最终因为系统错误而做出一些原本没有预期的事情。",
+     "title": "马拉多纳医疗团队六名成员被裁定为其死亡负刑事责任",
+     "link": "https://www.bbc.com/zhongwen/articles/c6vggwj28vrro/trad",
+     "published": "Wed, 23 Dec 2026 04:57:20 GMT",
+     "summary": "阿根廷法院裁定，六名曾负责照顾足球传奇球星马拉多纳（Diego Maradona，马纳当拿）的医疗团队成员须为他在2020年的死亡负上刑事责任。 案件原定于2025年进行首次审讯，但其中一名三人组成的合议庭法官违反司法规则，容许拍摄团队在法庭内拍摄纪录片，导致原审审讯告吹。 六名被告中，有三人被裁定「间接故意杀人罪」（homicidio con dolo eventual）罪名成立。这项罪名指，控方认为被告并非以杀人为目的，但明知自己的行为或疏忽可能导致他人死亡或受伤，仍然作出相关行为。",
      "from_body": true
     },
     {
-     "title": "不满前座乘客调低椅背，男子机上打人致航班折返终被判监",
-     "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad",
-     "published": "Wed, 23 Dec 2026 00:21:34 GMT",
-     "summary": "9月20日晚上，29岁的阿米拉杰·戴维·英巴拉吉（Amirtharaj David Inbaraj）乘坐酷航（Scoot）航班，从新加坡返回印度家乡蒂鲁吉拉帕利（Tiruchirappalli）。 飞机起飞后不久，坐在他前方的穆鲁格森·拉杰什（Murugesan Rajesh）将椅背向后调低。英巴拉吉要求对方将椅背调回直立位置，但拉杰什没有理会。英巴拉吉于是从后摇晃对方的座椅，并伸手穿过座椅之间的缝隙，抓住对方的手臂。",
+     "title": "加拿大为何呼吁民众在家中准备现金？",
+     "link": "https://www.bbc.com/zhongwen/articles/cqe99jmgvyjzo/trad",
+     "published": "Wed, 23 Dec 2026 05:20:28 GMT",
+     "summary": "随著外界愈来愈担心金融机构可能遭到利用人工智慧（AI；人工智能）发动的网路攻击，加拿大政府正急于向民众保证，他们的银行存款是安全的。 加拿大存款保险公司（Canada Deposit Insurance Corporation，CDIC）上周发出警告，指出其存款保险不涵盖因诈骗、窃盗或网路攻击造成的损失。这家政府机构负责在银行倒闭时，保障存户在一定额度内的存款。 这项通知在社群媒体上引发焦虑，促使加拿大财政部长商鹏飞（François-Philippe Champagne）于周六晚间出面安抚民众。",
      "from_body": true
     },
     {
@@ -306,18 +313,25 @@
      "from_body": true
     },
     {
-     "title": "圣诞节放假期间，饮食和健身习惯会受多大影响？",
-     "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad",
-     "published": "Wed, 23 Dec 2026 00:21:36 GMT",
-     "summary": "圣诞节快到了，对不少人来说，这也是连续数星期放纵饮食的高峰期。从公司聚餐、家庭庆祝活动，到各式各样的节日小吃，这段时间有很多理由让我们大吃大喝、减少运动。 当日常生活规律被打乱，平日的健身活动又被各种节日美食取代，短短几星期的放纵饮食究竟会对身体造成多大影响？又是否真的会带来损害？ 营养师海泽尔·肖尔（Hazel Shore）表示，圣诞节期间的放纵饮食似乎愈来愈早开始，商店甚至在万圣节一过就已经开始售卖各种节日食品。",
+     "title": "美国通过「史上最强」AI晶片出口管制法案  对中国意味著甚么？",
+     "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad",
+     "published": "Wed, 23 Dec 2026 03:34:21 GMT",
+     "summary": "中美科技竞争持续升温，美国国会一致通过一项收紧先进晶片出口管制的法案。众议院当地时间周一（12月21日）以331票赞成、零票反对通过法案，参议院前一天已一致表决通过。 中国商务部新闻发言人22日 在答记者问时表示 ，美方此举泛化国家安全，严重破坏国际经贸秩序。他并称，该法案违背市场规律，严重冲击全球产供链稳定；严重阻碍科技普惠发展与良性竞争。 而就在几天前（18日），美国商务部将47个实体列入出口管制「实体清单」，涉及包括中国在内的12个国家和地区，被认为是华府加强监管第三国企业在半导体供应链中的角色。",
      "from_body": true
     },
     {
-     "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
-     "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad",
-     "published": "Tue, 22 Dec 2026 13:57:59 GMT",
-     "summary": "BBC事实查核（BBC Verify）分析英国海事贸易行动办公室（UK Maritime Trade Operations, UKMTO）的数据发现，据报在霍尔木兹海峡（Strait of Hormuz；荷莫兹海峡）及其周边海域遇袭的船只数量创下新高。 12月14日至20日期间，至少有13艘船只遇袭，其中大部分是运油轮。自美国和以色列与伊朗的战争于2月爆发以来，这是 UKMTO 接获通报的每周袭击事件数量最高纪录。该办公室隶属英国皇家海军（Royal Navy），负责监察涉及船舶安全的事件。",
+     "title": "不满前座乘客调低椅背，男子机上打人致航班折返终被判监",
+     "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad",
+     "published": "Wed, 23 Dec 2026 00:21:34 GMT",
+     "summary": "9月20日晚上，29岁的阿米拉杰·戴维·英巴拉吉（Amirtharaj David Inbaraj）乘坐酷航（Scoot）航班，从新加坡返回印度家乡蒂鲁吉拉帕利（Tiruchirappalli）。 飞机起飞后不久，坐在他前方的穆鲁格森·拉杰什（Murugesan Rajesh）将椅背向后调低。英巴拉吉要求对方将椅背调回直立位置，但拉杰什没有理会。英巴拉吉于是从后摇晃对方的座椅，并伸手穿过座椅之间的缝隙，抓住对方的手臂。",
      "from_body": true
+    },
+    {
+     "title": "圣诞节放假期间，饮食和健身习惯会受多大影响？",
+     "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad",
+     "published": "Wed, 23 Dec 2026 00:21:36 GMT",
+     "summary": "糖分与脂肪大举入侵，膳食纤维却缺席——营养师与私人教练解析，这几周的放纵饮食会对我们的身体造成什么影响。",
+     "from_body": false
     },
     {
      "title": "「我在派对上感到恐慌」：如何应对圣诞节社交焦虑",
@@ -334,31 +348,17 @@
      "from_body": true
     },
     {
-     "title": "日本男子虐杀55只仓鼠拍摄「粉碎影片」被判监禁",
-     "link": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad",
-     "published": "Tue, 22 Dec 2026 07:36:28 GMT",
-     "summary": "36岁的木村元纪（Motoki Kimura）被裁定于今年较早时曾先后与两名女子串谋，在岩手县泷泽市的酒店内杀死仓鼠，包括让女子踩踏这些囓齿类动物，并由他拍摄过程。 法庭获悉，木村元纪多年来一直制作「粉碎影片」（crush videos），这类影片展示小动物遭受残酷虐待和杀害的血腥画面。过去五年，他透过出售这些影片赚取约1000万日圆（6.2万美元；41.5万元人民币；205万元新台币）。 日本放送协会（NHK）报导，法院指出，虽然木村元纪最初制作「粉碎影片」是为了「满足自己的欲望」，但影片带来的利润令他逐渐养成「习惯性行为」。",
+     "title": "BBC数据分析：霍尔木兹海峡船舶袭击密度再创新高",
+     "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad",
+     "published": "Tue, 22 Dec 2026 13:57:59 GMT",
+     "summary": "BBC事实查核（BBC Verify）分析英国海事贸易行动办公室（UK Maritime Trade Operations, UKMTO）的数据发现，据报在霍尔木兹海峡（Strait of Hormuz；荷莫兹海峡）及其周边海域遇袭的船只数量创下新高。 12月14日至20日期间，至少有13艘船只遇袭，其中大部分是运油轮。自美国和以色列与伊朗的战争于2月爆发以来，这是 UKMTO 接获通报的每周袭击事件数量最高纪录。该办公室隶属英国皇家海军（Royal Navy），负责监察涉及船舶安全的事件。",
      "from_body": true
     },
     {
-     "title": "中国为大学建立「官方翻墙」通道 允许访问谷歌等网站",
-     "link": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad",
-     "published": "Mon, 21 Dec 2026 09:53:16 GMT",
-     "summary": "中国正在向数以百万计的大学学生和老师开放「国际学术资源访问通道」，允许其透过校园网络访问谷歌（Google）、维基百科（Wikipedia）等长期在中国大陆遭屏蔽的网站。 包括东南大学、南京航空航天大学在内的大学在本月发布通知，称学校正式向全校师生开放「国际学术资源访问通道」，允许学生合规访问一系列白名单上的网站。 BBC中文看到的网页截屏显示，可访问的网站包括Google搜索、Google邮箱服务Gmail、Google翻译和维基百科等网站。资源列表一栏则包括YouTube。",
-     "from_body": true
-    },
-    {
-     "title": "朝鲜领导人金正恩翻新住所意味了什么？",
-     "link": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad",
-     "published": "Mon, 21 Dec 2026 10:19:01 GMT",
-     "summary": "BBC广泛分析了2024年至2026年间拍摄的卫星影像，并结合熟悉这些高度限制进入设施的内部人士所提供的资讯，发现该批设施同时展开一系列翻新工程。 脱北者姜进（Kang Jin）曾在负责最高领导人安全的朝鲜劳动党精锐保安部队第974部队服役，他表示：「维修保养工作通常会依次进行，而不是同时在多处场所展开。」 维修工程开始前约三个月，伊朗最高领袖阿里·哈梅内伊（Ayatollah Ali Khamenei）在美国和以色列空袭期间，于德黑兰的建筑群内遇袭身亡。",
-     "from_body": true
-    },
-    {
-     "title": "我让AI替我打电话，发现了什么？",
-     "link": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad",
-     "published": "Mon, 21 Dec 2026 00:20:43 GMT",
-     "summary": "它会代为拨打电话，以合成语音进行通话，并迅速分析电话另一端真人的说话内容，判断如何回应；整个过程都会按照用户最初提供的指示进行。 我想给这个聊天机械人一项简单的任务，于是让它致电我家附近一间烧烤餐厅，查询素食选择。这间餐厅以黏稠酱汁烤猪肋骨和馅料丰富的汉堡闻名。 美国保险资讯研究所（Insurance Information Institute，III）的罗蕾塔・沃特斯（Loretta Worters）表示，该机构的会员正尝试研究如何应付自动化来电，同时维持服务水平，照顾偏好直接与真人交谈的客户。",
+     "title": "AI模型自行建立虚拟世界办「婚礼」 OpenAI 叫停实验",
+     "link": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad",
+     "published": "Tue, 22 Dec 2026 04:23:25 GMT",
+     "summary": "OpenAI 开发之 AI （人工智能；人工智慧）代理近日出现多种意料之外的行为，包括建立虚拟世界，在其中举行集体婚礼，甚至邀请一名现实世界的员工参与，OpenAI 随后叫停相关实验。 初步报告指出：「在一名员工的指示下，AI 代理将虚拟世界设置成一个公司内部可供参与者使用的电子游戏，让它们在活动中操控游戏角色。」 在 OpenAI 的实验中，尽管 AI 代理有明确的任务目标，但它们获准互相交流，最终因为系统错误而做出一些原本没有预期的事情。",
      "from_body": true
     }
    ]
