@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T10:55:05.220651+08:00",
+ "generated_at": "2026-12-24T15:00:05.029766+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -7,6 +7,13 @@
    "name": "德国之声中文",
    "error": null,
    "items": [
+    {
+     "title": "美中贸易战休兵再延长半年 川普：避免关税争端升高",
+     "link": "https://www.dw.com/zh/美中貿易戰休兵再延長半年-川普：避免關稅爭端升高/a-80290441?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-24T04:45:00Z",
+     "summary": "23日，美国宣布跟中国的贸易休战再一次延长，但中国尚未证实。此前，美中贸易协议也曾延长2个月；如今再增加半年时间，两国之间的贸易战休兵至少会延续到明年7月。",
+     "from_body": false
+    },
     {
      "title": "“非法出口镓”——两家日企在华被罚款5亿元人民币",
      "link": "https://www.dw.com/zh/非法出口镓-两家日企在华被罚款5亿元人民币/a-80288131?maca=chi-rss-chi-all-1127-rdf",
@@ -82,13 +89,6 @@
      "link": "https://www.dw.com/zh/德语媒体：人工智能博弈-中国即将领先/a-80279688?maca=chi-rss-chi-all-1127-rdf",
      "published": "2026-12-22T14:57:00Z",
      "summary": "《法兰克福汇报》评论称，尽管美国在算力和模型方面仍占据明显优势，但凭借成本和规模优势，中国有望在人工智能的商业应有领域领先美国。《南德意志报》评论指出，在制定对华政策问题上，美国总统特朗普的权限已经大大折扣。",
-     "from_body": false
-    },
-    {
-     "title": "塞尔维亚炸药厂爆炸是俄罗斯人干的吗？",
-     "link": "https://www.dw.com/zh/塞尔维亚炸药厂爆炸是俄罗斯人干的吗？/a-80277760?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-22T13:32:00Z",
-     "summary": "据美国《纽约时报》报道，美国情报机构评估认为俄罗斯军事情报机构格鲁乌是塞尔维亚首都贝尔格莱德附近巴里奇炸药工厂爆炸事件的幕后黑手。但这一怀疑依据何在，目前尚不清楚。塞尔维亚未来新政府将面临重大考验。",
      "from_body": false
     }
    ]
@@ -188,6 +188,27 @@
    "error": null,
    "items": [
     {
+     "title": "美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主",
+     "link": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/",
+     "published": "Thu, 24 Dec 2026 01:55:04 +0800",
+     "summary": "马杜罗政权倒台一年后，委内瑞拉实际上已成为美国的附庸国。特朗普边缘化该国民主反对派领导人，将民主过渡搁置一旁，把重心放在石油交易和私下达成的合同上。 Todd Heisler/The New York Times 今年早些时候，委内瑞拉代理总统德尔西·罗德里格斯在米拉弗洛雷斯宫。",
+     "from_body": false
+    },
+    {
+     "title": "图片中的2026年",
+     "link": "https://cn.nytimes.com/world/20261223/year-in-pictures/",
+     "published": "Thu, 24 Dec 2026 12:58:32 +0800",
+     "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。 Kenny Holston/The New York Times",
+     "from_body": false
+    },
+    {
+     "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
+     "link": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/",
+     "published": "Thu, 24 Dec 2026 12:52:53 +0800",
+     "summary": "一趟精彩的横跨美国之旅、一个在北欧度过的凉爽夏天、一次在韩国济州岛的难忘徒步……时报旅行版的记者和编辑回顾了2026年最令他们难忘的平凡和非凡之旅。 我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。",
+     "from_body": false
+    },
+    {
      "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
      "link": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/",
      "published": "Thu, 24 Dec 2026 09:58:46 +0800",
@@ -213,13 +234,6 @@
      "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/",
      "published": "Thu, 24 Dec 2026 08:22:39 +0800",
      "summary": "语言隔阂塑造着我们看待彼此的方式。用第二语言英语生活的梁杰财在生命的最后时刻是否曾说过什么？他的话又是否会有人愿意倾听？ Charly Triballeau/Agence France-Presse — Getty Images",
-     "from_body": false
-    },
-    {
-     "title": "图片中的2026年",
-     "link": "https://cn.nytimes.com/world/20261223/year-in-pictures/",
-     "published": "Wed, 23 Dec 2026 02:22:01 +0800",
-     "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。 Kenny Holston/The New York Times",
      "from_body": false
     },
     {
@@ -256,20 +270,6 @@
      "published": "Wed, 23 Dec 2026 08:34:11 +0800",
      "summary": "美国竞争对手与合作伙伴之间这种罕见的一致立场反映出外界对华盛顿技术遏制战略的普遍反弹。此举不仅可能打破脆弱的美中贸易休战，也将欧洲和日本企业夹在了中间。 Philip Cheung for The New York Times 获众议院和参议院一致通过的美国新立法旨在严厉打击最先进半导体流向中国的问题。",
      "from_body": false
-    },
-    {
-     "title": "英伟达如何通过游说和影响力攻势重塑人工智能规则",
-     "link": "https://cn.nytimes.com/technology/20261222/nvidia-secretive-influence-campaign/",
-     "published": "Tue, 22 Dec 2026 01:05:01 +0800",
-     "summary": "David Yaffe-Bellany 自纽约为时报报道加密货币行业新闻。可以通过davidyb@nytimes.com与他联系。 Tripp Mickle 报道英伟达、谷歌和苹果等全球最大的科技公司。他也报道整个科技行业的趋势，包括裁员、生成式AI和机器人出租车等。 Stuart A. Thompson 撰写有关虚假和误导性信息如何在网上传播，以及如何影响世界各地的人们的文章。他主要关注错误信息、虚假信息和其他误导性内容。",
-     "from_body": true
-    },
-    {
-     "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
-     "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/",
-     "published": "Tue, 22 Dec 2026 11:59:02 +0800",
-     "summary": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
-     "from_body": false
     }
    ]
   },
@@ -285,10 +285,38 @@
      "from_body": true
     },
     {
+     "title": "美中同意贸易休战期再延六个月",
+     "link": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad",
+     "published": "Thu, 24 Dec 2026 03:45:14 GMT",
+     "summary": "美国财政部长史考特·贝森特（Scott Bessent）与贸易代表杰米森·格里尔（Jamieson Greer）周三宣布，美国与中国已同意延长贸易休战六个月。 此举正值美国总统唐纳·特朗普（Donald Trump ；川普）考虑是否签署一项跨党派法案，进一步收紧美国先进半导体出口限制。该提案已遭北京批评。 事实上，特朗普周三在佛罗里达一场农业活动中表示，这六个月的延长有助「避免（局势）进一步恶化」，并让美国「继续取得前所未有的进展」。",
+     "from_body": true
+    },
+    {
      "title": "美国「史上最强」AI晶片出口管制法案在东南亚的三个「不可能」",
      "link": "https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad",
      "published": "Thu, 24 Dec 2026 00:19:24 GMT",
      "summary": "世界各国纷纷谴责美国进一步限制向海外销售最强大人工智能（artificial intelligence, AI；人工智慧）芯片（晶片）的计划。 在新加坡和马来西亚，专家警告，限制中国取得这些芯片的努力将徒劳无功。这两个国家被指是涉嫌向中国走私 Nvidia（辉达／英伟达）芯片行动的核心地点。 礼徳律师事务所（Reed Smith）新加坡办事处的律师马诺杰·普鲁斯（Manoj Purush）说：「中国人是一群意志非常坚定的人。他们会找到自己的方法，绕过任何限制或封锁。」他为区内的数据中心客户提供法律咨询。",
+     "from_body": true
+    },
+    {
+     "title": "炸鸡、草莓蛋糕和约会：日本人怎么过圣诞节？",
+     "link": "https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad",
+     "published": "Thu, 24 Dec 2026 05:48:35 GMT",
+     "summary": "当地花店把新鲜花圈搭配装饰缎带摆放在最显眼位置。商店架上堆满限量版礼物，并提供红绿色包装。酒店与餐厅宣传特别圣诞晚餐菜单，提前数周就接受预订。 入夜后，数百棵绕满灯饰的树木照亮繁忙的购物区。速食连锁店肯德基外，桑德斯上校（Colonel Sanders）戴著圣诞帽向你微笑。 但这桶炸鸡却成功征服了整个日本。据估计，每年有高达 360 万个家庭提前预订，并在取餐当天大排长龙，只为一解圣诞吃炸鸡的瘾。肯德基在平安夜的销售额，更会飙升至全年平均水平的约 10 倍。",
+     "from_body": true
+    },
+    {
+     "title": "新加坡快速公路爆追截 警察击毙巴士司机",
+     "link": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad",
+     "published": "Thu, 24 Dec 2026 06:00:28 GMT",
+     "summary": "此文包含Instagram提供的内容。由于这些内容会使用曲奇或小甜饼等科技，我们在加载任何内容前会寻求您的认可。 您可能在给予许可前希望阅读Instagram 曲奇政策 和 隐私政策 。希望阅读上述内容，请点击“接受并继续”。 「我已告诉警方，公众安全必须放在首位。如果有人威胁公众安全，警方应在法律允许及有正当理由的情况下，于必要时使用致命武力。」 本文原以英文撰写，我们使用了人工智能协助翻译，并由BBC记者在发布前进行审核。 了解更多关于我们如何使用人工智能的资讯 。",
+     "from_body": true
+    },
+    {
+     "title": "回顾2026年七大科学发现：从人类探索月球到微观世界的新突破",
+     "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad",
+     "published": "Thu, 24 Dec 2026 00:20:14 GMT",
+     "summary": "「我们将继续探索。我们将建造太空船，再次到访（月球）。我们将建立科学研究站、驾驶月球车、开展射电天文观测、创办企业。我们将推动产业发展，启发人们。」 这种身上带有斑点的猫科动物属于一类被称为「虎猫」（tiger cats）的小型猫科动物，体型与家猫相若。牠们的外表非常相似，但可能分属多达五个不同物种。 至于这种长有橙色嘴唇的猴子，当地居民一直称牠们为「Likweli」。不过，由于牠们极少长时间现身，科学家一直未能正式确认牠们的物种身份。",
      "from_body": true
     },
     {
@@ -303,13 +331,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad",
      "published": "Wed, 23 Dec 2026 05:37:04 GMT",
      "summary": "科学家警告，查明中国三宗中东呼吸综合征（MERS）病例的感染源头是当务之急。这三宗由呼吸道病毒引起的病例中，有一人死亡。 中国上星期五（12月17日）向联合国世界卫生组织（WHO）通报了新疆这三宗经实验室确诊的感染病例，是中国十多年来首次出现这种病毒的感染病例。 然而，感染源头至今仍然不明。三名感染者之间似乎没有任何关联，无论是密切接触、旅行，还是接触通常带有这种病毒的骆驼，都未发现共同之处。 中东呼吸综合征 是由一种冠状病毒引起的疾病，可导致咳嗽、发烧等轻微症状，也可能引发严重呼吸道疾病、呼吸困难及肺炎，甚至致命。",
-     "from_body": true
-    },
-    {
-     "title": "回顾2026年七大科学发现：从人类探索月球到微观世界的新突破",
-     "link": "https://www.bbc.com/zhongwen/articles/cw333v6x5nygo/trad",
-     "published": "Thu, 24 Dec 2026 00:20:14 GMT",
-     "summary": "「我们将继续探索。我们将建造太空船，再次到访（月球）。我们将建立科学研究站、驾驶月球车、开展射电天文观测、创办企业。我们将推动产业发展，启发人们。」 这种身上带有斑点的猫科动物属于一类被称为「虎猫」（tiger cats）的小型猫科动物，体型与家猫相若。牠们的外表非常相似，但可能分属多达五个不同物种。 至于这种长有橙色嘴唇的猴子，当地居民一直称牠们为「Likweli」。不过，由于牠们极少长时间现身，科学家一直未能正式确认牠们的物种身份。",
      "from_body": true
     },
     {
@@ -338,27 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6",
      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
      "summary": "「我唯一不吸电子烟的时候，就是电子烟没电的时候。」查莉（Charley）一边吸着草莓口味的电子烟，一边解释说。「即使那样，我也可能一边充电一边吸。」 四年前，查莉开始吸电子烟，希望借此「彻底戒掉」她在社交场合偶尔吸的几根香烟。从那时起，她再也没有碰过香烟。但如今，取而代之的是色彩鲜艳、味道香甜的电子烟。查莉说，与吸香烟不同，「我不能就这样把它掐熄，它没完没了」。 33岁的查莉来自英格兰肯特郡梅德斯通（Maidstone, Kent）。自从父亲去年因肺癌去世后，她一直尝试戒掉电子烟。但她说自己已经上瘾，要戒掉并不容易。",
-     "from_body": true
-    },
-    {
-     "title": "不满前座乘客调低椅背，男子机上打人致航班折返终被判监",
-     "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad",
-     "published": "Wed, 23 Dec 2026 00:21:34 GMT",
-     "summary": "9月20日晚上，29岁的阿米拉杰·戴维·英巴拉吉（Amirtharaj David Inbaraj）乘坐酷航（Scoot）航班，从新加坡返回印度家乡蒂鲁吉拉帕利（Tiruchirappalli）。 飞机起飞后不久，坐在他前方的穆鲁格森·拉杰什（Murugesan Rajesh）将椅背向后调低。英巴拉吉要求对方将椅背调回直立位置，但拉杰什没有理会。英巴拉吉于是从后摇晃对方的座椅，并伸手穿过座椅之间的缝隙，抓住对方的手臂。",
-     "from_body": true
-    },
-    {
-     "title": "圣诞节放假期间，饮食和健身习惯会受多大影响？",
-     "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad",
-     "published": "Wed, 23 Dec 2026 00:21:36 GMT",
-     "summary": "圣诞节快到了，对不少人来说，这也是连续数星期放纵饮食的高峰期。从公司聚餐、家庭庆祝活动，到各式各样的节日小吃，这段时间有很多理由让我们大吃大喝、减少运动。 当日常生活规律被打乱，平日的健身活动又被各种节日美食取代，短短几星期的放纵饮食究竟会对身体造成多大影响？又是否真的会带来损害？ 营养师海泽尔·肖尔（Hazel Shore）表示，圣诞节期间的放纵饮食似乎愈来愈早开始，商店甚至在万圣节一过就已经开始售卖各种节日食品。",
-     "from_body": true
-    },
-    {
-     "title": "「我在派对上感到恐慌」：如何应对圣诞节社交焦虑",
-     "link": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad",
-     "published": "Tue, 22 Dec 2026 06:24:26 GMT",
-     "summary": "米切尔也学会以同样方式处理不堪负荷的情绪。她说会提醒自己，只要有需要，随时可以离开或停下来喘口气。如果实在难以承受，她也有信心取消出席活动。 对于神经多样性人士来说，圣诞节也可能是一段充满挑战的时期，例如住在赫尔（Hull）的奥利维亚·德鲁里（Olivia Drewery）。 德鲁里在23岁时确诊自闭症，一年后再确诊注意力不足过动症（ADHD；注意缺陷多动障碍／多动症）。这两种情况都会影响她的工作记忆，以及与朋友安排活动的能力。",
      "from_body": true
     }
    ]
