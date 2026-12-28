@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:35:11.435961+08:00",
+ "generated_at": "2026-12-28T13:45:03.845764+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -7,6 +7,13 @@
    "name": "德国之声中文",
    "error": null,
    "items": [
+    {
+     "title": "川普批出口管制新法破坏美中关系 称晶片来自「中国（台湾！）」",
+     "link": "https://www.dw.com/zh/川普批出口管制新法破壞美中關係-稱晶片來自「中國（台灣！）」/a-80302579?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-28T05:19:00Z",
+     "summary": "美国国会上周无异议通过出口管制新法，川普24日曾说会签署，27日改口表示不签，如此一来法案将自动生效。川普并以「中国（台湾！）」描述晶片来源；据美媒消息，他甚至认为新法案会导致中国攻台「无法避免」。",
+     "from_body": false
+    },
     {
      "title": "美国对古巴施压升级 古巴总统誓言绝不投降",
      "link": "https://www.dw.com/zh/美国对古巴施压升级-古巴总统誓言绝不投降/a-80301523?maca=chi-rss-chi-all-1127-rdf",
@@ -82,13 +89,6 @@
      "link": "https://www.dw.com/zh/美舰现身古巴近海-古巴小学生练习防空避难/a-80298354?maca=chi-rss-chi-all-1127-rdf",
      "published": "2026-12-26T15:06:00Z",
      "summary": "一艘美国军舰圣诞前夕出现在古巴近海，被游轮乘客拍下。美国媒体披露，五角大楼正评估多种军事选项，但特朗普尚未决定是否动武。古巴称已向各市镇派驻狙击手和火箭筒射手，关塔那摩的小学生练习躲避空袭。美国两党都有议员要求，动武须先经国会批准。",
-     "from_body": false
-    },
-    {
-     "title": "从削减经费到施压媒体 AfD上台后公民社会如何抵抗？",
-     "link": "https://www.dw.com/zh/从削减经费到施压媒体-afd上台后公民社会如何抵抗？/a-80298303?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-26T14:40:00Z",
-     "summary": "二战结束以来，德国首次出现由极右翼政党执掌联邦州政府的局面。在萨克森-安哈尔特州，选择党政府冻结对多个民间组织的资助，面对政治环境的变化，独立媒体、教会和地方民间组织如何抵抗威权化倾向，守住民主空间？",
      "from_body": false
     }
    ]
@@ -188,6 +188,27 @@
    "error": null,
    "items": [
     {
+     "title": "间谍、幌子公司和走私：中国如何窃取台湾芯片技术",
+     "link": "https://cn.nytimes.com/china/20261228/taiwan-chips-spies-smuggling-china-nvidia/",
+     "published": "Mon, 28 Dec 2026 01:33:36 +0800",
+     "summary": "台湾半导体产业成为北京机密行动的主要目标，情报机构和科技企业多管齐下：派遣间谍招募台湾芯片工程师、设立隐匿中资所有权的企业、通过转运或盗窃走私芯片和服务器。 Lam Yik Fei for The New York Times 台积电位于台湾西北部新竹的办公楼。这家全球芯片巨头制造由英伟达和其他科技公司设计的先进半导体。",
+     "from_body": false
+    },
+    {
+     "title": "音乐剧《汉密尔顿》中国巡演未获批",
+     "link": "https://cn.nytimes.com/culture/20261228/hamilton-china-miranda-seller/",
+     "published": "Mon, 28 Dec 2026 10:56:34 +0800",
+     "summary": "该剧制作人表示，原定在上海和北京的演出尚未获批、香港演出被取消、其他三个大陆城市的演出初步许可也被撤回。《汉密尔顿》美国革命的主题可能在中国被视为“问题”。 Justine Matthew 原计划在中国多地巡演的音乐剧《汉密尔顿》目前正在韩国釜山上演。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普称不会签署人工智能芯片管制法案",
+     "link": "https://cn.nytimes.com/usa/20261228/trump-says-he-will-not-sign-ai-chip-bills/",
+     "published": "Mon, 28 Dec 2026 10:10:36 +0800",
+     "summary": "该法案已获两党压倒性多数通过，即使他不签署预计也将生效成为法律。特朗普在社交媒体上发帖称法案没有必要，会严重损害与中国的关系。北京已谴责这项立法并誓言反制。 Eric Lee for The New York Times",
+     "from_body": false
+    },
+    {
      "title": "这是梁杰才故事中让我久久无法释怀的部分",
      "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/",
      "published": "Mon, 28 Dec 2026 08:57:29 +0800",
@@ -198,7 +219,7 @@
      "title": "美国加强芯片管制预计将扩大对华AI领先优势",
      "link": "https://cn.nytimes.com/usa/20261228/chip-crackdown-congress-china/",
      "published": "Mon, 28 Dec 2026 08:55:42 +0800",
-     "summary": "西方评估显示美国公司最先进的模型领先中国约六个月。据前国家安全官员、外部专家以及《纽约时报》的一项分析，强化出口管制预计将使这一优势至少再扩大两个月。 Go Nakamura/Reuters 7月，在上海举行的世界人工智能大会上，人们参观中国人工智能领军企业之一阿里巴巴的展台。",
+     "summary": "西方评估显示美国公司最先进的模型领先中国约六个月。据前官员、外部专家以及《纽约时报》的一项分析，强化出口管制预计将使这一优势至少再扩大两个月。 Go Nakamura/Reuters 7月，在上海举行的世界人工智能大会上，人们参观中国人工智能领军企业之一阿里巴巴的展台。",
      "from_body": false
     },
     {
@@ -249,27 +270,6 @@
      "published": "Wed, 23 Dec 2026 01:04:54 +0800",
      "summary": "美国在1995年就禁止向伊朗出售芯片。调查发现这些芯片由中间商通过东南亚和中国的销售网络于今年运往伊朗。这一发现再次凸显了芯片走私猖獗的程度，加剧了担忧。 Nicole Tung for The New York Times 这是一块曾用于乌克兰战场上俄罗斯人工智能无人机的英伟达Jetson Orin模块。尽管美国禁止向伊朗出售芯片，伊朗制造的无人机中还是发现了英伟达芯片。",
      "from_body": false
-    },
-    {
-     "title": "2026年最值得关注的25部电影",
-     "link": "https://cn.nytimes.com/culture/20261223/notable-movies-2026-spider-man-backrooms/",
-     "published": "Wed, 23 Dec 2026 12:37:39 +0800",
-     "summary": "参与投票的编辑部成员：古德曼、格林布拉特、摩尔、墨菲、萨拉姆，以及萨拉·巴尔、布鲁克斯·巴恩斯、芭芭拉·柴、坦纳·柯蒂斯、希瓦尼·冈萨雷斯、西亚·米歇尔、伊曼纽尔·摩根、大卫·雷纳德、妮可·斯珀林、拉姆齐·泰勒、雷吉·乌古与阿曼达·韦伯斯特。",
-     "from_body": true
-    },
-    {
-     "title": "美国芯片出口法案可能重塑贸易格局，并招致报复",
-     "link": "https://cn.nytimes.com/business/20261223/chip-export-trade-markets-retaliation/",
-     "published": "Wed, 23 Dec 2026 10:55:48 +0800",
-     "summary": "虽然特朗普尚未表明是否会签署收紧芯片出口管制的法案，但这项得到两党广泛支持的法案已引发多国不满，中国威胁采取反制措施。美国芯片股周二大幅下跌。 Manuel Orbegozo for The New York Times 美国国会通过了由五项议案组成的一揽子法案，其中包含一系列限制向中国出口先进人工智能芯片和芯片制造设备的措施。",
-     "from_body": false
-    },
-    {
-     "title": "新疆MERS病例令国际社会担忧，这里是我们已知的信息",
-     "link": "https://cn.nytimes.com/china/20261223/mers-cases-china-symptoms-virus/",
-     "published": "Wed, 23 Dec 2026 10:24:21 +0800",
-     "summary": "这是中国时隔11年再次出现MERS病例。世卫组织称三名患者间不存在流行病学关联，但中国卫生部门尚未公布任何有助于查明病毒传播途径的患者详细信息。 VCG, via Getty Images 周四，中国新疆首府乌鲁木齐确诊了三例中东呼吸综合征（通常简称MERS）病例。",
-     "from_body": false
     }
    ]
   },
@@ -278,10 +278,38 @@
    "error": null,
    "items": [
     {
+     "title": "特朗普称不会签署晶片出口管制法案「免损中美关系」",
+     "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad",
+     "published": "Mon, 28 Dec 2026 02:55:28 GMT",
+     "summary": "美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案「没有必要」，并认为它将对美中关系造成「严重损害」。 《出口管制现代化法案》（Export Controls Modernization Act）获国会一致通过。国会议员表示，这项法案将有助保障国家安全和美国科技产业。",
+     "from_body": true
+    },
+    {
+     "title": "Nvidia 晶片丑闻：新加坡率先起诉 Megaspeed",
+     "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad",
+     "published": "Mon, 28 Dec 2026 04:43:25 GMT",
+     "summary": "新加坡已对科技公司超速国际（Megaspeed）提出刑事起诉。该公司正处于 Nvidia（辉达／英伟达） 丑闻持续发酵的风暴中心。 Megaspeed 原本是一家总部设于新加坡、鲜为人知的公司，直到今年10月，Nvidia 行政总裁黄仁勋（Jensen Huang）被揭发曾与 Megaspeed 一名前高层有婚外情，而该名前高层被怀疑是中国政府的间谍。 星期一（12月28日），Megaspeed 被控两项违反打击洗钱法律的罪名，使新加坡成为全球首个对该公司提出起诉的国家。",
+     "from_body": true
+    },
+    {
+     "title": "泽连斯基称赞乌克兰单靠国产弹道及巡航导弹袭击俄罗斯",
+     "link": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad",
+     "published": "Mon, 28 Dec 2026 02:59:53 GMT",
+     "summary": "乌克兰总统泽连斯基（Volodymyr Zelensky）表示，乌克兰首次完全使用国产巡航导弹及弹道导弹，对俄罗斯境内目标发动打击。 他补充说，这次「重要」行动的目标，是位于俄罗斯布良斯克州（Bryansk）卡拉齐夫（Karachev）的Elektrodetal工厂。该厂为俄罗斯导弹供应电子零件，距离乌克兰边境约75英里（120公里）。 俄乌双方首轮短暂停火于周五结束后，战斗随即恢复。双方此前同意进行三轮短暂停火。周日，乌克兰各地再传出造成死亡的袭击事件。",
+     "from_body": true
+    },
+    {
      "title": "香港资料外泄事故激增，AI如何改变网络攻击？",
      "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad",
      "published": "Mon, 28 Dec 2026 00:24:43 GMT",
      "summary": "专家向BBC中文分析，自人工智能代理（AI Agent，又称AI智能体）于今年开始盛行后，使用者只需要下达简单指令，便可自动执行网络攻击的工作，使成本急剧降低。 有专家警告，目前的资料外泄浪潮只属第一波攻击，未来或会出现针对金融机构的第二波攻势。除了香港，相关情况亦在邻近的台湾及全球发生。 根据香港私隐专员公署资料，2026年首11个月共接获345宗资料外泄事故通报，较上一年同期增加逾53%，而10月或之后接获的通报有128宗，占整体37%。",
+     "from_body": true
+    },
+    {
+     "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
+     "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad",
+     "published": "Mon, 28 Dec 2026 00:25:21 GMT",
+     "summary": "Z世代（Gen Z）的人工智慧（artificial intelligence, AI；人工智能）使用者日益增加，同时对神秘学与塔罗的主流兴趣也在上升，两者之间正发生意想不到的转变。 Z世代是英国最大的 AI 使用群体——约有60%使用过 ChatGPT 等工具—— 他们用它协助学习、购物到撰写履历等各种事务 。 「我在 Instagram 看到一个迷因说，塔罗比心理治疗便宜，我觉得这几乎总结了一切，」伦敦大学金匠学院（Goldsmiths, University of London）媒体与传播讲师、塔罗与 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。",
      "from_body": true
     },
     {
@@ -299,21 +327,7 @@
      "from_body": true
     },
     {
-     "title": "日本温泉：走进「地狱」，体验延续数百年的养生传统",
-     "link": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad",
-     "published": "Sun, 27 Dec 2026 06:15:03 GMT",
-     "summary": "我沿着日本九州南部别府市铁轮地区（Kannawa）一条以石头铺成的小路前行，蒸气从石缝间缓缓升起，仿佛大地正在悄悄呼吸。路旁的公共浴场传来肥皂的气味和人们的笑声。不远处，一只黑白猫懒洋洋地躺在一块地面上，享受从地底传来的暖意。 我正前往双叶庄——一间以「贷间」形式经营的传统旅馆。旅客可以在这里租住简单的房间，体验日本延续数百年的温泉疗养习俗「汤治」。 「是第二次来了吧？那你应该知道怎样使用地狱蒸厨房了。」82岁的双叶庄老板娘伊东麻子（伊东アサ子）一边说，一边带我穿过迷宫般狭窄的木制走廊，来到一间小小的榻榻米房间。我点头后，她指向一道拉门：「地狱就在那边，请好好享受。」",
-     "from_body": true
-    },
-    {
-     "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
-     "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad",
-     "published": "Mon, 28 Dec 2026 00:25:21 GMT",
-     "summary": "Z世代（Gen Z）的人工智慧（artificial intelligence, AI；人工智能）使用者日益增加，同时对神秘学与塔罗的主流兴趣也在上升，两者之间正发生意想不到的转变。 Z世代是英国最大的 AI 使用群体——约有60%使用过 ChatGPT 等工具—— 他们用它协助学习、购物到撰写履历等各种事务 。 「我在 Instagram 看到一个迷因说，塔罗比心理治疗便宜，我觉得这几乎总结了一切，」伦敦大学金匠学院（Goldsmiths, University of London）媒体与传播讲师、塔罗与 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。",
-     "from_body": true
-    },
-    {
-     "title": "中国游客微信谈「海参崴是中国领土」遭俄罗斯罚款：一座城市的历史与现实",
+     "title": "游客谈「海参崴是中国领土」遭俄罚款：一座城市的历史与现实",
      "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad",
      "published": "Fri, 25 Dec 2026 10:08:52 GMT",
      "summary": "一名中国游客在俄罗斯远东城市符拉迪沃斯托克（Vladivostok；中国旧称「海参崴」）旅游期间，因在微信发布涉及当地历史领土归属的影片，被俄罗斯法院以「煽动仇恨」为由，罚款1万卢布（122美元；803元人民币；4,006元新台币）。 据俄罗斯财经报章《生意人报》（Kommersant）及远东地方媒体PrimaMedia报道，这名来自中国黑龙江省的男子，俄文姓名音译为范金宇（Фань Цзиньюй，中文姓名未获确认），在微信发布影片，将俄罗斯远东地区称为「历史上的中国领土」。",
@@ -324,13 +338,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad",
      "published": "Sun, 27 Dec 2026 03:19:38 GMT",
      "summary": "当李有利（Lee Yu-ree，音译）从姨母手中接过一家经营了43年、主打传统韩式定食的餐厅时，她欣然迎接挑战，希望延续家族的传统。 「所有人都劝我不要做韩国料理。」她在位于首尔市中心的「银盛韩定食」（Eunseong Hanjeongsik）接受BBC采访时说。餐厅内挂满画作和签名，还摆放着一个乌龟标本。 她说，问题接踵而至。每当乌克兰遭到导弹袭击，或霍尔木兹海峡有船只遭到轰炸，经营成本便会飙升，而且似乎再也没有降下来。过去四年，米价上涨近20%，海苔价格更飙升逾40%。",
-     "from_body": true
-    },
-    {
-     "title": "芬兰指俄罗斯一周两度侵犯领空，境内击落疑似巡航导弹",
-     "link": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad",
-     "published": "Sun, 27 Dec 2026 02:33:03 GMT",
-     "summary": "芬兰空军随即出动F/A-18「大黄蜂」战斗机追踪该飞行物，并在哈武卡迈基（Havukkamäki）的空旷乡郊地区上空将其击落。 芬兰空军司令蒂莫·赫拉宁（Timo Herranen）少将表示，按照该飞行物的飞行路线，它原本将飞越芬兰其中一个最重要的弹药库。 芬兰总统亚历山大·斯图布（Alexander Stubb）在社交媒体上表示，这宗事件「极其严重，且极不寻常」。不过，他表示，根据他的判断，「芬兰并未面临军事威胁」。",
      "from_body": true
     },
     {
@@ -352,13 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad",
      "published": "Fri, 25 Dec 2026 07:43:37 GMT",
      "summary": "包括新华社、中央电视台在内的中国官方媒体纷纷在当日发文，强调76年前的同日，中国部队在韩战（朝鲜战争）战场上对美军取得了一场关键胜利。 与此同时，中国还延续了对圣诞节庆活动的打压。尽管没有全国层面的公开禁令，但多地都传出商场圣诞树被拆除、圣诞主题活动被取消的消息。 学者对BBC中文表示，在中美竞争加剧下，西方节日在部分中国人眼里的「政治含义」不断增加，因此变得日益敏感。地方官员为了「避免出事」，可能进一步加码了限制措施。",
-     "from_body": true
-    },
-    {
-     "title": "中国追查富豪离岸信托：钱转到海外，还安全吗？",
-     "link": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad",
-     "published": "Fri, 25 Dec 2026 07:16:18 GMT",
-     "summary": "12月23日，北京市税务部门公开发布五份《税务事项通知书》，要求潘张欣（张欣）等五人申报离岸信托个人所得税。当局表示，由于多次尝试仍无法联络相关人士，因此采取公告送达方式，公告期为30日。若经通知后仍拒绝申报，可能面临税务调查及处罚。 今年7月，中国财政部及国家税务总局出台新规，明确对离岸信托的资产转入、投资收益及终止清算等环节征收个人所得税，相关所得适用20%税率。即使收益尚未分配，或资产由境外实体持有，亦可能产生纳税义务。",
      "from_body": true
     }
    ]
