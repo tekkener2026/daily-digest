@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T10:35:04.134491+08:00",
+ "generated_at": "2026-12-29T14:45:12.476296+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,10 +188,31 @@
    "error": null,
    "items": [
     {
+     "title": "在深圳华强北，一个中国梦和一个美国难题",
+     "link": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/",
+     "published": "Tue, 29 Dec 2026 01:30:06 +0800",
+     "summary": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。而这里也为俄罗斯提供武器零部件，被批评者视为技术贸易失控的象征。 Qilai Shen for The New York Times 深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普涉台言论暗示重大政策转变？",
+     "link": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/",
+     "published": "Tue, 29 Dec 2026 12:41:20 +0800",
+     "summary": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。 Ann Wang/Reuters 台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。",
+     "from_body": false
+    },
+    {
      "title": "关于美国对古巴的军事打击，你需要了解些什么",
      "link": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/",
-     "published": "Tue, 29 Dec 2026 09:47:42 +0800",
+     "published": "Tue, 29 Dec 2026 11:08:54 +0800",
      "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。 Adalberto Roque/Agence France-Presse — Getty Images 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。",
+     "from_body": false
+    },
+    {
+     "title": "美国是如何试图推翻古巴政府的",
+     "link": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/",
+     "published": "Tue, 29 Dec 2026 11:07:53 +0800",
+     "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。 Yamil Lage/Agence France-Presse — Getty Images 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。",
      "from_body": false
     },
     {
@@ -249,27 +270,6 @@
      "published": "Mon, 28 Dec 2026 10:10:36 +0800",
      "summary": "该法案已获两党压倒性多数通过，即使他不签署预计也将生效成为法律。特朗普在社交媒体上发帖称法案没有必要，会严重损害与中国的关系。北京已谴责这项立法并誓言反制。 Eric Lee for The New York Times",
      "from_body": false
-    },
-    {
-     "title": "美国加强芯片管制预计将扩大对华AI领先优势",
-     "link": "https://cn.nytimes.com/usa/20261228/chip-crackdown-congress-china/",
-     "published": "Mon, 28 Dec 2026 08:55:42 +0800",
-     "summary": "西方评估显示美国公司最先进的模型领先中国约六个月。据前官员、外部专家以及《纽约时报》的一项分析，强化出口管制预计将使这一优势至少再扩大两个月。 Go Nakamura/Reuters 7月，在上海举行的世界人工智能大会上，人们参观中国人工智能领军企业之一阿里巴巴的展台。",
-     "from_body": false
-    },
-    {
-     "title": "美国接管委内瑞拉：“准殖民”、交易和被遗忘的民主",
-     "link": "https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/",
-     "published": "Thu, 24 Dec 2026 01:55:04 +0800",
-     "summary": "马杜罗政权倒台一年后，委内瑞拉实际上已成为美国的附庸国。特朗普边缘化该国民主反对派领导人，将民主过渡搁置一旁，把重心放在石油交易和私下达成的合同上。 Todd Heisler/The New York Times 今年早些时候，委内瑞拉代理总统德尔西·罗德里格斯在米拉弗洛雷斯宫。",
-     "from_body": false
-    },
-    {
-     "title": "图片中的2026年",
-     "link": "https://cn.nytimes.com/world/20261223/year-in-pictures/",
-     "published": "Thu, 24 Dec 2026 12:58:32 +0800",
-     "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。 Kenny Holston/The New York Times",
-     "from_body": false
     }
    ]
   },
@@ -278,10 +278,17 @@
    "error": null,
    "items": [
     {
-     "title": "特朗普称美军「精准攻击」哈瓦那设施 古巴宣布断交",
-     "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad",
-     "published": "Mon, 28 Dec 2026 14:43:16 GMT",
-     "summary": "特朗普于美东时间星期一（12月28日）凌晨在「真相社交」（TRUTH Social）发文称：「美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。」特朗普声称行动「彻底成功」，而如今哈瓦那已准备好与华府对话。 古共中央委员会第一书记，古巴总统米格尔·迪亚斯—卡内尔（Miguel Díaz-Canel）称有一人受伤，批评美国「诽谤」古巴；古共中央政治局委员，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布与美国断交。",
+     "title": "特朗普称古巴的无人机与武器构成威胁，分析人士怎说？",
+     "link": "https://www.bbc.com/zhongwen/articles/cm622zq01ljno/trad",
+     "published": "Tue, 29 Dec 2026 05:23:31 GMT",
+     "summary": "特朗普政府指控古巴推行一项「先进」且危险的无人机计划，并表示这足以成为美国星期一（12月28日）凌晨发动军事打击的理由。 据美国总统特朗普（Donald Trump；川普）表示，该计划涉及空中无人机、「具威胁性」的导弹、无人船、鱼雷及其他潜水载具，可能对美军、航运路线及美国本土构成威胁。 特朗普总统在打击行动后于「真相社交」（TRUTH Social）分享的一系列图片，似乎显示不同类型的攻击型无人机，包括分析人士所称的单程攻击型（one-way）及「游荡型」（loitering）无人机，以及较大型的无人机和一个放置在拖车上、外形类似大型鱼雷的圆柱形物体。",
+     "from_body": true
+    },
+    {
+     "title": "特朗普拒签晶片管制法案：经济优先、向北京示好，还是把台湾当筹码？",
+     "link": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad",
+     "published": "Tue, 29 Dec 2026 05:47:49 GMT",
+     "summary": "美国总统特朗普（Donald Trump；川普）27日在Truth Social发文，拒绝签署国会几乎全票通过的《2026年出口管制现代化法案》，却又不愿动用否决权，意图让法案自动成为法律。 特朗普批评这项两党罕见高度共识的立法「没有必要」、「充满敌意与侮辱性」，会严重损害美中关系，并让美国农民付出「巨大代价」。而就在几天前，特朗普还曾表示会签署这项法案。 此外，根据美媒《华尔街日报》，白宫还在耶诞假期期间私下向部分共和党议员示警，称这项法案可能让中国攻打台湾变成「无可避免」，甚至引发第三次世界大战；特朗普本人也再次把台湾晶片说成「中国（台湾！）制造」。",
      "from_body": true
     },
     {
@@ -299,13 +306,6 @@
      "from_body": true
     },
     {
-     "title": "特朗普称不会签署晶片出口管制法案「免损中美关系」",
-     "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad",
-     "published": "Mon, 28 Dec 2026 02:55:28 GMT",
-     "summary": "美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案「没有必要」，并认为它将对美中关系造成「严重损害」。 《出口管制现代化法案》（Export Controls Modernization Act）获国会一致通过。国会议员表示，这项法案将有助保障国家安全和美国科技产业。",
-     "from_body": true
-    },
-    {
      "title": "香港资料外泄事故激增，AI如何改变网络攻击？",
      "link": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad",
      "published": "Mon, 28 Dec 2026 08:43:50 GMT",
@@ -313,10 +313,31 @@
      "from_body": true
     },
     {
+     "title": "特朗普称不会签署晶片出口管制法案「免损中美关系」",
+     "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad",
+     "published": "Mon, 28 Dec 2026 02:55:28 GMT",
+     "summary": "美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案「没有必要」，并认为它将对美中关系造成「严重损害」。 《出口管制现代化法案》（Export Controls Modernization Act）获国会一致通过。国会议员表示，这项法案将有助保障国家安全和美国科技产业。",
+     "from_body": true
+    },
+    {
      "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
      "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad",
      "published": "Mon, 28 Dec 2026 00:24:56 GMT",
      "summary": "国内，国家主席习近平持续推进反腐运动，整肃深入军队及地方高层；经济方面，中国出口和高技术产业保持韧性，房地产和内需疲弱、青年就业压力仍然突出。 外交上，习近平与美国总统特朗普（Donald Trump；川普）四度会晤，中美关系在缓和与竞争之间拉锯，在关税、芯片及台湾等问题上仍存在分歧。 这一年， 前总理朱镕基逝世 、 尼泊尔-西藏发生严重泥石流 ，以及 北京「中国尊」遭小型飞机撞击 等事件，亦引发社会关注。",
+     "from_body": true
+    },
+    {
+     "title": "特朗普称美军「精准攻击」哈瓦那设施 古巴宣布断交",
+     "link": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad",
+     "published": "Mon, 28 Dec 2026 14:43:16 GMT",
+     "summary": "特朗普于美东时间星期一（12月28日）凌晨在「真相社交」（TRUTH Social）发文称：「美国军方及美国南方司令部已对古巴发动精确打击，旨在摧毁其规模庞大的攻击性无人机及导弹计划。」特朗普声称行动「彻底成功」，而如今哈瓦那已准备好与华府对话。 古共中央委员会第一书记，古巴总统米格尔·迪亚斯—卡内尔（Miguel Díaz-Canel）称有一人受伤，批评美国「诽谤」古巴；古共中央政治局委员，古巴外交部长布鲁诺·罗德里格斯·帕里利亚（Bruno Rodríguez Parrilla）宣布与美国断交。",
+     "from_body": true
+    },
+    {
+     "title": "从苏联到中国，为何看似牢不可破的强权可能比想像中脆弱？",
+     "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad",
+     "published": "Sun, 27 Dec 2026 02:05:49 GMT",
+     "summary": "过去60年我为BBC报导国际事务，如果说，这个经历教会了我一件最重要的事，那就是不要以为明天必然会和昨天一样。世界可能在毫无预警的情况下彻底改变。 举个例子。1989年11月9日星期四早上，一切看起来都十分平常。但当时受苏联控制的东德局势动荡，许多人认为，只要作出一些让步，给予民众多一点自由，问题便能解决。西德总理赫尔穆特·科尔（Helmut Kohl）深信当天不会发生甚么特别的事，因此启程访问波兰。",
      "from_body": true
     },
     {
@@ -338,27 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad",
      "published": "Mon, 28 Dec 2026 02:59:53 GMT",
      "summary": "乌克兰总统泽连斯基（Volodymyr Zelensky）表示，乌克兰首次完全使用国产巡航导弹及弹道导弹，对俄罗斯境内目标发动打击。 他补充说，这次「重要」行动的目标，是位于俄罗斯布良斯克州（Bryansk）卡拉齐夫（Karachev）的Elektrodetal工厂。该厂为俄罗斯导弹供应电子零件，距离乌克兰边境约75英里（120公里）。 俄乌双方首轮短暂停火于周五结束后，战斗随即恢复。双方此前同意进行三轮短暂停火。周日，乌克兰各地再传出造成死亡的袭击事件。",
-     "from_body": true
-    },
-    {
-     "title": "喜马拉雅山区降雪及降雨量创新高 雪崩、山体滑坡风险增加",
-     "link": "https://www.bbc.com/zhongwen/articles/cmzxxk3yw3r4o/trad",
-     "published": "Mon, 28 Dec 2026 06:19:55 GMT",
-     "summary": "印度气象官员表示，喜马拉雅山脉西部部分地区录得破纪录降雪及降雨，引发雪崩和山体滑坡（山泥倾泻），造成至少12人死亡，交通亦受到阻碍。 印控克什米尔（Indian-administered Kashmir；印控喀什米尔）部分地区近日积雪深达6至9英尺（1.8至2.7米），另有三个气象站在过去24小时录得破纪录降雨量，其中最高达126.6毫米。 根据印度气象局（India Meteorological Department）数据，今次降雪量已超过过去十年间任何一个冬季录得的总降雪量，预计降雪仍将持续。",
-     "from_body": true
-    },
-    {
-     "title": "Z世代、AI 与塔罗牌：透过聊天机器人寻求关系连结的年轻人",
-     "link": "https://www.bbc.com/zhongwen/articles/c6vgg78mx2j4o/trad",
-     "published": "Mon, 28 Dec 2026 00:25:21 GMT",
-     "summary": "Z世代（Gen Z）的人工智慧（artificial intelligence, AI；人工智能）使用者日益增加，同时对神秘学与塔罗的主流兴趣也在上升，两者之间正发生意想不到的转变。 Z世代是英国最大的 AI 使用群体——约有60%使用过 ChatGPT 等工具—— 他们用它协助学习、购物到撰写履历等各种事务 。 「我在 Instagram 看到一个迷因说，塔罗比心理治疗便宜，我觉得这几乎总结了一切，」伦敦大学金匠学院（Goldsmiths, University of London）媒体与传播讲师、塔罗与 AI 研究共同作者瓦娜·戈布洛特博士（Dr Vana Goblot）分析。",
-     "from_body": true
-    },
-    {
-     "title": "从苏联到中国，为何看似牢不可破的强权可能比想像中脆弱？",
-     "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad",
-     "published": "Sun, 27 Dec 2026 02:05:49 GMT",
-     "summary": "过去60年我为BBC报导国际事务，如果说，这个经历教会了我一件最重要的事，那就是不要以为明天必然会和昨天一样。世界可能在毫无预警的情况下彻底改变。 举个例子。1989年11月9日星期四早上，一切看起来都十分平常。但当时受苏联控制的东德局势动荡，许多人认为，只要作出一些让步，给予民众多一点自由，问题便能解决。西德总理赫尔穆特·科尔（Helmut Kohl）深信当天不会发生甚么特别的事，因此启程访问波兰。",
      "from_body": true
     }
    ]
