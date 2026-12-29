@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T06:25:03.588926+08:00",
+ "generated_at": "2026-12-29T10:35:04.134491+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -105,6 +105,13 @@
      "from_body": false
     },
     {
+     "title": "习近平变了：越来越不愿容忍不同的声音，也越来越自信",
+     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261228-%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%8F%98%E4%BA%86-%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%B8%8D%E6%84%BF%E5%AE%B9%E5%BF%8D%E4%B8%8D%E5%90%8C%E7%9A%84%E5%A3%B0%E9%9F%B3%EF%BC%8C%E4%B9%9F%E8%B6%8A%E6%9D%A5%E8%B6%8A%E8%87%AA%E4%BF%A1",
+     "published": "Mon, 28 Dec 2026 23:19:08 GMT",
+     "summary": "法国世界报周一刊出的社论，试图解释中国为什么对《沙丘3》和姆巴佩如此敏感？",
+     "from_body": false
+    },
+    {
      "title": "美国空袭古巴遭国际社会广泛谴责 中俄要求安理会召开紧急会议",
      "link": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261228-%E7%BE%8E%E5%9B%BD%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E5%9B%BD%E9%99%85%E7%A4%BE%E4%BC%9A%E5%B9%BF%E6%B3%9B%E8%B0%B4%E8%B4%A3-%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82%E5%AE%89%E7%90%86%E4%BC%9A%E5%8F%AC%E5%BC%80%E7%B4%A7%E6%80%A5%E4%BC%9A%E8%AE%AE",
      "published": "Mon, 28 Dec 2026 21:27:44 GMT",
@@ -173,13 +180,6 @@
      "published": "Mon, 28 Dec 2026 16:20:54 GMT",
      "summary": "周一，唐纳德·特朗普在其下令对古巴实施空袭数小时后，于海湖庄园举行记者会时称，多年来，古巴已成为“外国势力针对美国进行间谍活动及其他威胁性活动的基地”。",
      "from_body": false
-    },
-    {
-     "title": "美国对古巴军事行动  猪湾事件以来最直接的对抗",
-     "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261228-%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%86%9B%E4%BA%8B%E8%A1%8C%E5%8A%A8-%E7%8C%AA%E6%B9%BE%E4%BA%8B%E4%BB%B6%E4%BB%A5%E6%9D%A5%E6%9C%80%E7%9B%B4%E6%8E%A5%E7%9A%84%E5%AF%B9%E6%8A%97",
-     "published": "Mon, 28 Dec 2026 15:00:02 GMT",
-     "summary": "数周以来，美国媒体一直聚焦观察及讨论总统可能下令发动推翻古巴共产党政府的行动，在模棱两可的言论持续了一段时间后，特朗普周一（12月29号）宣布，已经对古巴发动了一次“精确打击”。",
-     "from_body": false
     }
    ]
   },
@@ -187,6 +187,27 @@
    "name": "纽约时报中文网",
    "error": null,
    "items": [
+    {
+     "title": "关于美国对古巴的军事打击，你需要了解些什么",
+     "link": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/",
+     "published": "Tue, 29 Dec 2026 09:47:42 +0800",
+     "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。 Adalberto Roque/Agence France-Presse — Getty Images 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。",
+     "from_body": false
+    },
+    {
+     "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
+     "link": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
+     "published": "Tue, 29 Dec 2026 09:14:06 +0800",
+     "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。 Kenny Holston/The New York Times 本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。",
+     "from_body": false
+    },
+    {
+     "title": "新加坡检方对Megaspeed提起刑事诉讼",
+     "link": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/",
+     "published": "Tue, 29 Dec 2026 09:07:53 +0800",
+     "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。 Danial Hakim/Associated Press 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。",
+     "from_body": false
+    },
     {
      "title": "这是梁杰财故事中让我久久无法释怀的部分",
      "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/",
@@ -249,27 +270,6 @@
      "published": "Thu, 24 Dec 2026 12:58:32 +0800",
      "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。 Kenny Holston/The New York Times",
      "from_body": false
-    },
-    {
-     "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
-     "link": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/",
-     "published": "Thu, 24 Dec 2026 12:52:53 +0800",
-     "summary": "一趟精彩的横跨美国之旅、一个在北欧度过的凉爽夏天、一次在韩国济州岛的难忘徒步……时报旅行版的记者和编辑回顾了2026年最令他们难忘的平凡和非凡之旅。 我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。",
-     "from_body": false
-    },
-    {
-     "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
-     "link": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/",
-     "published": "Thu, 24 Dec 2026 09:58:46 +0800",
-     "summary": "大馆和夫曾执行七次神风特攻队自杀任务均幸存生还，他在回忆录中写道，自己“从未真正怀揣过为日本捐躯之类的崇高念头”，他和战友们“没有一个人会自己决定去死”。 Noriko Hayashi for The New York Times 青少年时期身着制服的海军飞行员大馆和夫。",
-     "from_body": false
-    },
-    {
-     "title": "美国企业担心中国会再次切断稀土供应",
-     "link": "https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/",
-     "published": "Thu, 24 Dec 2026 09:54:27 +0800",
-     "summary": "美国国会通过收紧芯片出口的法案，让美中之间脆弱的贸易休战面临考验。北京威胁若该法案正式成为法律将“予以反制”，一些美国企业担忧中国可能会再次切断稀土供应。 Maxim Shemetov/Reuters 中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。",
-     "from_body": false
     }
    ]
   },
@@ -285,17 +285,24 @@
      "from_body": true
     },
     {
+     "title": "美国对古巴策动「精准打击」后 会发生甚么事？",
+     "link": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad",
+     "published": "Tue, 29 Dec 2026 00:26:45 GMT",
+     "summary": "唐纳德·特朗普（Donald Trump；川普）总统表示， 美国已对古巴实施了「精确打击」 ，摧毁了位于哈瓦那港的一处军事设施和一座海军造船厂。 特朗普在「真实社交」（Truth Social）平台上发文警告称，如果古巴采取报复行动，美国将以「更强大、更严厉的攻击」予以回击。 国务卿马可·卢比奥（Marco Rubio，鲁比奥／鲁比欧）——一位父母来自古巴的强硬派人士——在社交平台X上表示，此次打击的目标是「危险的无人机项目」，该项目对美国国家安全构成了威胁。",
+     "from_body": true
+    },
+    {
+     "title": "2026台湾回顾：安全压力持续、AI带动经济、九合一选举",
+     "link": "https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad",
+     "published": "Tue, 29 Dec 2026 00:27:11 GMT",
+     "summary": "这一年，中国未公布举行大型围台军演，但持续透过灰色地带行动对台施压。台湾则持续强化防卫准备，并首次实施行动网路降速演练。 尽管两岸关系持续面临安全风险，沟通管道受限，台湾经济在AI（人工智慧；人工智能）及半导体需求带动下，迎来近半世纪罕见的高速成长。 台湾国防部报告指出，今年中国军机绕台架次明显减少，军舰活动也略有下降，但海警船及公务船活动增加，范围延伸至台湾东部海域，呈现向西太平洋扩张的趋势。 5月底，日本与菲律宾启动专属经济区（EEZ）及大陆礁层划界谈判后， 中国海警以「执法巡查」名义进入台湾东部海域 ，并宣称相关行动将「常态化」。8月， 疑似中国海上民兵的渔船也首次被发现在当地活动 。",
+     "from_body": true
+    },
+    {
      "title": "特朗普称不会签署晶片出口管制法案「免损中美关系」",
      "link": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad",
      "published": "Mon, 28 Dec 2026 02:55:28 GMT",
      "summary": "美国总统唐纳德·特朗普（Donald Trump；川普）表示，他不会签署一项将进一步收紧人工智能（artificial intelligence, AI；人工智慧）晶片（芯片）出口限制的法案，称这项法案「没有必要」，并认为它将对美中关系造成「严重损害」。 《出口管制现代化法案》（Export Controls Modernization Act）获国会一致通过。国会议员表示，这项法案将有助保障国家安全和美国科技产业。",
-     "from_body": true
-    },
-    {
-     "title": "Nvidia 晶片丑闻：新加坡率先起诉 Megaspeed",
-     "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad",
-     "published": "Mon, 28 Dec 2026 04:43:25 GMT",
-     "summary": "新加坡已对科技公司超速国际（Megaspeed）提出刑事起诉。该公司正处于 Nvidia（辉达／英伟达） 丑闻持续发酵的风暴中心。 Megaspeed 原本是一家总部设于新加坡、鲜为人知的公司，直到今年10月，Nvidia 行政总裁黄仁勋（Jensen Huang）被揭发曾与 Megaspeed 一名前高层有婚外情，而该名前高层被怀疑是中国政府的间谍。 星期一（12月28日），Megaspeed 被控两项违反打击洗钱法律的罪名，使新加坡成为全球首个对该公司提出起诉的国家。",
      "from_body": true
     },
     {
@@ -306,17 +313,24 @@
      "from_body": true
     },
     {
-     "title": "可捏可挤又抢手：软胶玩具为何成为2026年热潮？",
-     "link": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad",
-     "published": "Mon, 28 Dec 2026 08:28:49 GMT",
-     "summary": "去年夏天，当丽贝卡·柯林斯（Rebecca Collins）五岁的女儿艾拉（Ella）首次提起软胶玩具（Squishies，又称「捏捏乐」，即按压后慢回弹的柔软纾压玩具）时，她完全不明白这些玩具有甚么值得大惊小怪。 在英国eBay平台，今年首九个月以「squishy toys」（软胶玩具）为搜寻词售出的商品数量，较2025年同期增长超过3,700%。在全球范围内，平台上软胶玩具品牌NeeDoh的产品销量更增长超过9,400%。",
-     "from_body": true
-    },
-    {
      "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
      "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad",
      "published": "Mon, 28 Dec 2026 00:24:56 GMT",
      "summary": "国内，国家主席习近平持续推进反腐运动，整肃深入军队及地方高层；经济方面，中国出口和高技术产业保持韧性，房地产和内需疲弱、青年就业压力仍然突出。 外交上，习近平与美国总统特朗普（Donald Trump；川普）四度会晤，中美关系在缓和与竞争之间拉锯，在关税、芯片及台湾等问题上仍存在分歧。 这一年， 前总理朱镕基逝世 、 尼泊尔-西藏发生严重泥石流 ，以及 北京「中国尊」遭小型飞机撞击 等事件，亦引发社会关注。",
+     "from_body": true
+    },
+    {
+     "title": "Nvidia 晶片丑闻：新加坡率先起诉 Megaspeed",
+     "link": "https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad",
+     "published": "Mon, 28 Dec 2026 04:43:25 GMT",
+     "summary": "新加坡已对科技公司超速国际（Megaspeed）提出刑事起诉。该公司正处于 Nvidia（辉达／英伟达） 丑闻持续发酵的风暴中心。 Megaspeed 原本是一家总部设于新加坡、鲜为人知的公司，直到今年10月，Nvidia 行政总裁黄仁勋（Jensen Huang）被揭发曾与 Megaspeed 一名前高层有婚外情，而该名前高层被怀疑是中国政府的间谍。 星期一（12月28日），Megaspeed 被控两项违反打击洗钱法律的罪名，使新加坡成为全球首个对该公司提出起诉的国家。",
+     "from_body": true
+    },
+    {
+     "title": "可捏可挤又抢手：软胶玩具为何成为2026年热潮？",
+     "link": "https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad",
+     "published": "Mon, 28 Dec 2026 08:28:49 GMT",
+     "summary": "去年夏天，当丽贝卡·柯林斯（Rebecca Collins）五岁的女儿艾拉（Ella）首次提起软胶玩具（Squishies，又称「捏捏乐」，即按压后慢回弹的柔软纾压玩具）时，她完全不明白这些玩具有甚么值得大惊小怪。 在英国eBay平台，今年首九个月以「squishy toys」（软胶玩具）为搜寻词售出的商品数量，较2025年同期增长超过3,700%。在全球范围内，平台上软胶玩具品牌NeeDoh的产品销量更增长超过9,400%。",
      "from_body": true
     },
     {
@@ -345,20 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad",
      "published": "Sun, 27 Dec 2026 02:05:49 GMT",
      "summary": "过去60年我为BBC报导国际事务，如果说，这个经历教会了我一件最重要的事，那就是不要以为明天必然会和昨天一样。世界可能在毫无预警的情况下彻底改变。 举个例子。1989年11月9日星期四早上，一切看起来都十分平常。但当时受苏联控制的东德局势动荡，许多人认为，只要作出一些让步，给予民众多一点自由，问题便能解决。西德总理赫尔穆特·科尔（Helmut Kohl）深信当天不会发生甚么特别的事，因此启程访问波兰。",
-     "from_body": true
-    },
-    {
-     "title": "游客谈「海参崴是中国领土」遭俄罚款：一座城市的历史与现实",
-     "link": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad",
-     "published": "Fri, 25 Dec 2026 10:08:52 GMT",
-     "summary": "一名中国游客在俄罗斯远东城市符拉迪沃斯托克（Vladivostok；中国旧称「海参崴」）旅游期间，因在微信发布涉及当地历史领土归属的影片，被俄罗斯法院以「煽动仇恨」为由，罚款1万卢布（122美元；803元人民币；4,006元新台币）。 据俄罗斯财经报章《生意人报》（Kommersant）及远东地方媒体PrimaMedia报道，这名来自中国黑龙江省的男子，俄文姓名音译为范金宇（Фань Цзиньюй，中文姓名未获确认），在微信发布影片，将俄罗斯远东地区称为「历史上的中国领土」。",
-     "from_body": true
-    },
-    {
-     "title": "韩国料理风靡全球，为何本土餐厅却难以为继？",
-     "link": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad",
-     "published": "Sun, 27 Dec 2026 03:19:38 GMT",
-     "summary": "当李有利（Lee Yu-ree，音译）从姨母手中接过一家经营了43年、主打传统韩式定食的餐厅时，她欣然迎接挑战，希望延续家族的传统。 「所有人都劝我不要做韩国料理。」她在位于首尔市中心的「银盛韩定食」（Eunseong Hanjeongsik）接受BBC采访时说。餐厅内挂满画作和签名，还摆放着一个乌龟标本。 她说，问题接踵而至。每当乌克兰遭到导弹袭击，或霍尔木兹海峡有船只遭到轰炸，经营成本便会飙升，而且似乎再也没有降下来。过去四年，米价上涨近20%，海苔价格更飙升逾40%。",
      "from_body": true
     }
    ]
