@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T08:25:05.461565+08:00",
+ "generated_at": "2026-12-31T12:35:06.601161+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -188,6 +188,20 @@
    "error": null,
    "items": [
     {
+     "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
+     "link": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/",
+     "published": "Thu, 31 Dec 2026 10:47:41 +0800",
+     "summary": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。 Andrew Mangum for The New York Times 威凯平和而德律师事务所代理全球一些最知名的人物和企业。",
+     "from_body": false
+    },
+    {
+     "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
+     "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/",
+     "published": "Thu, 31 Dec 2026 08:37:16 +0800",
+     "summary": "Maggie Haberman、Jonathan Swan、Julian E. Barnes和Cecilia Kang自华盛顿，傅才德(Michael Forsythe)自纽约对本文有报道贡献。Li You自首尔对本文有研究贡献。 孟建国( Paul Mozur )是时报全球科技记者，常驻台北。此前，他自香港、上海和首尔报道亚洲科技与政治的交叉议题。 Tripp Mickle 报道英伟达、谷歌和苹果等全球最大的科技公司。他也报道整个科技行业的趋势，包括裁员、生成式AI和机器人出租车等。",
+     "from_body": true
+    },
+    {
      "title": "打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾",
      "link": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/",
      "published": "Wed, 30 Dec 2026 01:24:23 +0800",
@@ -256,20 +270,6 @@
      "published": "Tue, 29 Dec 2026 09:07:53 +0800",
      "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。 Danial Hakim/Associated Press 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。",
      "from_body": false
-    },
-    {
-     "title": "这是梁杰财故事中让我久久无法释怀的部分",
-     "link": "https://cn.nytimes.com/opinion/20261224/liang-jiecai-jacky-language/",
-     "published": "Mon, 28 Dec 2026 08:53:32 +0800",
-     "summary": "语言隔阂塑造着我们看待彼此的方式。用第二语言英语生活的梁杰财在生命的最后时刻是否曾说过什么？他的话又是否会有人愿意倾听？ Charly Triballeau/Agence France-Presse — Getty Images",
-     "from_body": false
-    },
-    {
-     "title": "特朗普称美国已对古巴发动军事打击",
-     "link": "https://cn.nytimes.com/world/20261228/heres-the-latest/",
-     "published": "Mon, 28 Dec 2026 04:11:45 +0800",
-     "summary": "特朗普称美军摧毁了哈瓦那一处军事设施和海军造船厂。他还警告古巴，若进行报复，美军将发动进一步袭击。这是特朗普政府推翻古巴共产主义政权行动的一次重大升级。 Norlys Perez/Reuters 本月早些时候，古巴和美国国旗在哈瓦那的美国大使馆附近飘扬。",
-     "from_body": false
     }
    ]
   },
@@ -278,10 +278,10 @@
    "error": null,
    "items": [
     {
-     "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
-     "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad",
-     "published": "Wed, 30 Dec 2026 09:24:05 GMT",
-     "summary": "中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的「鸿茅药酒」而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇 于微博上发文 ，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被讨论。 鸿茅药酒的网站于谭秦东离世后疑被入侵， 以四种语言指控 鸿茅药酒及内蒙凉城公安，「一个医生被你们合伙毁掉」。 据中国媒体报导 ，鸿茅多个线上商店曾把产品短暂下架。",
+     "title": "《沙丘3》中国首映礼取消后获准上映",
+     "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad",
+     "published": "Thu, 31 Dec 2026 02:25:00 GMT",
+     "summary": "尽管好莱坞（Hollywood；荷里活）电影《沙丘：第三部》（Dune: Part Three）在中国的首映礼及优先场放映被取消，但电影仍将按计划在中国上映。 据报，放映活动被取消与电影服装设计师的言论有关。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麦菲·查洛美）穿著的一套服装，其设计灵感来自西藏流亡精神领袖达赖喇嘛。 电影原定于12月21日在中国举行首映礼，导演丹尼斯·维伦纽瓦（Denis Villeneuve；丹尼·维勒纳夫／丹尼斯·维尔诺夫）亦计划出席，但活动在举行前数天被取消。",
      "from_body": true
     },
     {
@@ -292,24 +292,31 @@
      "from_body": true
     },
     {
-     "title": "美国轰炸古巴如何影响中国在拉美战略部署？",
-     "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad",
-     "published": "Wed, 30 Dec 2026 01:53:25 GMT",
-     "summary": "美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动「精准打击」，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在中美之间的选择，甚至影响台海局势？",
+     "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
+     "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad",
+     "published": "Wed, 30 Dec 2026 09:24:05 GMT",
+     "summary": "中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的「鸿茅药酒」而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇 于微博上发文 ，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被讨论。 鸿茅药酒的网站于谭秦东离世后疑被入侵， 以四种语言指控 鸿茅药酒及内蒙凉城公安，「一个医生被你们合伙毁掉」。 据中国媒体报导 ，鸿茅多个线上商店曾把产品短暂下架。",
      "from_body": true
     },
     {
-     "title": "「极度失望」还是「充满期待」：美国民众如何看待轰炸古巴？",
-     "link": "https://www.bbc.com/zhongwen/articles/ck4ggpy2zp71o/trad",
-     "published": "Wed, 30 Dec 2026 10:13:04 GMT",
-     "summary": "美国总统唐纳德·特朗普（Donald Trump；川普）对位于加勒比海、与美国南方相邻的古巴发动军事打击，引发美国民众不同看法。 这名共和党支持者对特朗普今年稍早联手以色列攻击伊朗，原本就五味杂陈。如今美国对古巴采取军事行动，让他更加质疑美国在国际舞台上应扮演的角色。 就我所知，总统是在单方面采取行动，而且他已经不只一次这么做。我们仍深陷尚未解决的伊朗冲突。不管你想怎么称呼它，那就是一场战争。坦白说，与这次对古巴采取行动相比，我们当初对伊朗动武，至少还有多出一百倍、可以明确证实的理由。",
+     "title": "Gucci母公司老板为「把大户当挤乳牛般榨取」言论道歉",
+     "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad",
+     "published": "Thu, 31 Dec 2026 03:56:48 GMT",
+     "summary": "本周在社群媒体上分享的影片显示，开云集团（Kering，也拥有时装品牌巴黎世家与圣罗兰）大老板卢卡·德梅奥（Luca de Meo）于12月4日在一场内部古驰会议上发表这些言论。 对此，德梅奥在周三一份声明中表示，他对部分言论「真的很抱歉」，并补充：「我们当时在进行艰难的对话，因为古驰正处于困难时期，但那天我说得太过火了。」他又解释，公司「经常把最忠诚的客户视为理所当然，回报太少」。 德梅奥的声明写道：「我的一些话，特别是关于我们的客户和团队，是错误的。我为什此道歉。我对此真的深感歉意」。他补充道：「我关于客户的那番话，本意是对我们自身的批评。」",
      "from_body": true
     },
     {
-     "title": "美国突袭委内瑞拉经验为何难以沿用到古巴？",
-     "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad",
-     "published": "Wed, 30 Dec 2026 08:37:24 GMT",
-     "summary": "在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例如两次攻击都发生在清晨，美国事前在加勒比海大规模部署军力，并有报导称领导人曾获提供流亡土耳其的机会。 轰击后的新闻发布会上，美国国务卿马可·卢比奥（Marco Rubio，鲁比奥／鲁比欧）表示：「距离我们海岸90英里（145公里）处存在一个反美极权政权，本身就对美国构成国家安全风险。」",
+     "title": "2027年，人类距离世界末日有多远？",
+     "link": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad",
+     "published": "Thu, 31 Dec 2026 00:23:33 GMT",
+     "summary": "9月，人工智能（AI）研究员雅各布·科克森（Jacob Coxon）辞去聊天机器人Claude开发商、AI巨头Anthropic的职务，成为新闻焦点。 Anthropic的顶尖安全研究员埃文·休宾格（Evan Hubinger）表示，未来十年内，AI「可能杀死全人类」的机率超过10%。 本月较早时候，微软总裁布拉德·史密斯（Brad Smith）警告，如如果不采取措施防范AI带来的安全风险，可能会发生「真正的灾难」。他说：「如果我们采取的措施仍然不足，恐怕留给我们的时间已经不多了。」",
+     "from_body": true
+    },
+    {
+     "title": "从壮观日食到倒下的机械人运动员：2026年15张最震撼的影像",
+     "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad",
+     "published": "Thu, 31 Dec 2026 00:23:38 GMT",
+     "summary": "面对远方灾难，两人看似悠然自得的姿态，令人联想到18世纪末曾风靡一时的维苏威火山（Vesuvius）画作，例如迈克尔·伍特基（Michael Wutky）约于1780年创作的 《从那不勒斯湾眺望维苏威火山爆发》（The Eruption of Vesuvius Seen Across the Gulf of Naples） 。 今年夏天， 北京世界人形机器人运动会 的一张照片中，一个躺在蓝色帆布担架上的人形机械人，似乎展现出超越其机械零件总和的意义。",
      "from_body": true
     },
     {
@@ -334,31 +341,24 @@
      "from_body": true
     },
     {
-     "title": "中俄在联合国谴责美国空袭古巴，美方为行动辩护",
-     "link": "https://www.bbc.com/zhongwen/articles/cmvggezz7wn5o/trad",
-     "published": "Wed, 30 Dec 2026 04:14:16 GMT",
-     "summary": "俄罗斯在联合国安理会紧急会议上表示，美国周一对哈瓦那（Havana；夏湾拿）一座造船厂发动的袭击「完全没有根据，并且违反国际法」，并强调有关行动「没有任何正当理由」。 但美国常驻联合国大使迈克·华尔兹（Mike Waltz，沃尔兹、沃尔茨）表示，空袭旨在保护美国领土及国际航道，美方不会容许古巴「就在我们海岸附近」研发「单程自杀式无人机」。 周一，美国总统特朗普（Donald Trump；川普）宣布，美军对哈瓦那一座造船厂发动「精准打击」，指控古巴在该处「秘密制造、研发及测试」可能威胁美国及其利益的武器。",
+     "title": "跨年烟火为何如此缤纷？揭开绚丽色彩背后的化学原理",
+     "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad",
+     "published": "Thu, 31 Dec 2026 00:23:43 GMT",
+     "summary": "英国克兰菲尔德大学（Cranfield University）国防化学教授杰姬·阿哈万（Prof Jackie Akhavan）在BBC播客节目《Curious Cases》中表示：「当你施加某种启动因素，例如热、光或火花，化学反应就会开始。」 烟火升空时，延时引信会持续燃烧。理想情况下，当烟火升至最高点时，引信会点燃中央少量的爆炸药，进而引燃星体，并使其向外散开，形成我们从地面看到的图案。 烟火公司 Titanium Fireworks 总监达里尔·弗莱明（Darryl Fleming）曾负责伦敦跨年烟火表演，以及2012年奥运与帕运典礼的烟火设计。",
      "from_body": true
     },
     {
-     "title": "特朗普选择有限度空袭古巴，但下一步行动仍不明朗",
-     "link": "https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad",
-     "published": "Tue, 29 Dec 2026 08:16:03 GMT",
-     "summary": "美国总统特朗普（Donald Trump；川普）在夜间对古巴发动空袭，再次押注军事力量，相信自己可以借此迫使对方服从其意愿。 但目前仍不清楚特朗普究竟希望在古巴达成甚么目标；而他为这次攻击提出的理据可能比他对伊朗开战时更难说服心存疑虑的美国民众。 特朗普周一（12月28日）以国家安全为理由为空袭辩护。他声称，古巴正在研发无人机和导弹，对美国构成「全新而致命的威胁」。 特朗普在佛罗里达州海湖庄园（Mar-a-Lago, Florida）向记者表示，这次空袭是施压行动的第一阶段，目的是建立一个「自由」的古巴。他同时警告，如果古巴作出报复，美国可能会进一步升级行动。",
+     "title": "美国轰炸古巴如何影响中国在拉美战略部署？",
+     "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad",
+     "published": "Wed, 30 Dec 2026 01:53:25 GMT",
+     "summary": "美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动「精准打击」，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在中美之间的选择，甚至影响台海局势？",
      "from_body": true
     },
     {
-     "title": "教宗良十四世迎来华北松狮犬进驻梵蒂冈",
-     "link": "https://www.bbc.com/zhongwen/articles/c9p88v0k23neo/trad",
-     "published": "Wed, 30 Dec 2026 06:54:00 GMT",
-     "summary": "圣座（The Holy See）的新闻网站表示，希望澄清「多篇不准确的报导」以及并非麦克斯真实照片的图片，并指出这头幼犬并非教宗的私人宠物，也没有违反梵蒂冈长期禁止饲养宠物的规定。 根据教宗保禄六世（Pope Paul VI）于1976年颁布的规定，宗座宫殿及梵蒂冈其他物业均禁止饲养狗只和其他家养动物。 良十四世教宗同意让府邸成员饲养这头幼犬，包括五名修女和两名私人秘书。梵蒂冈新闻网称，这项安排旨在培养「家庭感」，让府邸成员共同分享「照顾宠物的喜悦与责任」。",
-     "from_body": true
-    },
-    {
-     "title": "音乐剧《汉密尔顿》中国巡演未获批，谈推翻专制成禁忌？",
-     "link": "https://www.bbc.com/zhongwen/articles/c3lyyde0qg17o/trad",
-     "published": "Wed, 30 Dec 2026 06:59:20 GMT",
-     "summary": "纽约百老汇（Broadway）知名音乐剧《汉密尔顿》（Hamilton；汉弥尔顿／咸美顿）正在全球巡演，原计划明年赴中国北京、上海、香港等城市，但剧组日前宣布中国大陆演出未获批，香港档期亦被取消。当局未有告知原因。 剧组公关向BBC中文确认有关消息。制作人杰佛瑞·塞勒（Jeffrey Seller）发声明指，巡演计划中「有相当大的一部分」围绕中国场次规划，对无法成行感到「非常遗憾」。 《汉密尔顿》讲述美国革命建国史，曾获中国官方媒体形容为「我们这一代最好的音乐剧」。BBC中文向原订租出剧场的香港西九文化区管理局查询撤回档期原因，获回复「不评论个别节目或个案」。",
+     "title": "美国突袭委内瑞拉经验为何难以沿用到古巴？",
+     "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad",
+     "published": "Wed, 30 Dec 2026 08:37:24 GMT",
+     "summary": "在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例如两次攻击都发生在清晨，美国事前在加勒比海大规模部署军力，并有报导称领导人曾获提供流亡土耳其的机会。 轰击后的新闻发布会上，美国国务卿马可·卢比奥（Marco Rubio，鲁比奥／鲁比欧）表示：「距离我们海岸90英里（145公里）处存在一个反美极权政权，本身就对美国构成国家安全风险。」",
      "from_body": true
     }
    ]
