@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:35:06.601161+08:00",
+ "generated_at": "2026-12-31T16:45:05.001568+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -7,6 +7,13 @@
    "name": "德国之声中文",
    "error": null,
    "items": [
+    {
+     "title": "中国公布《反间谍法实施条例》 纳入AI与无人机",
+     "link": "https://www.dw.com/zh/中國公布《反間諜法實施條例》-納入ai與無人機/a-80324205?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2026-12-31T08:40:00Z",
+     "summary": "中国自2023年实施新版《反间谍法》，「间谍行为」的定义较2014年的旧版更为扩大；如今又推出《反间谍法实施条例》，首次包含使用AI、无人机且被视为「危害国安」的情况。人权团体担忧，「危害国安」的范围恐怕遭过度扩张。",
+     "from_body": false
+    },
     {
      "title": "蒙古11岁男童坐床成藏传佛教领袖 转世灵童由谁说了算？",
      "link": "https://www.dw.com/zh/蒙古11岁男童坐床成藏传佛教领袖-转世灵童由谁说了算？/a-80322090?maca=chi-rss-chi-all-1127-rdf",
@@ -83,13 +90,6 @@
      "published": "2026-12-29T14:18:00Z",
      "summary": "美军空袭哈瓦那，让深陷数十年来最严重危机的古巴经济雪上加霜。古巴政府预计，今年经济将萎缩12%，近四分之三的酒店已经关闭。美国的燃料封锁加剧了长期积弊，停电、缺药和物价飞涨成为日常。经济学家警告，没有立竿见影的解决办法。",
      "from_body": false
-    },
-    {
-     "title": "古巴「直接威胁」美国国安？川普空袭理由遭质疑",
-     "link": "https://www.dw.com/zh/古巴「直接威脅」美國國安？川普空襲理由遭質疑/a-80311534?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-29T08:08:00Z",
-     "summary": "继先前对委内瑞拉、伊朗等国发动攻击，川普政府如今空袭古巴，声称这是因古巴在研发先进无人机，对美国构成「直接威胁」。然而，许多专家都怀疑这种说法；亦有分析认为，川普实际上是发动了一场针对古巴政权的「心理战」。",
-     "from_body": false
     }
    ]
   },
@@ -97,6 +97,20 @@
    "name": "法国国际广播电台中文",
    "error": null,
    "items": [
+    {
+     "title": "专家警告特朗普空袭古巴恐被北京用来合理化对台施压",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E4%B8%93%E5%AE%B6%E8%AD%A6%E5%91%8A%E7%89%B9%E6%9C%97%E6%99%AE%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E6%81%90%E8%A2%AB%E5%8C%97%E4%BA%AC%E7%94%A8%E6%9D%A5%E5%90%88%E7%90%86%E5%8C%96%E5%AF%B9%E5%8F%B0%E6%96%BD%E5%8E%8B",
+     "published": "Thu, 31 Dec 2026 08:34:28 GMT",
+     "summary": "专家警告美国对古巴采取军事行动，可能让中国找到合理化武力犯台的借口。美国议员在空袭前就警告，美国对古巴动武，等于给中国国家主席习近平一张「进军台湾的许可证」。",
+     "from_body": false
+    },
+    {
+     "title": "港府称与缅甸加强打击电骗 惟「黑工」命案揭电骗网络在港活跃多年却未被发现",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20261231-%E6%B8%AF%E5%BA%9C%E7%A7%B0%E4%B8%8E%E7%BC%85%E7%94%B8%E5%8A%A0%E5%BC%BA%E6%89%93%E5%87%BB%E7%94%B5%E9%AA%97-%E6%83%9F-%E9%BB%91%E5%B7%A5-%E5%91%BD%E6%A1%88%E6%8F%AD%E7%94%B5%E9%AA%97%E7%BD%91%E7%BB%9C%E5%9C%A8%E6%B8%AF%E6%B4%BB%E8%B7%83%E5%A4%9A%E5%B9%B4%E5%8D%B4%E6%9C%AA%E8%A2%AB%E5%8F%91%E7%8E%B0",
+     "published": "Thu, 31 Dec 2026 08:25:46 GMT",
+     "summary": "在港府提出加强港缅两地打击跨境诈骗的执法合作之际，飞鹅山非法劳工致命事故，却进一步揭露疑与东南亚诈骗园区有关联的商业网络，早已在香港活跃多年。涉事商人在港购入大量物业，关联企业与香港的洗黑钱案件及加密货币骗案亦有联系，被捕商人与香港政商界的合作关系也陆续曝光，引起外界关注港府打击跨境诈骗及追查相关资金流向的成效。",
+     "from_body": false
+    },
     {
      "title": "华为法国崭新工厂挂牌出售，中国汽车制造商的日子很不好过",
      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261230-%E5%8D%8E%E4%B8%BA%E6%B3%95%E5%9B%BD%E5%B4%AD%E6%96%B0%E5%B7%A5%E5%8E%82%E6%8C%82%E7%89%8C%E5%87%BA%E5%94%AE%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%88%B6%E9%80%A0%E5%95%86%E7%9A%84%E6%97%A5%E5%AD%90%E5%BE%88%E4%B8%8D%E5%A5%BD%E8%BF%87",
@@ -166,20 +180,6 @@
      "published": "Wed, 30 Dec 2026 19:04:50 GMT",
      "summary": "继Meta四个月前达成历史性和解协议后，Snapchat周三也同意限制美国青少年使用其应用程序，并支付约3.5亿美元和解金。与此同时，全球越来越多国家开始限制未成年人使用社交媒体。",
      "from_body": false
-    },
-    {
-     "title": "法国气象局警告冬季风暴来袭，新年期间多地将遭遇强风和降水，铁路交通受阻",
-     "link": "https://www.rfi.fr/cn/%E7%94%9F%E6%80%81/20261230-%E6%B3%95%E5%9B%BD%E6%B0%94%E8%B1%A1%E5%B1%80%E8%AD%A6%E5%91%8A%E5%86%AC%E5%AD%A3%E9%A3%8E%E6%9A%B4%E6%9D%A5%E8%A2%AD%EF%BC%8C%E6%96%B0%E5%B9%B4%E6%9C%9F%E9%97%B4%E5%A4%9A%E5%9C%B0%E5%B0%86%E9%81%AD%E9%81%87%E5%BC%BA%E9%A3%8E%E5%92%8C%E9%99%8D%E6%B0%B4%EF%BC%8C%E9%93%81%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%8F%97%E9%98%BB",
-     "published": "Wed, 30 Dec 2026 18:20:25 GMT",
-     "summary": "法国气象局周三（12月30日）警告称，风暴“埃里克”（Eric）将至，预计本周五，法国多地将遭遇强风和降水天气，导致部分列车停运，多地传统的新年冬泳活动也被迫取消。",
-     "from_body": false
-    },
-    {
-     "title": "因将古驰顶级客户比作“可不断挤奶的奶牛”，开云集团CEO公开道歉",
-     "link": "https://www.rfi.fr/cn/%E7%A4%BE%E4%BC%9A/20261230-%E5%9B%A0%E5%B0%86%E5%8F%A4%E9%A9%B0%E9%A1%B6%E7%BA%A7%E5%AE%A2%E6%88%B7%E6%AF%94%E4%BD%9C-%E5%8F%AF%E4%B8%8D%E6%96%AD%E6%8C%A4%E5%A5%B6%E7%9A%84%E5%A5%B6%E7%89%9B-%EF%BC%8C%E5%BC%80%E4%BA%91%E9%9B%86%E5%9B%A2ceo%E5%85%AC%E5%BC%80%E9%81%93%E6%AD%89",
-     "published": "Wed, 30 Dec 2026 20:02:53 GMT",
-     "summary": "法国奢侈品集团开云（Kering）首席执行官卢卡·德梅奥（Luca de Meo）周三就此前将古驰（Gucci）最富有的客户称为“疯子”，并称可以像“挤奶牛一样”从他们身上榨取利润的言论公开道歉。据金融时报此前的报道，今年以来，由于中国消费者支出疲软以及人工智能驱动的股市波动抑制了对高端鞋包的需求，欧洲顶级奢侈品集团的市值已蒸发约 2500 亿欧元，其中就包括古驰的母公司开运集团。",
-     "from_body": false
     }
    ]
   },
@@ -187,6 +187,20 @@
    "name": "纽约时报中文网",
    "error": null,
    "items": [
+    {
+     "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
+     "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/",
+     "published": "Thu, 31 Dec 2026 01:50:34 +0800",
+     "summary": "Xinyun Wu自台北、Kalley Huang自旧金山、Aaron Krolik和Michael S. Schmidt自纽约对本文有报道贡献。 孟建国( Paul Mozur )是时报全球科技记者，常驻台北。此前，他自香港、上海和首尔报道亚洲科技与政治的交叉议题。 Tripp Mickle 报道英伟达、谷歌和苹果等全球最大的科技公司。他也报道整个科技行业的趋势，包括裁员、生成式AI和机器人出租车等。",
+     "from_body": true
+    },
+    {
+     "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+     "link": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/",
+     "published": "Thu, 31 Dec 2026 12:54:09 +0800",
+     "summary": "知情人士透露，马斯克旗下SpaceX的工程师曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。Anthropic察觉此事后，SpaceX和特斯拉员工都失去了访问权限。 Jason Henry for The New York Times 利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。",
+     "from_body": false
+    },
     {
      "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
      "link": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/",
@@ -256,20 +270,6 @@
      "published": "Tue, 29 Dec 2026 11:07:53 +0800",
      "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。 Yamil Lage/Agence France-Presse — Getty Images 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。",
      "from_body": false
-    },
-    {
-     "title": "特朗普将台湾表述为中国一部分，台湾称其言论“错误”",
-     "link": "https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/",
-     "published": "Tue, 29 Dec 2026 09:14:06 +0800",
-     "summary": "特朗普在谈及芯片法案时将台湾表述为中国的一部分，台湾外交部予以驳斥，称台湾和北京“互不隶属”，并表示特朗普的言论无助于台北与华盛顿之间的合作。 Kenny Holston/The New York Times 本月早些时候，中国领导人习近平与特朗普总统举行会晤。分析人士指出，尽管中美两国在争夺技术霸权，但双方仍试图避免爆发全面经济战。",
-     "from_body": false
-    },
-    {
-     "title": "新加坡检方对Megaspeed提起刑事诉讼",
-     "link": "https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/",
-     "published": "Tue, 29 Dec 2026 09:07:53 +0800",
-     "summary": "检方指控Megaspeed与另一家公司合谋“非法转移”装有英伟达芯片的服务器，涉案金额超1.6亿美元。此举标志着新加坡在打击美国技术转移方面的行动显著升级。 Danial Hakim/Associated Press 周一，新加坡国家法院，摄于涉及Megaspeed的一场听证会召开之前。",
-     "from_body": false
     }
    ]
   },
@@ -277,6 +277,27 @@
    "name": "BBC 中文",
    "error": null,
    "items": [
+    {
+     "title": "特朗普签署法律禁止中国电动车进口美国15年",
+     "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad",
+     "published": "Thu, 31 Dec 2026 07:27:38 GMT",
+     "summary": "白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。 尽管美国现有对中国汽车征收的高额关税已实际上阻止中国汽车进入美国市场，但国会议员仍对国家安全和就业问题表示担忧，因此推出这项措施。 针对汽车进口的法案名为《联网汽车安全法》（Connected Vehicle Security Act），获共和党和民主党共同支持，并于12月17日在国会获得通过。",
+     "from_body": true
+    },
+    {
+     "title": "美国领导层如何解释对古巴的空袭？",
+     "link": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad",
+     "published": "Thu, 31 Dec 2026 06:02:32 GMT",
+     "summary": "美国总统特朗普（Donald Trump；川普）表示，美军周一（12月28日）对古巴发动「精确攻击」，摧毁了位于首都哈瓦那的军事设施及海军造船厂。 美国官员就袭击这个岛国提出了多项理由，而古巴总统米格尔·迪亚斯—卡内尔（Miguel Díaz-Canel）则称，这些空袭「完全没有正当理由」，联合国秘书长古特雷斯（António Guterres）表示，空袭违反国际法。 特朗普周一早上在「真相社交」（TRUTH Social）发文，宣布美国对古巴发动袭击，形容行动取得全面成功，并补充所有被锁定为目标的「攻击性武器—数量相当多—已被消除并销毁。」。",
+     "from_body": true
+    },
+    {
+     "title": "泄露录音称人类「愚蠢」并使用侮辱性言辞   Meta AI 主管致歉",
+     "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad",
+     "published": "Thu, 31 Dec 2026 05:41:10 GMT",
+     "summary": "Meta首席人工智能官汪滔（Alexandr Wang）因一段外泄露录音道歉。他在录音中称人类「愚蠢」，并使用了针对人类智力的冒犯性侮辱言辞。 汪滔在会议中还暗示，AI（Artifical Intelligence；人工智能；人工智慧）可能在商业上超越人类，改变财富分配方式。 消息曝光后，这位AI主管在社交平台X上为自己的语言道歉，称自己「完全愚蠢」且「错误」。在对此，Meta在发给BBC的声明中称，汪滔表示他是被要求「探索关于AI未来的挑衅性情景」，会议中被摘录的发言「显然被断章取义」。",
+     "from_body": true
+    },
     {
      "title": "《沙丘3》中国首映礼取消后获准上映",
      "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad",
@@ -299,13 +320,6 @@
      "from_body": true
     },
     {
-     "title": "Gucci母公司老板为「把大户当挤乳牛般榨取」言论道歉",
-     "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad",
-     "published": "Thu, 31 Dec 2026 03:56:48 GMT",
-     "summary": "本周在社群媒体上分享的影片显示，开云集团（Kering，也拥有时装品牌巴黎世家与圣罗兰）大老板卢卡·德梅奥（Luca de Meo）于12月4日在一场内部古驰会议上发表这些言论。 对此，德梅奥在周三一份声明中表示，他对部分言论「真的很抱歉」，并补充：「我们当时在进行艰难的对话，因为古驰正处于困难时期，但那天我说得太过火了。」他又解释，公司「经常把最忠诚的客户视为理所当然，回报太少」。 德梅奥的声明写道：「我的一些话，特别是关于我们的客户和团队，是错误的。我为什此道歉。我对此真的深感歉意」。他补充道：「我关于客户的那番话，本意是对我们自身的批评。」",
-     "from_body": true
-    },
-    {
      "title": "2027年，人类距离世界末日有多远？",
      "link": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad",
      "published": "Thu, 31 Dec 2026 00:23:33 GMT",
@@ -313,17 +327,17 @@
      "from_body": true
     },
     {
+     "title": "Gucci母公司老板为「把大户当挤乳牛般榨取」言论道歉",
+     "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad",
+     "published": "Thu, 31 Dec 2026 03:56:48 GMT",
+     "summary": "本周在社群媒体上分享的影片显示，开云集团（Kering，也拥有时装品牌巴黎世家与圣罗兰）大老板卢卡·德梅奥（Luca de Meo）于12月4日在一场内部古驰会议上发表这些言论。 对此，德梅奥在周三一份声明中表示，他对部分言论「真的很抱歉」，并补充：「我们当时在进行艰难的对话，因为古驰正处于困难时期，但那天我说得太过火了。」他又解释，公司「经常把最忠诚的客户视为理所当然，回报太少」。 德梅奥的声明写道：「我的一些话，特别是关于我们的客户和团队，是错误的。我为什此道歉。我对此真的深感歉意」。他补充道：「我关于客户的那番话，本意是对我们自身的批评。」",
+     "from_body": true
+    },
+    {
      "title": "从壮观日食到倒下的机械人运动员：2026年15张最震撼的影像",
      "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad",
      "published": "Thu, 31 Dec 2026 00:23:38 GMT",
      "summary": "面对远方灾难，两人看似悠然自得的姿态，令人联想到18世纪末曾风靡一时的维苏威火山（Vesuvius）画作，例如迈克尔·伍特基（Michael Wutky）约于1780年创作的 《从那不勒斯湾眺望维苏威火山爆发》（The Eruption of Vesuvius Seen Across the Gulf of Naples） 。 今年夏天， 北京世界人形机器人运动会 的一张照片中，一个躺在蓝色帆布担架上的人形机械人，似乎展现出超越其机械零件总和的意义。",
-     "from_body": true
-    },
-    {
-     "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
-     "link": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad",
-     "published": "Tue, 29 Dec 2026 11:13:33 GMT",
-     "summary": "国内，国家主席习近平持续推进反腐运动，整肃深入军队及地方高层；经济方面，中国出口和高技术产业保持韧性，房地产和内需疲弱、青年就业压力仍然突出。 外交上，习近平与美国总统特朗普（Donald Trump；川普）四度会晤，中美关系在缓和与竞争之间拉锯，在关税、芯片及台湾等问题上仍存在分歧。 这一年， 前总理朱镕基逝世 、 尼泊尔—西藏发生严重泥石流 ，以及 北京「中国尊」遭小型飞机撞击 等事件，亦引发社会关注。",
      "from_body": true
     },
     {
@@ -345,20 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad",
      "published": "Thu, 31 Dec 2026 00:23:43 GMT",
      "summary": "英国克兰菲尔德大学（Cranfield University）国防化学教授杰姬·阿哈万（Prof Jackie Akhavan）在BBC播客节目《Curious Cases》中表示：「当你施加某种启动因素，例如热、光或火花，化学反应就会开始。」 烟火升空时，延时引信会持续燃烧。理想情况下，当烟火升至最高点时，引信会点燃中央少量的爆炸药，进而引燃星体，并使其向外散开，形成我们从地面看到的图案。 烟火公司 Titanium Fireworks 总监达里尔·弗莱明（Darryl Fleming）曾负责伦敦跨年烟火表演，以及2012年奥运与帕运典礼的烟火设计。",
-     "from_body": true
-    },
-    {
-     "title": "美国轰炸古巴如何影响中国在拉美战略部署？",
-     "link": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad",
-     "published": "Wed, 30 Dec 2026 01:53:25 GMT",
-     "summary": "美国总统特朗普（Donald Trump；川普）下令美军对古巴首都哈瓦那（Havana；夏湾拿）的军事设施及海军造船厂发动「精准打击」，声称摧毁当地的无人机及导弹计划，引发中国批评。 美国近年多次指控古巴与中国及俄罗斯等战略对手合作，亦关注中国据称利用古巴的情报设施监控美国军事活动。中古双方已否认指控。 美军此次行动是否意在削弱中国在西半球的战略布局？北京会如何回应？事件又会否改变拉丁美洲国家在中美之间的选择，甚至影响台海局势？",
-     "from_body": true
-    },
-    {
-     "title": "美国突袭委内瑞拉经验为何难以沿用到古巴？",
-     "link": "https://www.bbc.com/zhongwen/articles/cqx22g63dpl4o/trad",
-     "published": "Wed, 30 Dec 2026 08:37:24 GMT",
-     "summary": "在那场改变委内瑞拉政治走向的军事行动中，他们逮捕了其领导人尼古拉斯·马杜罗（Nicolás Maduro），华府指控他贩运毒品与武器。 两次事件有明显相似之处，例如两次攻击都发生在清晨，美国事前在加勒比海大规模部署军力，并有报导称领导人曾获提供流亡土耳其的机会。 轰击后的新闻发布会上，美国国务卿马可·卢比奥（Marco Rubio，鲁比奥／鲁比欧）表示：「距离我们海岸90英里（145公里）处存在一个反美极权政权，本身就对美国构成国家安全风险。」",
      "from_body": true
     }
    ]
