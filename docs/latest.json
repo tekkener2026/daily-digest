@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:25:04.032437+08:00",
+ "generated_at": "2027-01-01T13:35:05.303491+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -7,6 +7,13 @@
    "name": "德国之声中文",
    "error": null,
    "items": [
+    {
+     "title": "习近平新年喊「祖国统一」 赖清德驳「台湾制造」非中国",
+     "link": "https://www.dw.com/zh/習近平新年喊「祖國統一」-賴清德駁「台灣製造」非中國/a-80329580?maca=chi-rss-chi-all-1127-rdf",
+     "published": "2027-01-01T05:16:00Z",
+     "summary": "2027新年来到，中国国家主席习近平发表贺词呼吁「更多台湾同胞参与到两岸和平发展和祖国统一大业」，对台措辞相较去年转趋柔和；台湾总统赖清德则重申两岸互不隶属，追求民主不应被视为挑衅，并强调台湾制造与中国制造「千万不可混为一谈」。",
+     "from_body": false
+    },
     {
      "title": "陈吉宁、王忠林等被罢免人大代表资格",
      "link": "https://www.dw.com/zh/陈吉宁、王忠林等被罢免人大代表资格/a-80326908?maca=chi-rss-chi-all-1127-rdf",
@@ -82,13 +89,6 @@
      "link": "https://www.dw.com/zh/亚洲银行防黑客重启人工审核/a-80324869?maca=chi-rss-chi-all-1127-rdf",
      "published": "2026-12-31T11:04:00Z",
      "summary": "面对日益严峻的网络安全威胁，中国及东南亚部分金融机构重新启用人工审核、电话交易，并限制网上转账。专家警告，人工智能不仅让网络犯罪更加猖獗，也可能推高金融机构的运营成本。",
-     "from_body": false
-    },
-    {
-     "title": "蒙古11岁男童坐床成藏传佛教领袖 转世灵童由谁说了算？",
-     "link": "https://www.dw.com/zh/蒙古11岁男童坐床成藏传佛教领袖-转世灵童由谁说了算？/a-80322090?maca=chi-rss-chi-all-1127-rdf",
-     "published": "2026-12-30T15:16:00Z",
-     "summary": "蒙古一名11岁男童周二坐床，成为第十世哲布尊丹巴，即蒙古藏传佛教领袖。他由达赖喇嘛认定，北京敦促蒙方抵御“达赖集团插手干预”。转世灵童怎样寻访，由谁批准？这场典礼让外界再度关注达赖喇嘛的继承之争。",
      "from_body": false
     }
    ]
@@ -278,10 +278,45 @@
    "error": null,
    "items": [
     {
-     "title": "习近平新年贺词  冀台湾同胞参与「两岸和平发展」学者：对台论述转趋「怀柔」",
+     "title": "习近平新年贺词冀台胞参与「和平发展」学者：论述转趋「怀柔」",
      "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad",
      "published": "Thu, 31 Dec 2026 15:58:46 GMT",
      "summary": "在约十分钟的 讲话 中，习近平先总结中国经济表现和科技方面发展，其后谈到过去一年中国在国际外交上的「积极作用」；在国内方面，习又称自己「一直惦念著」就业就学、医疗和养老托育问题。 值得注意的是，贺词对台论述不再称「统一大势不可阻挡」，而是希望台湾同胞一同参与「两岸和平发展和祖国统一大业」；比起往年，贺词没提及「一国两制」，仅称祖国是港澳繁荣稳定的「坚实依托」。 有学者向BBC中文分析，中国从外交方面得到强大自信，对台海关系不用再以强悍的言词威慑，而明年中共将召开二十一大，维持政治局势稳定比「武统」等建功立业重要。",
+     "from_body": true
+    },
+    {
+     "title": "印控克什米尔雪崩造成严重伤亡",
+     "link": "https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad",
+     "published": "Fri, 01 Jan 2027 02:36:29 GMT",
+     "summary": "据报导，印控克什米尔（Indian-administered Kashmir；印控喀什米尔）一条偏远村庄近日遭遇大规模雪崩，造成至少60人死亡。 印度联邦科学技术与地球科学部长吉滕德拉·辛格（Jitendra Singh）表示，死亡人数为65人。他补充说，由于天气条件极端恶劣，遗体搜寻工作「面临困难」。 雪崩掩埋了风景秀丽的古雷兹谷（Gurez Valley）内 GG Sheikh 村的多间房屋。古雷兹谷是热门旅游目的地，靠近分隔印控和巴控克什米尔的实际控制线。",
+     "from_body": true
+    },
+    {
+     "title": "演员兴诉称《GTA 6》角色与自己相似",
+     "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad",
+     "published": "Fri, 01 Jan 2027 05:14:28 GMT",
+     "summary": "一名演员起诉《侠盗猎车手6》（Grand Theft Auto 6；GTA 6》的制作方，称该游戏其中一个角色的形像与自己高度相似。 乔治·安东尼·理查森（George Anthony Richardson）表示，他曾参与该游戏的动作捕捉扫描和录制，而布比·艾克（Boobie Ike）的部分影像「描绘出与他本人高度对应的可辨识面部、身体及表演特征」。 Rockstar Games将布比·艾克描述为「罪恶都市（Vice City）的本土传奇」，而演职员表显示该角色由另一名演员出演。",
+     "from_body": true
+    },
+    {
+     "title": "从 Gucci 到 Lululemon：老板失言如何损害企业生意？",
+     "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad",
+     "published": "Fri, 01 Jan 2027 04:18:17 GMT",
+     "summary": "社交媒体上流传的一段外泄影片显示，开云集团行政总裁卢卡·德梅奥（Luca de Meo）形容 Gucci 的高消费客户是「疯子」，又指应该像「挤牛奶一样」从他们身上赚取更多金钱。 一些 Gucci 品牌支持者表示，德梅奥的道歉对开云集团帮助不大。集团正处于业务关键时刻，旗下除了 Gucci，还拥有圣罗兰（Yves Saint Laurent）及巴黎世家（Balenciaga）等品牌。 危机传讯策略顾问林楚佩（Cho Pei Lin）指出，德梅奥的言论「令人质疑」Gucci 与最忠实顾客之间的关系是否真诚。",
+     "from_body": true
+    },
+    {
+     "title": "中风重生的苏珊大妈：「我想演唱007电影主题曲」",
+     "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad",
+     "published": "Fri, 01 Jan 2027 01:33:20 GMT",
+     "summary": "2022年，暱称「苏珊大妈」的苏格兰歌手苏珊·波伊尔（Susan Boyle）因为中风而失去了说话能力，她曾经怀疑自己能否再次唱歌。 她的待办事项包括了推出新专辑、举行巡回演唱会、尝试舞曲音乐，甚至可能为詹姆斯·邦德（James Bond；詹士邦）电影演唱主题曲。 她的故事被拍成一部新的纪录片 《独一无二的苏珊·波伊尔》（There's Only One Susan Boyle） ，于苏格兰除夕夜（Hogmanay）在BBC电视一台苏格兰版本（BBC One Scotland）播出。",
+     "from_body": true
+    },
+    {
+     "title": "饮食与情绪的科学：吃对东西真的能让我们更开心吗？",
+     "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad",
+     "published": "Fri, 01 Jan 2027 01:33:18 GMT",
+     "summary": "这背后的原理，远不止于早餐吃光一只朱古力圣诞老人后带来的血糖飙升与兴奋感，也不单单是发现一盒本该够吃好几个月的糖果礼盒只剩下空包装纸时的那股罪恶感。 当全场最迷人的人向你微笑时，心头那种小鹿乱撞、胃里像有蝴蝶在飞的感觉？又或是因为从单纯的「饿」演变成彻底的「怒」，而变得令人讨厌、脾气暴躁？ 诸如「直觉（gut feeling，直译为『肠胃感觉』）」之类的短语，显示我们长久以来一直潜意识地知道肠道与大脑息息相关。但这种影响究竟有多深？所谓的「精神益生菌（psychobiotic）」饮食真的能透过食物改善我们的心理健康吗？如果可以，我们又该吃些什么？",
      "from_body": true
     },
     {
@@ -313,13 +348,6 @@
      "from_body": true
     },
     {
-     "title": "美国领导层如何解释对古巴的空袭？",
-     "link": "https://www.bbc.com/zhongwen/articles/ckreeq9wlpe4o/trad",
-     "published": "Thu, 31 Dec 2026 06:02:32 GMT",
-     "summary": "美国总统特朗普（Donald Trump；川普）表示，美军周一（12月28日）对古巴发动「精确攻击」，摧毁了位于首都哈瓦那的军事设施及海军造船厂。 美国官员就袭击这个岛国提出了多项理由，而古巴总统米格尔·迪亚斯—卡内尔（Miguel Díaz-Canel）则称，这些空袭「完全没有正当理由」，联合国秘书长古特雷斯（António Guterres）表示，空袭违反国际法。 特朗普周一早上在「真相社交」（TRUTH Social）发文，宣布美国对古巴发动袭击，形容行动取得全面成功，并补充所有被锁定为目标的「攻击性武器—数量相当多—已被消除并销毁。」。",
-     "from_body": true
-    },
-    {
      "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
      "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad",
      "published": "Wed, 30 Dec 2026 09:24:05 GMT",
@@ -331,34 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad",
      "published": "Wed, 30 Dec 2026 03:29:58 GMT",
      "summary": "他于星期二（12月29日）正式坐床，成为第十世哲布尊丹巴呼图克图。哲布尊丹巴呼图克图是藏传佛教的重要人物，在蒙古广为人知的称号是「博格多格根」。蒙古是一个以藏传佛教为主要宗教的国家。 达赖喇嘛去年确认 ，他的继任者将由他创立的信托机构指定，这势必引发与北京的对峙。北京长期以来一直声称，下一任达赖喇嘛必须来自中国境内，并须获得政府批准。 这名男童于2015年5月出生，公开身份仅以阿勒坦纳尔（A. Altannar）为人所知。他出生于美国，来自蒙古一个显赫家族，是一对双胞胎男孩的其中一人。",
-     "from_body": true
-    },
-    {
-     "title": "《沙丘3》中国首映礼取消后获准上映",
-     "link": "https://www.bbc.com/zhongwen/articles/cwlyy1g572xro/trad",
-     "published": "Thu, 31 Dec 2026 02:25:00 GMT",
-     "summary": "尽管好莱坞（Hollywood；荷里活）电影《沙丘：第三部》（Dune: Part Three）在中国的首映礼及优先场放映被取消，但电影仍将按计划在中国上映。 据报，放映活动被取消与电影服装设计师的言论有关。她表示，提莫西·查拉梅（Timothée Chalamet；提摩西·夏勒梅／添麦菲·查洛美）穿著的一套服装，其设计灵感来自西藏流亡精神领袖达赖喇嘛。 电影原定于12月21日在中国举行首映礼，导演丹尼斯·维伦纽瓦（Denis Villeneuve；丹尼·维勒纳夫／丹尼斯·维尔诺夫）亦计划出席，但活动在举行前数天被取消。",
-     "from_body": true
-    },
-    {
-     "title": "Gucci母公司老板为「把大户当挤乳牛般榨取」言论道歉",
-     "link": "https://www.bbc.com/zhongwen/articles/c6y00yj1rxxyo/trad",
-     "published": "Thu, 31 Dec 2026 03:56:48 GMT",
-     "summary": "本周在社群媒体上分享的影片显示，开云集团（Kering，也拥有时装品牌巴黎世家与圣罗兰）大老板卢卡·德梅奥（Luca de Meo）于12月4日在一场内部古驰会议上发表这些言论。 对此，德梅奥在周三一份声明中表示，他对部分言论「真的很抱歉」，并补充：「我们当时在进行艰难的对话，因为古驰正处于困难时期，但那天我说得太过火了。」他又解释，公司「经常把最忠诚的客户视为理所当然，回报太少」。 德梅奥的声明写道：「我的一些话，特别是关于我们的客户和团队，是错误的。我为什此道歉。我对此真的深感歉意」。他补充道：「我关于客户的那番话，本意是对我们自身的批评。」",
-     "from_body": true
-    },
-    {
-     "title": "泄露录音称人类「愚蠢」并使用侮辱性言辞   Meta AI 主管致歉",
-     "link": "https://www.bbc.com/zhongwen/articles/cwdrrg3dd2leo/trad",
-     "published": "Thu, 31 Dec 2026 05:41:10 GMT",
-     "summary": "Meta首席人工智能官汪滔（Alexandr Wang）因一段外泄露录音道歉。他在录音中称人类「愚蠢」，并使用了针对人类智力的冒犯性侮辱言辞。 汪滔在会议中还暗示，AI（Artifical Intelligence；人工智能；人工智慧）可能在商业上超越人类，改变财富分配方式。 消息曝光后，这位AI主管在社交平台X上为自己的语言道歉，称自己「完全愚蠢」且「错误」。在对此，Meta在发给BBC的声明中称，汪滔表示他是被要求「探索关于AI未来的挑衅性情景」，会议中被摘录的发言「显然被断章取义」。",
-     "from_body": true
-    },
-    {
-     "title": "从壮观日食到倒下的机械人运动员：2026年15张最震撼的影像",
-     "link": "https://www.bbc.com/zhongwen/articles/cjr44279vkgzo/trad",
-     "published": "Thu, 31 Dec 2026 00:23:38 GMT",
-     "summary": "面对远方灾难，两人看似悠然自得的姿态，令人联想到18世纪末曾风靡一时的维苏威火山（Vesuvius）画作，例如迈克尔·伍特基（Michael Wutky）约于1780年创作的 《从那不勒斯湾眺望维苏威火山爆发》（The Eruption of Vesuvius Seen Across the Gulf of Naples） 。 今年夏天， 北京世界人形机器人运动会 的一张照片中，一个躺在蓝色帆布担架上的人形机械人，似乎展现出超越其机械零件总和的意义。",
      "from_body": true
     }
    ]
