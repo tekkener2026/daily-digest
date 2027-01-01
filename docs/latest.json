@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:35:05.303491+08:00",
- "sources_ok": 4,
+ "generated_at": "2027-01-01T17:45:05.850842+08:00",
+ "sources_ok": 3,
  "sources_total": 4,
  "sources": [
   {
@@ -36,10 +36,10 @@
      "from_body": false
     },
     {
-     "title": "女律师被指受命接近美外交官 美司法部展开调查",
-     "link": "https://www.dw.com/zh/女律师被指受命接近美外交官-美司法部展开调查/a-80326185?maca=chi-rss-chi-all-1127-rdf",
+     "title": "女律师被指受命接近美外交官 本人发帖否认",
+     "link": "https://www.dw.com/zh/女律师被指受命接近美外交官-本人发帖否认/a-80326185?maca=chi-rss-chi-all-1127-rdf",
      "published": "2026-12-31T14:01:00Z",
-     "summary": "美国司法部正在调查一名曾供职于美国顶级律所的中国籍女律师。她被指受中国情报机构指使，与美国驻北京外交官发展关系。目前没有公开的刑事指控。律所说，没有信息显示客户是她的目标；中国外交部说“不了解有关情况”。",
+     "summary": "美国司法部正在调查一名曾供职于美国顶级律所的中国籍女律师。她被指受中国情报机构指使，与美国驻北京外交官发展关系。她发文否认，说自己从未试图通过私人关系获取敏感信息。目前没有公开的刑事指控，中国外交部说“不了解有关情况”。",
      "from_body": false
     },
     {
@@ -97,6 +97,27 @@
    "name": "法国国际广播电台中文",
    "error": null,
    "items": [
+    {
+     "title": "赖清德元旦谈话吁维持台海和平现状",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E8%B5%96%E6%B8%85%E5%BE%B7%E5%85%83%E6%97%A6%E8%B0%88%E8%AF%9D%E5%90%81%E7%BB%B4%E6%8C%81%E5%8F%B0%E6%B5%B7%E5%92%8C%E5%B9%B3%E7%8E%B0%E7%8A%B6",
+     "published": "Fri, 01 Jan 2027 09:08:37 GMT",
+     "summary": "台湾总统赖清德周五发表元旦谈话，呼吁维护台海和平与现状；就在前一天，中国国家主席习近平则再次呼吁和平统一。",
+     "from_body": false
+    },
+    {
+     "title": "日本首相在新年之际引用中国儒家经典原文强调每天更新自我",
+     "link": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20270101-%E6%97%A5%E6%9C%AC%E9%A6%96%E7%9B%B8%E5%9C%A8%E6%96%B0%E5%B9%B4%E4%B9%8B%E9%99%85%E5%BC%95%E7%94%A8%E4%B8%AD%E5%9B%BD%E5%84%92%E5%AE%B6%E7%BB%8F%E5%85%B8%E5%8E%9F%E6%96%87%E5%BC%BA%E8%B0%83%E6%AF%8F%E5%A4%A9%E6%9B%B4%E6%96%B0%E8%87%AA%E6%88%91",
+     "published": "Fri, 01 Jan 2027 07:46:50 GMT",
+     "summary": "日本首相高市早苗在2027年1月1日元旦，在自己的社交媒体X上发文并引用中国儒家经典表示：“不会停止前进的步伐，将继续不断挑战。”",
+     "from_body": false
+    },
+    {
+     "title": "港府唱好经济增长 港人未见红利先迎新一年加价潮",
+     "link": "https://www.rfi.fr/cn/%E6%B8%AF%E6%BE%B3%E5%8F%B0/20270101-%E6%B8%AF%E5%BA%9C%E5%94%B1%E5%A5%BD%E7%BB%8F%E6%B5%8E%E5%A2%9E%E9%95%BF-%E6%B8%AF%E4%BA%BA%E6%9C%AA%E8%A7%81%E7%BA%A2%E5%88%A9%E5%85%88%E8%BF%8E%E6%96%B0%E4%B8%80%E5%B9%B4%E5%8A%A0%E4%BB%B7%E6%BD%AE",
+     "published": "Fri, 01 Jan 2027 07:38:46 GMT",
+     "summary": "香港特首李家超在新一年贺词，一再强调香港经济增长势头强劲，但港人未感受经济红利，却先在新一年面对多项公共事业及交通服务带起的新一轮加价潮。港府除了批准多项公共服务加价，本身亦上调部分收费，且未见就此推出新的纾困措施以协助基层应付百物腾贵的新一年。有评论更预计，以港府现时的经济及规划，难望会「派钱」以刺激经济。",
+     "from_body": false
+    },
     {
      "title": "2027新年走进暮气沉沉的中国官场",
      "link": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261231-2027%E6%96%B0%E5%B9%B4%E8%B5%B0%E8%BF%9B%E6%9A%AE%E6%B0%94%E6%B2%89%E6%B2%89%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%AE%98%E5%9C%BA",
@@ -159,124 +180,32 @@
      "published": "Thu, 31 Dec 2026 18:30:16 GMT",
      "summary": "美国与中国2026年继续在竞争与合作之间寻求平衡。",
      "from_body": false
-    },
-    {
-     "title": "法国多个政府网站接连遭网络攻击，巴黎检方怀疑是同一黑客所为",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E6%B3%95%E5%9B%BD%E5%A4%9A%E4%B8%AA%E6%94%BF%E5%BA%9C%E7%BD%91%E7%AB%99%E6%8E%A5%E8%BF%9E%E9%81%AD%E7%BD%91%E7%BB%9C%E6%94%BB%E5%87%BB%EF%BC%8C%E5%B7%B4%E9%BB%8E%E6%A3%80%E6%96%B9%E6%80%80%E7%96%91%E6%98%AF%E5%90%8C%E4%B8%80%E9%BB%91%E5%AE%A2%E6%89%80%E4%B8%BA",
-     "published": "Thu, 31 Dec 2026 19:18:12 GMT",
-     "summary": "法国巴黎检察院周四（12月31日）表示，近期针对法国多个政府网站的网络攻击，包括国民议会、地籍图查询系统及驾驶执照办理服务等，疑似由“同一恶意行为者”实施。巴黎检方指出，一名使用“0xRuby”代号的嫌疑人此前曾在黑客论坛PwnForums及社交平台TikTok上宣称，对法国国民议会和地籍图查询网站遭袭事件负责。调查人员随后“确认”，这两起攻击“由同一恶意行为者实施”。",
-     "from_body": false
-    },
-    {
-     "title": "俄乌新年停火协议总体得到遵守，乌克兰称2026年收复失地创四年新高",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E4%BF%84%E4%B9%8C%E6%96%B0%E5%B9%B4%E5%81%9C%E7%81%AB%E5%8D%8F%E8%AE%AE%E6%80%BB%E4%BD%93%E5%BE%97%E5%88%B0%E9%81%B5%E5%AE%88%EF%BC%8C%E4%B9%8C%E5%85%8B%E5%85%B0%E7%A7%B02026%E5%B9%B4%E6%94%B6%E5%A4%8D%E5%A4%B1%E5%9C%B0%E5%88%9B%E5%9B%9B%E5%B9%B4%E6%96%B0%E9%AB%98",
-     "published": "Thu, 31 Dec 2026 18:38:09 GMT",
-     "summary": "综合法新社和路透社的报导，乌克兰与俄罗斯之间的新年停火协议周四（12月31日）似乎总体上得到了遵守，为饱受战争之苦的民众带来难得的喘息机会。尤其是在乌克兰首都基辅，当天没有响起任何防空警报。此外，同一天，乌克兰军方最高指挥官表示，乌军2026年从俄罗斯手中收复的失地面积创下四年来新高。乌方同时强调，俄军目前在战场上几乎已无法取得实质性进展。",
-     "from_body": false
-    },
-    {
-     "title": "德国总理默茨新年致辞：“我们不能让分裂塑造我们的国家”",
-     "link": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261231-%E5%BE%B7%E5%9B%BD%E6%80%BB%E7%90%86%E9%BB%98%E8%8C%A8%E6%96%B0%E5%B9%B4%E8%87%B4%E8%BE%9E-%E6%88%91%E4%BB%AC%E4%B8%8D%E8%83%BD%E8%AE%A9%E5%88%86%E8%A3%82%E5%A1%91%E9%80%A0%E6%88%91%E4%BB%AC%E7%9A%84%E5%9B%BD%E5%AE%B6",
-     "published": "Thu, 31 Dec 2026 18:14:34 GMT",
-     "summary": "据德国电视一台报道，德国总理弗里德里希·默茨于跨年夜发表新年致辞，呼吁民众保持信心、加强团结。他强调，不能让分裂来塑造德国。在执政联盟受到诸多批评之后，他宣布政府将坚定推进改革，特别是在社会保障改革和经济政策方面。",
-     "from_body": false
     }
    ]
   },
   {
    "name": "纽约时报中文网",
-   "error": null,
-   "items": [
-    {
-     "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
-     "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/",
-     "published": "Thu, 31 Dec 2026 01:50:34 +0800",
-     "summary": "Xinyun Wu自台北、Kalley Huang自旧金山、Aaron Krolik和Michael S. Schmidt自纽约对本文有报道贡献。 孟建国( Paul Mozur )是时报全球科技记者，常驻台北。此前，他自香港、上海和首尔报道亚洲科技与政治的交叉议题。 Tripp Mickle 报道英伟达、谷歌和苹果等全球最大的科技公司。他也报道整个科技行业的趋势，包括裁员、生成式AI和机器人出租车等。",
-     "from_body": true
-    },
-    {
-     "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
-     "link": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/",
-     "published": "Thu, 31 Dec 2026 12:54:09 +0800",
-     "summary": "知情人士透露，马斯克旗下SpaceX的工程师曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。Anthropic察觉此事后，SpaceX和特斯拉员工都失去了访问权限。 Jason Henry for The New York Times 利用一个人工智能模型的答案来训练另一个模型被称为“蒸馏”，这已成为科技行业的一种普遍做法。但大多数公司的服务条款都禁止这种做法。",
-     "from_body": false
-    },
-    {
-     "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
-     "link": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/",
-     "published": "Thu, 31 Dec 2026 10:47:41 +0800",
-     "summary": "知情人士透露，美国司法部在调查美国顶级律所威凯平和而德的一名中国籍律师，认为她受中国情报机构指使，与美国驻北京外交官发展性关系。这名律师于2024年被解雇。 Andrew Mangum for The New York Times 威凯平和而德律师事务所代理全球一些最知名的人物和企业。",
-     "from_body": false
-    },
-    {
-     "title": "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道",
-     "link": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-china-ai-chips/",
-     "published": "Thu, 31 Dec 2026 08:37:16 +0800",
-     "summary": "Maggie Haberman、Jonathan Swan、Julian E. Barnes和Cecilia Kang自华盛顿，傅才德(Michael Forsythe)自纽约对本文有报道贡献。Li You自首尔对本文有研究贡献。 孟建国( Paul Mozur )是时报全球科技记者，常驻台北。此前，他自香港、上海和首尔报道亚洲科技与政治的交叉议题。 Tripp Mickle 报道英伟达、谷歌和苹果等全球最大的科技公司。他也报道整个科技行业的趋势，包括裁员、生成式AI和机器人出租车等。",
-     "from_body": true
-    },
-    {
-     "title": "打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾",
-     "link": "https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/",
-     "published": "Wed, 30 Dec 2026 01:24:23 +0800",
-     "summary": "特朗普指古巴已经成为美国“对手或潜在对手的登陆基地”，但他本人对美国最大的两个对手中俄的态度明显不具有对抗性。这种反差给本已混乱的美国外交政策带来了新风险。 Doug Mills/The New York Times 上月，特朗普总统与俄罗斯总统弗拉基米尔·V·普京、中国国家主席习近平在中国深圳。",
-     "from_body": false
-    },
-    {
-     "title": "习近平党内清洗给中国带来日益严重的风险",
-     "link": "https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/",
-     "published": "Wed, 30 Dec 2026 12:02:45 +0800",
-     "summary": "Julian Gewirtz是哥伦比亚大学国际与公共事务学院的高级研究员。在拜登政府时期，他曾任国家安全委员会中国与台湾事务高级主任和国务院中国事务副协调员。他著有多部关于中国的书籍，并撰写每周新闻通讯“纸老虎”(Paper Tiger)。",
-     "from_body": true
-    },
-    {
-     "title": "梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕",
-     "link": "https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/",
-     "published": "Wed, 30 Dec 2026 11:16:59 +0800",
-     "summary": "梁杰财的遇害在纽约及网络上点燃了围绕种族的充满恶意的讨论，也撕开了美国黑人与亚裔社区之间的裂痕。这两个社区有着悠久的团结历史，但也有着持续数十年的摩擦史。 Ahmed Gaber for The New York Times 中国移民梁杰财遇害引发了大量同情，但也引来恶意评论。",
-     "from_body": false
-    },
-    {
-     "title": "特朗普打击古巴或助推北京对台湾武力威慑",
-     "link": "https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/",
-     "published": "Wed, 30 Dec 2026 08:40:19 +0800",
-     "summary": "特朗普的做法巩固了中国的理念：大国可以将自身意志强加于邻国。分析认为，超级大国应将世界划分为各自控制区域的想法或为北京加大对台施压提供更多空间。 The New York Times 周一，哈瓦那一处古巴海军基地遭到美国打击后冒起滚滚浓烟。",
-     "from_body": false
-    },
-    {
-     "title": "在深圳华强北，一个中国梦和一个美国难题",
-     "link": "https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/",
-     "published": "Tue, 29 Dec 2026 06:54:25 +0800",
-     "summary": "华强北被公认为全球最大的电子市场，见证了许多中国劳动者的抱负与坚韧，他们白手起家创造财富。而这里也为俄罗斯提供武器零部件，被批评者视为技术贸易失控的象征。 Qilai Shen for The New York Times 深圳华强北电子市场见证了许多中国劳动者的抱负与坚韧。而在批评者眼中，这里是敏感技术贸易失控的象征。",
-     "from_body": false
-    },
-    {
-     "title": "特朗普涉台言论暗示重大政策转变？",
-     "link": "https://cn.nytimes.com/usa/20261229/trump-taiwan-china/",
-     "published": "Tue, 29 Dec 2026 12:41:20 +0800",
-     "summary": "特朗普最近几周内两次表示台湾是中国的一部分，这似乎释放出信号，表明他至少正在考虑推翻美国数十年来的对台与对华政策。特朗普的言论也与习近平推动的议程一致。 Ann Wang/Reuters 台北的天际线。特朗普关于台湾的言论及其今年的举动与中国专制领导人习近平所推动的议程一致。",
-     "from_body": false
-    },
-    {
-     "title": "关于美国对古巴的军事打击，你需要了解些什么",
-     "link": "https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/",
-     "published": "Tue, 29 Dec 2026 11:08:54 +0800",
-     "summary": "特朗普称打击旨在消除古巴“进攻性无人机和导弹项目”，但没有公开证据证明古巴打算利用遇袭的军事设施攻击美国。民主党人强烈反对袭击，大多数世界领导人也表示不赞同。 Adalberto Roque/Agence France-Presse — Getty Images 周一，哈瓦那的一处军事设施遭美国攻击后冒出滚滚浓烟。",
-     "from_body": false
-    },
-    {
-     "title": "美国是如何试图推翻古巴政府的",
-     "link": "https://cn.nytimes.com/world/20261229/us-cuba-blockade/",
-     "published": "Tue, 29 Dec 2026 11:07:53 +0800",
-     "summary": "美军周一对哈瓦那发动军事打击，标志着特朗普政府推翻古巴政府的企图大幅升级。美国自今年1月以来一直对古巴实施燃料封锁，加剧了该国的人道主义危机。 Yamil Lage/Agence France-Presse — Getty Images 上个月在哈瓦那。美国对古巴的封锁导致了停电和食品短缺。",
-     "from_body": false
-    }
-   ]
+   "error": "TimeoutError: The read operation timed out",
+   "items": []
   },
   {
    "name": "BBC 中文",
    "error": null,
    "items": [
+    {
+     "title": "美国为何禁止销售中国汽车？",
+     "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad",
+     "published": "Fri, 01 Jan 2027 06:00:16 GMT",
+     "summary": "美国总统唐纳·特朗普（Donald Trump；川普） 签署了数十年来汽车产业最重要的立法之一 ，禁止中国汽车在美国销售直至2042年。 这是在美国立法者数月游说后做出的决定，他们主张国内企业需要被保护，免受比亚迪（BYD）等中国制造商构成的「灭绝级事件」威胁。 「这项立法在最近记忆中，任何重大法案在国会通过时拥有最强的跨党派支持联盟，」众议院中国问题特选委员会共和党主席、法案赞助人约翰·穆勒纳尔（John Moolenaar）说。",
+     "from_body": true
+    },
+    {
+     "title": "广州法院宣告恒大地产破产",
+     "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+     "published": "Fri, 01 Jan 2027 06:25:28 GMT",
+     "summary": "此前，母公司中国恒大集团 已于2024年被香港法院清盘 ，翌年8月被香港交易所除牌；旗下其他地产子公司亦陆续进入破产程序。 去年8月，集团创始人许家印被深圳市中级法院判处无期徒刑，没收个人全部财产，并追缴违法所得，象征「恒大爆雷事件」告一段落。 2026年12月31日， 广东省广州市中级法院发布公告 ，显示法院于8月21日裁定受理恒大地产集团有限公司破产清算一案，经专项审计及实际清查，确认恒大地产不能清偿到期债务，裁定其破产。",
+     "from_body": true
+    },
     {
      "title": "习近平新年贺词冀台胞参与「和平发展」学者：论述转趋「怀柔」",
      "link": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad",
@@ -292,17 +221,10 @@
      "from_body": true
     },
     {
-     "title": "演员兴诉称《GTA 6》角色与自己相似",
-     "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad",
-     "published": "Fri, 01 Jan 2027 05:14:28 GMT",
-     "summary": "一名演员起诉《侠盗猎车手6》（Grand Theft Auto 6；GTA 6》的制作方，称该游戏其中一个角色的形像与自己高度相似。 乔治·安东尼·理查森（George Anthony Richardson）表示，他曾参与该游戏的动作捕捉扫描和录制，而布比·艾克（Boobie Ike）的部分影像「描绘出与他本人高度对应的可辨识面部、身体及表演特征」。 Rockstar Games将布比·艾克描述为「罪恶都市（Vice City）的本土传奇」，而演职员表显示该角色由另一名演员出演。",
-     "from_body": true
-    },
-    {
-     "title": "从 Gucci 到 Lululemon：老板失言如何损害企业生意？",
-     "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad",
-     "published": "Fri, 01 Jan 2027 04:18:17 GMT",
-     "summary": "社交媒体上流传的一段外泄影片显示，开云集团行政总裁卢卡·德梅奥（Luca de Meo）形容 Gucci 的高消费客户是「疯子」，又指应该像「挤牛奶一样」从他们身上赚取更多金钱。 一些 Gucci 品牌支持者表示，德梅奥的道歉对开云集团帮助不大。集团正处于业务关键时刻，旗下除了 Gucci，还拥有圣罗兰（Yves Saint Laurent）及巴黎世家（Balenciaga）等品牌。 危机传讯策略顾问林楚佩（Cho Pei Lin）指出，德梅奥的言论「令人质疑」Gucci 与最忠实顾客之间的关系是否真诚。",
+     "title": "英国18岁或以下终身禁烟令元旦日实施",
+     "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad",
+     "published": "Fri, 01 Jan 2027 09:25:56 GMT",
+     "summary": "政府表示，这项禁令将保护未来世代，预计到本世纪末可预防数十万宗中风、肺癌病例及与吸烟相关的死亡个案，并减轻医疗服务的压力。 支持者称这是一项具有里程碑意义的法律，反对者则批评它限制个人自由。禁令不适用于电子烟。外界亦担忧，新法例在执行上将面临挑战。 在威尔特郡（Wiltshire；渭州郡）的谢尔登学校（Sheldon School），一个大学预科班（sixth-form class；相当于高三与大一）的学生对新法律意见分歧。班上有六名学生已年满18岁，终其一生都可以购买烟草产品。另外13名学生现年17岁，今后都无法合法购买香烟或烟草产品。",
      "from_body": true
     },
     {
@@ -310,6 +232,20 @@
      "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad",
      "published": "Fri, 01 Jan 2027 01:33:20 GMT",
      "summary": "2022年，暱称「苏珊大妈」的苏格兰歌手苏珊·波伊尔（Susan Boyle）因为中风而失去了说话能力，她曾经怀疑自己能否再次唱歌。 她的待办事项包括了推出新专辑、举行巡回演唱会、尝试舞曲音乐，甚至可能为詹姆斯·邦德（James Bond；詹士邦）电影演唱主题曲。 她的故事被拍成一部新的纪录片 《独一无二的苏珊·波伊尔》（There's Only One Susan Boyle） ，于苏格兰除夕夜（Hogmanay）在BBC电视一台苏格兰版本（BBC One Scotland）播出。",
+     "from_body": true
+    },
+    {
+     "title": "演员兴诉称《GTA 6》角色与自己相似",
+     "link": "https://www.bbc.com/zhongwen/articles/c60rr5rgkqr2o/trad",
+     "published": "Fri, 01 Jan 2027 05:14:28 GMT",
+     "summary": "一名演员起诉《侠盗猎车手6》（Grand Theft Auto 6；GTA 6）的制作方，称该游戏其中一个角色的形像与自己高度相似。 乔治·安东尼·理查森（George Anthony Richardson）表示，他曾参与该游戏的动作捕捉扫描和录制，而布比·艾克（Boobie Ike）的部分影像「描绘出与他本人高度对应的可辨识面部、身体及表演特征」。 Rockstar Games将布比·艾克描述为「罪恶都市（Vice City）的本土传奇」，而演职员表显示该角色由另一名演员出演。",
+     "from_body": true
+    },
+    {
+     "title": "从 Gucci 到 Lululemon：老板失言如何损害企业生意？",
+     "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad",
+     "published": "Fri, 01 Jan 2027 04:18:17 GMT",
+     "summary": "社交媒体上流传的一段外泄影片显示，开云集团行政总裁卢卡·德梅奥（Luca de Meo）形容 Gucci 的高消费客户是「疯子」，又指应该像「挤牛奶一样」从他们身上赚取更多金钱。 一些 Gucci 品牌支持者表示，德梅奥的道歉对开云集团帮助不大。集团正处于业务关键时刻，旗下除了 Gucci，还拥有圣罗兰（Yves Saint Laurent）及巴黎世家（Balenciaga）等品牌。 危机传讯策略顾问林楚佩（Cho Pei Lin）指出，德梅奥的言论「令人质疑」Gucci 与最忠实顾客之间的关系是否真诚。",
      "from_body": true
     },
     {
@@ -334,31 +270,10 @@
      "from_body": true
     },
     {
-     "title": "特朗普签署法律禁止中国电动车进口美国15年",
-     "link": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad",
-     "published": "Thu, 31 Dec 2026 07:27:38 GMT",
-     "summary": "白宫表示，美国总统唐纳德·特朗普（Donald Trump；川普）已签署法案，禁止中国汽车在美国销售，禁令将至少持续至2042年。 尽管美国现有对中国汽车征收的高额关税已实际上阻止中国汽车进入美国市场，但国会议员仍对国家安全和就业问题表示担忧，因此推出这项措施。 针对汽车进口的法案名为《联网汽车安全法》（Connected Vehicle Security Act），获共和党和民主党共同支持，并于12月17日在国会获得通过。",
-     "from_body": true
-    },
-    {
      "title": "跨年烟火为何如此缤纷？揭开绚丽色彩背后的化学原理",
      "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad",
      "published": "Thu, 31 Dec 2026 00:23:43 GMT",
      "summary": "英国克兰菲尔德大学（Cranfield University）国防化学教授杰姬·阿哈万（Prof Jackie Akhavan）在BBC播客节目《Curious Cases》中表示：「当你施加某种启动因素，例如热、光或火花，化学反应就会开始。」 烟火升空时，延时引信会持续燃烧。理想情况下，当烟火升至最高点时，引信会点燃中央少量的爆炸药，进而引燃星体，并使其向外散开，形成我们从地面看到的图案。 烟火公司 Titanium Fireworks 总监达里尔·弗莱明（Darryl Fleming）曾负责伦敦跨年烟火表演，以及2012年奥运与帕运典礼的烟火设计。",
-     "from_body": true
-    },
-    {
-     "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
-     "link": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad",
-     "published": "Wed, 30 Dec 2026 09:24:05 GMT",
-     "summary": "中国广东医生谭秦东于周一（12月28日）去世，享年47岁。他曾因公开质疑中国知名的「鸿茅药酒」而遭到警方跨省抓捕，该事件在当年备受瞩目。 其妻子刘璇 于微博上发文 ，指谭秦东于本月上旬因心衰引发全身多个器官衰竭，周一凌晨心脏骤停、经医院抢救八小时后终告不治。 谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被讨论。 鸿茅药酒的网站于谭秦东离世后疑被入侵， 以四种语言指控 鸿茅药酒及内蒙凉城公安，「一个医生被你们合伙毁掉」。 据中国媒体报导 ，鸿茅多个线上商店曾把产品短暂下架。",
-     "from_body": true
-    },
-    {
-     "title": "蒙古认定11岁男童为最高藏传佛教领袖 北京不满",
-     "link": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad",
-     "published": "Wed, 30 Dec 2026 03:29:58 GMT",
-     "summary": "他于星期二（12月29日）正式坐床，成为第十世哲布尊丹巴呼图克图。哲布尊丹巴呼图克图是藏传佛教的重要人物，在蒙古广为人知的称号是「博格多格根」。蒙古是一个以藏传佛教为主要宗教的国家。 达赖喇嘛去年确认 ，他的继任者将由他创立的信托机构指定，这势必引发与北京的对峙。北京长期以来一直声称，下一任达赖喇嘛必须来自中国境内，并须获得政府批准。 这名男童于2015年5月出生，公开身份仅以阿勒坦纳尔（A. Altannar）为人所知。他出生于美国，来自蒙古一个显赫家族，是一对双胞胎男孩的其中一人。",
      "from_body": true
     }
    ]
