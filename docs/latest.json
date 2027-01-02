@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:25:06.045689+08:00",
+ "generated_at": "2027-01-02T14:35:08.131243+08:00",
  "sources_ok": 4,
  "sources_total": 4,
  "sources": [
@@ -278,6 +278,27 @@
    "error": null,
    "items": [
     {
+     "title": "美国和以色列再度攻击伊朗：中东战火重燃，目前已知什么？",
+     "link": "https://www.bbc.com/zhongwen/articles/cmr44zdnqpe2o/trad",
+     "published": "Sat, 02 Jan 2027 04:26:32 GMT",
+     "summary": "伊朗首都德黑兰及全国多地传出爆炸声。美国总统特朗普（Donald Trump）证实对伊朗发动了「导弹、空中及无人机攻击」，以色列国防军（IDF）则表示，攻击目标包括「伊朗中部和西部的军事指挥官、导弹发射设施及防空系统」。 这场战争始于近一年前。去年2月，美国和以色列联手攻击伊朗，导致伊朗最高领袖阿亚图拉·阿里·哈梅内伊（Ayatollah Ali Khamenei）身亡。 伊朗官方媒体从周五格林尼治标准时间22时15分左右开始报道，多个城市接连发生爆炸。德黑兰、马什哈德（Mashhad）和伊斯法罕（Isfahan）均是遭到攻击的城市。",
+     "from_body": true
+    },
+    {
+     "title": "特朗普重燃伊朗战火，与国会的政治较量一触即发",
+     "link": "https://www.bbc.com/zhongwen/articles/c6eqqg1xl7nwo/trad",
+     "published": "Sat, 02 Jan 2027 04:07:20 GMT",
+     "summary": "在去年11月的中期选举遭遇重挫后，美国总统特朗普（Donald Trump）似乎已经打消了再次对伊朗发动大规模军事行动的念头。 美国选民以选票对他所属的共和党表达强烈不满，而民调显示，伊朗战争带来的经济代价，尤其是燃油价格上涨，是其中一个主要原因。 选举结束仅几天后，当被问及是否打算升级这场冲突时，他向美国哥伦比亚广播公司（CBS）表示：「我没有这个打算。我认为没有任何理由这样做。」 特朗普在其社交平台Truth Social上宣布最新一轮袭击时，列举了一系列外界熟悉的理由。不过，这一次他还表示，将解密有关伊朗不法行为的新证据，包括据他所称，伊朗仍在研发核武器和化学武器，并策划袭击美国政界领袖和平民。",
+     "from_body": true
+    },
+    {
+     "title": "美国以色列大规模攻击伊朗　哈梅内伊下落未明特朗普称或已身亡",
+     "link": "https://www.bbc.com/zhongwen/articles/crz99y1j12y5o/trad",
+     "published": "Sat, 02 Jan 2027 03:35:07 GMT",
+     "summary": "美国和以色列对伊朗发动新一轮大规模军事攻击，伊朗首都德黑兰、马什哈德（Mashhad）和伊斯法罕（Isfahan）等多座城市传出爆炸声。 美国总统特朗普（Donald Trump）表示，军事行动将持续多日，美方将不惜一切代价摧毁伊朗的军事基础设施，攻击「远未结束」。 他接受《纽约时报》访问表示，伊朗最高领袖穆杰塔巴·哈梅内伊（Mojtaba Khamenei）及伊朗伊斯兰革命卫队最高指挥官有五成、甚至七成可能已在攻击中身亡。他预计将于一至两天内得知结果。",
+     "from_body": true
+    },
+    {
      "title": "赖清德称「和平不能只靠一纸协定」 元旦演说能看到些什么",
      "link": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad",
      "published": "Fri, 01 Jan 2027 13:44:55 GMT",
@@ -292,24 +313,10 @@
      "from_body": true
     },
     {
-     "title": "广州法院宣告恒大地产破产",
-     "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
-     "published": "Fri, 01 Jan 2027 06:25:28 GMT",
-     "summary": "此前，母公司中国恒大集团 已于2024年被香港法院清盘 ，翌年8月被香港交易所除牌；旗下其他地产子公司亦陆续进入破产程序。 去年8月，集团创始人许家印被深圳市中级法院判处无期徒刑，没收个人全部财产，并追缴违法所得，象征「恒大爆雷事件」告一段落。 2026年12月31日， 广东省广州市中级法院发布公告 ，显示法院于8月21日裁定受理恒大地产集团有限公司破产清算一案，经专项审计及实际清查，确认恒大地产不能清偿到期债务，裁定其破产。",
-     "from_body": true
-    },
-    {
      "title": "美国为何禁止销售中国汽车？",
      "link": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad",
      "published": "Fri, 01 Jan 2027 06:00:16 GMT",
      "summary": "美国总统唐纳·特朗普（Donald Trump；川普） 签署了数十年来汽车产业最重要的立法之一 ，禁止中国汽车在美国销售直至2042年。 这是在美国立法者数月游说后做出的决定，他们主张国内企业需要被保护，免受比亚迪（BYD）等中国制造商构成的「灭绝级事件」威胁。 「这项立法在最近记忆中，任何重大法案在国会通过时拥有最强的跨党派支持联盟，」众议院中国问题特选委员会共和党主席、法案赞助人约翰·穆勒纳尔（John Moolenaar）说。",
-     "from_body": true
-    },
-    {
-     "title": "英国18岁或以下终身禁烟令元旦日实施",
-     "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad",
-     "published": "Fri, 01 Jan 2027 09:25:56 GMT",
-     "summary": "政府表示，这项禁令将保护未来世代，预计到本世纪末可预防数十万宗中风、肺癌病例及与吸烟相关的死亡个案，并减轻医疗服务的压力。 支持者称这是一项具有里程碑意义的法律，反对者则批评它限制个人自由。禁令不适用于电子烟。外界亦担忧，新法例在执行上将面临挑战。 在威尔特郡（Wiltshire；渭州郡）的谢尔登学校（Sheldon School），一个大学预科班（sixth-form class；相当于高三与大一）的学生对新法律意见分歧。班上有六名学生已年满18岁，终其一生都可以购买烟草产品。另外13名学生现年17岁，今后都无法合法购买香烟或烟草产品。",
      "from_body": true
     },
     {
@@ -320,17 +327,24 @@
      "from_body": true
     },
     {
+     "title": "英国18岁或以下终身禁烟令元旦日实施",
+     "link": "https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad",
+     "published": "Fri, 01 Jan 2027 09:25:56 GMT",
+     "summary": "政府表示，这项禁令将保护未来世代，预计到本世纪末可预防数十万宗中风、肺癌病例及与吸烟相关的死亡个案，并减轻医疗服务的压力。 支持者称这是一项具有里程碑意义的法律，反对者则批评它限制个人自由。禁令不适用于电子烟。外界亦担忧，新法例在执行上将面临挑战。 在威尔特郡（Wiltshire；渭州郡）的谢尔登学校（Sheldon School），一个大学预科班（sixth-form class；相当于高三与大一）的学生对新法律意见分歧。班上有六名学生已年满18岁，终其一生都可以购买烟草产品。另外13名学生现年17岁，今后都无法合法购买香烟或烟草产品。",
+     "from_body": true
+    },
+    {
+     "title": "广州法院宣告恒大地产破产",
+     "link": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad",
+     "published": "Fri, 01 Jan 2027 06:25:28 GMT",
+     "summary": "此前，母公司中国恒大集团 已于2024年被香港法院清盘 ，翌年8月被香港交易所除牌；旗下其他地产子公司亦陆续进入破产程序。 去年8月，集团创始人许家印被深圳市中级法院判处无期徒刑，没收个人全部财产，并追缴违法所得，象征「恒大爆雷事件」告一段落。 2026年12月31日， 广东省广州市中级法院发布公告 ，显示法院于8月21日裁定受理恒大地产集团有限公司破产清算一案，经专项审计及实际清查，确认恒大地产不能清偿到期债务，裁定其破产。",
+     "from_body": true
+    },
+    {
      "title": "中风重生的苏珊大妈：「我想演唱007电影主题曲」",
      "link": "https://www.bbc.com/zhongwen/articles/ckg55qvd9062o/trad",
      "published": "Fri, 01 Jan 2027 01:33:20 GMT",
      "summary": "2022年，暱称「苏珊大妈」的苏格兰歌手苏珊·波伊尔（Susan Boyle）因为中风而失去了说话能力，她曾经怀疑自己能否再次唱歌。 她的待办事项包括了推出新专辑、举行巡回演唱会、尝试舞曲音乐，甚至可能为詹姆斯·邦德（James Bond；詹士邦）电影演唱主题曲。 她的故事被拍成一部新的纪录片 《独一无二的苏珊·波伊尔》（There's Only One Susan Boyle） ，于苏格兰除夕夜（Hogmanay）在BBC电视一台苏格兰版本（BBC One Scotland）播出。",
-     "from_body": true
-    },
-    {
-     "title": "从 Gucci 到 Lululemon：老板失言如何损害企业生意？",
-     "link": "https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad",
-     "published": "Fri, 01 Jan 2027 04:18:17 GMT",
-     "summary": "社交媒体上流传的一段外泄影片显示，开云集团行政总裁卢卡·德梅奥（Luca de Meo）形容 Gucci 的高消费客户是「疯子」，又指应该像「挤牛奶一样」从他们身上赚取更多金钱。 一些 Gucci 品牌支持者表示，德梅奥的道歉对开云集团帮助不大。集团正处于业务关键时刻，旗下除了 Gucci，还拥有圣罗兰（Yves Saint Laurent）及巴黎世家（Balenciaga）等品牌。 危机传讯策略顾问林楚佩（Cho Pei Lin）指出，德梅奥的言论「令人质疑」Gucci 与最忠实顾客之间的关系是否真诚。",
      "from_body": true
     },
     {
@@ -345,20 +359,6 @@
      "link": "https://www.bbc.com/zhongwen/articles/c9gkkg3n2z54o/trad",
      "published": "Fri, 01 Jan 2027 01:33:18 GMT",
      "summary": "这背后的原理，远不止于早餐吃光一只朱古力圣诞老人后带来的血糖飙升与兴奋感，也不单单是发现一盒本该够吃好几个月的糖果礼盒只剩下空包装纸时的那股罪恶感。 当全场最迷人的人向你微笑时，心头那种小鹿乱撞、胃里像有蝴蝶在飞的感觉？又或是因为从单纯的「饿」演变成彻底的「怒」，而变得令人讨厌、脾气暴躁？ 诸如「直觉（gut feeling，直译为『肠胃感觉』）」之类的短语，显示我们长久以来一直潜意识地知道肠道与大脑息息相关。但这种影响究竟有多深？所谓的「精神益生菌（psychobiotic）」饮食真的能透过食物改善我们的心理健康吗？如果可以，我们又该吃些什么？",
-     "from_body": true
-    },
-    {
-     "title": "俄乌战争形势在2026年有多出乎预料，未来又将如何发展？",
-     "link": "https://www.bbc.com/zhongwen/articles/cq8eep1234jzo/trad",
-     "published": "Thu, 31 Dec 2026 11:45:45 GMT",
-     "summary": "莫斯科与基辅之间新一轮停火协议生效，预计将持续至2027年1月1日晚间。这是圣诞节及新年假期期间预定实施的三次停火中的第二次。 在星期三（12月30日）深夜最新一轮停火开始前，莫斯科与基辅互相指责对方发动造成伤亡的袭击。乌克兰当局表示，俄罗斯袭击关键基础设施后，超过40万个家庭的电力及供水中断。 尽管俄罗斯在乌克兰各地的推进速度有所放缓，但随着这场战争即将届满五周年，针对经济和交通基础设施的袭击已日益成为战争的显著特征，对平民造成严重影响。BBC俄语（BBC News Russian）军事记者伊利亚·阿比舍夫（Ilya Abishev）回顾2026年的战况。",
-     "from_body": true
-    },
-    {
-     "title": "跨年烟火为何如此缤纷？揭开绚丽色彩背后的化学原理",
-     "link": "https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad",
-     "published": "Thu, 31 Dec 2026 00:23:43 GMT",
-     "summary": "英国克兰菲尔德大学（Cranfield University）国防化学教授杰姬·阿哈万（Prof Jackie Akhavan）在BBC播客节目《Curious Cases》中表示：「当你施加某种启动因素，例如热、光或火花，化学反应就会开始。」 烟火升空时，延时引信会持续燃烧。理想情况下，当烟火升至最高点时，引信会点燃中央少量的爆炸药，进而引燃星体，并使其向外散开，形成我们从地面看到的图案。 烟火公司 Titanium Fireworks 总监达里尔·弗莱明（Darryl Fleming）曾负责伦敦跨年烟火表演，以及2012年奥运与帕运典礼的烟火设计。",
      "from_body": true
     }
    ]
